@@ -1,0 +1,206 @@
+{
+    "stage_name": "Cor2",
+    "zoom": 0.8,
+    "positions": {
+        "boyfriend": [
+            940,
+            100
+        ],
+        "girlfriend": [
+            260,
+            130
+        ],
+        "opponent": [
+            0,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                260,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                0,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                940,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "Sky",
+            "tag": "Sky"
+        },
+        {
+            "type": "sprite",
+            "id": "city",
+            "tag": "city"
+        },
+        {
+            "type": "sprite",
+            "id": "Rock",
+            "tag": "Rock"
+        },
+        {
+            "type": "sprite",
+            "id": "Ground1",
+            "tag": "Ground1"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "Sky",
+            "image": "cor/sky",
+            "x": -652.0,
+            "y": -339.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "city",
+            "image": "cor/city__gdevopt_5e49d5891afa55",
+            "x": -632.0,
+            "y": -258.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.6,
+            "scrollY": 0.6,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Rock",
+            "image": "cor/rock__gdevopt_bb41e0b0234c39",
+            "x": 9.0,
+            "y": -319.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Ground1",
+            "image": "cor/ground__gdevopt_84199a8acc5a0e",
+            "x": -680.0,
+            "y": -95.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -80,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

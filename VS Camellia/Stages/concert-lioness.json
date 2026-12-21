@@ -1,0 +1,1071 @@
+{
+    "stage_name": "concert-lioness",
+    "zoom": 0.59,
+    "positions": {
+        "boyfriend": [
+            1100,
+            110
+        ],
+        "girlfriend": [
+            400,
+            80
+        ],
+        "opponent": [
+            80,
+            80
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 11,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                80
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 12,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                80,
+                80
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 13,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1100,
+                110
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "camellia_jumpscare",
+            "tag": "camellia_jumpscare"
+        },
+        {
+            "type": "sprite",
+            "id": "light",
+            "tag": "light"
+        },
+        {
+            "type": "sprite",
+            "id": "crowdL",
+            "tag": "crowdL"
+        },
+        {
+            "type": "sprite",
+            "id": "crowdR",
+            "tag": "crowdR"
+        },
+        {
+            "type": "sprite",
+            "id": "stage",
+            "tag": "stage"
+        },
+        {
+            "type": "sprite",
+            "id": "stage-light",
+            "tag": "stage-light"
+        },
+        {
+            "type": "sprite",
+            "id": "speaker_left_down",
+            "tag": "speaker_left_down"
+        },
+        {
+            "type": "sprite",
+            "id": "speaker_right_down",
+            "tag": "speaker_right_down"
+        },
+        {
+            "type": "sprite",
+            "id": "speaker_left",
+            "tag": "speaker_left"
+        },
+        {
+            "type": "sprite",
+            "id": "speaker_right",
+            "tag": "speaker_right"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "crowd_front",
+            "tag": "crowd_front"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "concert/sky",
+            "x": -950.0,
+            "y": -500.0,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "camellia_jumpscare",
+            "image": "concert/camelliaJumpscare",
+            "x": -950.0,
+            "y": -520.0,
+            "scaleX": 0.85,
+            "scaleY": 0.85,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "light",
+            "image": "concert/light__gdevopt_b0e0048fc4d8c3",
+            "x": -950.0,
+            "y": -447.5,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "color": "getColorFromHex('00AFFF'",
+            "frontExpression": "false"
+        },
+        {
+            "tag": "crowdL",
+            "image": "concert/backcrowdleft",
+            "x": -850.0,
+            "y": 230.0,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "crowdR",
+            "image": "concert/backcrowdright",
+            "x": 1900.0,
+            "y": 230.0,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "stage",
+            "image": "concert/stage",
+            "x": -950.0,
+            "y": -505.0,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "stage-light",
+            "image": "concert/stage-light",
+            "x": -950.0,
+            "y": -505.0,
+            "scaleX": 0.85,
+            "scaleY": 0.85,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "speaker_left_down",
+            "image": "concert/speaker",
+            "x": -350.0,
+            "y": 700.0,
+            "scaleX": 0.75,
+            "scaleY": 0.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.25,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": true,
+            "flipY": true,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bop",
+                    "prefix": "speaker",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10002_0002.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10002_0002.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_down_7ef78c83/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "speaker_right_down",
+            "image": "concert/gf-sidespeaker",
+            "x": 1155.0,
+            "y": 700.0,
+            "scaleX": 0.86,
+            "scaleY": 0.86,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.25,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": true,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 8,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bop",
+                    "prefix": "speaker",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_down_00144cb6/speaker 10028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "speaker_left",
+            "image": "concert/speaker",
+            "x": -350.0,
+            "y": 80.0,
+            "scaleX": 0.75,
+            "scaleY": 0.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": true,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 9,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bop",
+                    "prefix": "speaker",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10002_0002.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10002_0002.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/speaker/concert-lioness_speaker_left_5f06a8ba/speaker 10004_0004.png",
+                    "tX": -20.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "speaker_right",
+            "image": "concert/gf-sidespeaker",
+            "x": 1155.0,
+            "y": 80.0,
+            "scaleX": 0.88,
+            "scaleY": 0.88,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 10,
+            "zOrder": 10,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bop",
+                    "prefix": "speaker",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/concert/gf-sidespeaker/concert-lioness_speaker_right_d1a5e3a9/speaker 10028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "crowd_front",
+            "image": "concert/frontcrowd_hf",
+            "x": -950.0,
+            "y": 1000.0,
+            "scaleX": 1.75,
+            "scaleY": 1.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 11,
+            "zOrder": 14,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

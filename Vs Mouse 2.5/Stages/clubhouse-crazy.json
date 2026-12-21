@@ -1,0 +1,234 @@
+{
+    "stage_name": "clubhouse-crazy",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1270,
+            100
+        ],
+        "girlfriend": [
+            850,
+            130
+        ],
+        "opponent": [
+            150,
+            150
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                850,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                150,
+                150
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1270,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "house",
+            "tag": "house"
+        },
+        {
+            "type": "sprite",
+            "id": "head",
+            "tag": "head"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "blackvignette",
+            "tag": "blackvignette"
+        },
+        {
+            "type": "sprite",
+            "id": "Start",
+            "tag": "Start"
+        },
+        {
+            "type": "sprite",
+            "id": "warning",
+            "tag": "warning"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "house",
+            "image": "clubhouse",
+            "x": -350.0,
+            "y": -150.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "head",
+            "image": "clubhouse-markus-head__gdevopt_45a37858614d2b",
+            "x": -107.6,
+            "y": 427.2,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "blackvignette",
+            "image": "blackvignette__gdevopt_29e7a79dc96866",
+            "x": -31.0,
+            "y": 0.0,
+            "scaleX": 0.999,
+            "scaleY": 0.999,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "Start",
+            "image": "loading/clubhouse-beta",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "warning",
+            "image": "loading/disk1warning2",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

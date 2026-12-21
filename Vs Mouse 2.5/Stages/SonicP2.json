@@ -1,0 +1,812 @@
+{
+    "stage_name": "SonicP2",
+    "zoom": 0.8,
+    "positions": {
+        "boyfriend": [
+            830,
+            100
+        ],
+        "girlfriend": [
+            320,
+            150
+        ],
+        "opponent": [
+            90,
+            160
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                320,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 11,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                90,
+                160
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 12,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                830,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg1",
+            "tag": "bg1"
+        },
+        {
+            "type": "sprite",
+            "id": "bg2",
+            "tag": "bg2"
+        },
+        {
+            "type": "sprite",
+            "id": "bg3",
+            "tag": "bg3"
+        },
+        {
+            "type": "sprite",
+            "id": "objects",
+            "tag": "objects"
+        },
+        {
+            "type": "sprite",
+            "id": "GHGround",
+            "tag": "GHGround"
+        },
+        {
+            "type": "sprite",
+            "id": "flowers",
+            "tag": "flowers"
+        },
+        {
+            "type": "sprite",
+            "id": "NewTitleMenuBG",
+            "tag": "NewTitleMenuBG"
+        },
+        {
+            "type": "sprite",
+            "id": "backtrees",
+            "tag": "backtrees"
+        },
+        {
+            "type": "sprite",
+            "id": "Trees",
+            "tag": "Trees"
+        },
+        {
+            "type": "sprite",
+            "id": "ground",
+            "tag": "ground"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "bg1",
+            "image": "SonicP2/bg1",
+            "x": -1000.0,
+            "y": -730.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "bg1",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/SonicP2/bg1/SonicP2_bg1_f0cb8658/bg10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -150.0
+                },
+                {
+                    "image": "stages/SonicP2/bg1/SonicP2_bg1_f0cb8658/bg10001_0001.png",
+                    "tX": 0.0,
+                    "tY": -150.0
+                },
+                {
+                    "image": "stages/SonicP2/bg1/SonicP2_bg1_f0cb8658/bg10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -150.0
+                },
+                {
+                    "image": "stages/SonicP2/bg1/SonicP2_bg1_f0cb8658/bg10003_0003.png",
+                    "tX": 0.0,
+                    "tY": -150.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg2",
+            "image": "SonicP2/bg2",
+            "x": -1000.0,
+            "y": -730.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "bg2",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/SonicP2/bg2/SonicP2_bg2_1b54a917/bg20000_0000.png",
+                    "tX": 0.0,
+                    "tY": -110.0
+                },
+                {
+                    "image": "stages/SonicP2/bg2/SonicP2_bg2_1b54a917/bg20001_0001.png",
+                    "tX": 0.0,
+                    "tY": -110.0
+                },
+                {
+                    "image": "stages/SonicP2/bg2/SonicP2_bg2_1b54a917/bg20002_0002.png",
+                    "tX": 0.0,
+                    "tY": -110.0
+                },
+                {
+                    "image": "stages/SonicP2/bg2/SonicP2_bg2_1b54a917/bg20003_0003.png",
+                    "tX": 0.0,
+                    "tY": -110.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg3",
+            "image": "SonicP2/bg3__gdevopt_2ad6d9842e315e",
+            "x": -1000.0,
+            "y": -730.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "objects",
+            "image": "SonicP2/objects",
+            "x": -1000.0,
+            "y": -750.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0000_0000.png",
+                    "tX": -67.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0000_0000.png",
+                    "tX": -67.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0002_0002.png",
+                    "tX": -67.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0003_0003.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0004_0004.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0004_0004.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0006_0006.png",
+                    "tX": -72.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0006_0006.png",
+                    "tX": -72.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0008_0008.png",
+                    "tX": -72.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0009_0009.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0010_0010.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/SonicP2/objects/SonicP2_objects_56836c66/objects0010_0010.png",
+                    "tX": -69.0,
+                    "tY": -63.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "GHGround",
+            "image": "SonicP2/GHGround",
+            "x": -1000.0,
+            "y": -750.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "flowers",
+            "image": "SonicP2/flowers",
+            "x": -1000.0,
+            "y": -750.0,
+            "scaleX": 8.0,
+            "scaleY": 8.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "flowerloop",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0002_0002.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0002_0002.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0008_0008.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0004_0004.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0021_0021.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0021_0021.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0000_0000.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/SonicP2/flowers/SonicP2_flowers_677eef02/flowerloop0023_0023.png",
+                    "tX": -7.0,
+                    "tY": -29.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "NewTitleMenuBG",
+            "image": "SonicP2/NewTitleMenuBG",
+            "x": -450.0,
+            "y": -270.0,
+            "scaleX": 5.9,
+            "scaleY": 5.9,
+            "scrollX": 1.2,
+            "scrollY": 1.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "TitleMenuSSBG instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/SonicP2/NewTitleMenuBG/SonicP2_NewTitleMenuBG_b28bc7f9/TitleMenuSSBG instance 10017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "backtrees",
+            "image": "SonicP2/backtrees__gdevopt_87510af689251e",
+            "x": -380.0,
+            "y": -210.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Trees",
+            "image": "SonicP2/Trees__gdevopt_b975a221350d09",
+            "x": -465.6,
+            "y": -270.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "ground",
+            "image": "SonicP2/ground__gdevopt_47852439afbb92",
+            "x": -589.8,
+            "y": 644.1,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 9,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

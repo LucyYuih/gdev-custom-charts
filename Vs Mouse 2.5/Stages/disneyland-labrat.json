@@ -1,0 +1,206 @@
+{
+    "stage_name": "disneyland-labrat",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1350,
+            270
+        ],
+        "girlfriend": [
+            1400,
+            150
+        ],
+        "opponent": [
+            140,
+            120
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1400,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                140,
+                120
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1350,
+                270
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "disney",
+            "tag": "disney"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "trees",
+            "tag": "trees"
+        },
+        {
+            "type": "sprite",
+            "id": "blackvignette",
+            "tag": "blackvignette"
+        },
+        {
+            "type": "sprite",
+            "id": "Start",
+            "tag": "Start"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "disney",
+            "image": "disneydistorted",
+            "x": -200.0,
+            "y": -150.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "trees",
+            "image": "treedistorted__gdevopt_39f2b19d9b430a",
+            "x": -200.0,
+            "y": 281.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 1,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "blackvignette",
+            "image": "blackvignette__gdevopt_29e7a79dc96866",
+            "x": -31.0,
+            "y": 0.0,
+            "scaleX": 0.999,
+            "scaleY": 0.999,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "Start",
+            "image": "loading/blackload__gdevopt_e10e3826d9b5df",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1280.0,
+            "scaleY": 720.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

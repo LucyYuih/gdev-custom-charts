@@ -1,0 +1,465 @@
+{
+    "stage_name": "Ship1",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            1084,
+            317
+        ],
+        "girlfriend": [
+            555,
+            305
+        ],
+        "opponent": [
+            318,
+            300
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                555,
+                305
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                318,
+                300
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1084,
+                317
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BG",
+            "tag": "BG"
+        },
+        {
+            "type": "sprite",
+            "id": "Stars3",
+            "tag": "Stars3"
+        },
+        {
+            "type": "sprite",
+            "id": "Stars2",
+            "tag": "Stars2"
+        },
+        {
+            "type": "sprite",
+            "id": "Stars1",
+            "tag": "Stars1"
+        },
+        {
+            "type": "sprite",
+            "id": "Earth",
+            "tag": "Earth"
+        },
+        {
+            "type": "sprite",
+            "id": "planets",
+            "tag": "planets"
+        },
+        {
+            "type": "sprite",
+            "id": "Wall",
+            "tag": "Wall"
+        },
+        {
+            "type": "sprite",
+            "id": "Floor",
+            "tag": "Floor"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "ship/space",
+            "x": -535.0,
+            "y": -465.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Stars3",
+            "image": "ship/star3__gdevopt_4b168bba38eb14",
+            "x": -89.0,
+            "y": -165.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Stars2",
+            "image": "ship/star2__gdevopt_fb5c9a32c5df03",
+            "x": 178.0,
+            "y": -301.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Stars1",
+            "image": "ship/star1__gdevopt_769b784d5bd6a5",
+            "x": -178.3,
+            "y": -233.5,
+            "scaleX": 0.9,
+            "scaleY": 0.9,
+            "scrollX": 0.1,
+            "scrollY": 0.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Earth",
+            "image": "ship/earth",
+            "x": -1027.0,
+            "y": -671.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 0.1,
+            "scrollY": 0.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bump",
+                    "prefix": "earth bump",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0000_0000.png",
+                    "tX": -1379.0,
+                    "tY": -531.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0001_0001.png",
+                    "tX": -1386.0,
+                    "tY": -537.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0002_0002.png",
+                    "tX": -1396.0,
+                    "tY": -546.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0003_0003.png",
+                    "tX": -1402.0,
+                    "tY": -551.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                },
+                {
+                    "image": "stages/ship/earth/Ship1_Earth_7f01aad2/earth bump0004_0004.png",
+                    "tX": -1410.0,
+                    "tY": -559.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "planets",
+            "image": "ship/planets",
+            "x": -45.0,
+            "y": -499.0,
+            "scaleX": 0.1,
+            "scaleY": 0.1,
+            "scrollX": 0.1,
+            "scrollY": 0.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bump",
+                    "prefix": "earth bump",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0000_0000.png",
+                    "tX": -826.0,
+                    "tY": -418.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0001_0001.png",
+                    "tX": -827.0,
+                    "tY": -419.00000000000006
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0002_0002.png",
+                    "tX": -828.0000000000001,
+                    "tY": -422.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0003_0003.png",
+                    "tX": -827.0,
+                    "tY": -423.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0004_0004.png",
+                    "tX": -829.0,
+                    "tY": -425.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0005_0005.png",
+                    "tX": -829.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                },
+                {
+                    "image": "stages/ship/planets/Ship1_planets_b9578a0d/earth bump0006_0006.png",
+                    "tX": -830.0,
+                    "tY": -426.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Wall",
+            "image": "ship/wall",
+            "x": -661.0,
+            "y": -400.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Floor",
+            "image": "ship/front__gdevopt_0be819572e1c6b",
+            "x": -390.0,
+            "y": 816.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

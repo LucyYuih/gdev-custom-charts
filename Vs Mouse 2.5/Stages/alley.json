@@ -1,0 +1,702 @@
+{
+    "stage_name": "alley",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1370,
+            220
+        ],
+        "girlfriend": [
+            89,
+            205
+        ],
+        "opponent": [
+            150,
+            220
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                89,
+                205
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                150,
+                220
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1370,
+                220
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "Run",
+            "tag": "Run"
+        },
+        {
+            "type": "sprite",
+            "id": "shadow",
+            "tag": "shadow"
+        },
+        {
+            "type": "sprite",
+            "id": "SMpantallaload",
+            "tag": "SMpantallaload"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "stat",
+            "tag": "stat"
+        },
+        {
+            "type": "sprite",
+            "id": "Start",
+            "tag": "Start"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "Run",
+            "image": "BackgroundLeft",
+            "x": -350.0,
+            "y": -150.0,
+            "scaleX": 1.9,
+            "scaleY": 1.9,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "Runpog",
+                    "prefix": "Background2 Moving2",
+                    "fps": 35.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20024_0024.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20027_0027.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20029_0029.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20030_0030.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20031_0031.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20032_0032.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20034_0034.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20035_0035.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20037_0037.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20038_0038.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20040_0040.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20041_0041.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20042_0042.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20043_0043.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20044_0044.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20045_0045.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20046_0046.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20047_0047.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20049_0049.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20050_0050.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20053_0053.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20055_0055.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20056_0056.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20057_0057.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20058_0058.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20059_0059.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20060_0060.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20061_0061.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20062_0062.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20063_0063.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20064_0064.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20065_0065.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20066_0066.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20067_0067.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20068_0068.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20069_0069.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20070_0070.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20071_0071.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20072_0072.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20073_0073.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20074_0074.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20075_0075.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20076_0076.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20077_0077.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20078_0078.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20079_0079.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20080_0080.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20081_0081.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20082_0082.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/BackgroundLeft/alley_Run_d62737e9/Background2 Moving20083_0083.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "shadow",
+            "image": "alley-shadow",
+            "x": -350.0,
+            "y": -150.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camgame",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "SMpantallaload",
+            "image": "SMpantalla",
+            "x": -90.0,
+            "y": -90.0,
+            "scaleX": 0.8,
+            "scaleY": 0.8,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "SMpantallapog",
+                    "prefix": "pantalla",
+                    "fps": 47.0,
+                    "loop": true
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "stat",
+            "image": "daSTAT2",
+            "x": -90.0,
+            "y": -90.0,
+            "scaleX": 4.0,
+            "scaleY": 4.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "statpog",
+                    "prefix": "staticFLASH",
+                    "fps": 40.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/daSTAT2/alley_stat_9588d660/staticFLASH0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/daSTAT2/alley_stat_9588d660/staticFLASH0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/daSTAT2/alley_stat_9588d660/staticFLASH0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/daSTAT2/alley_stat_9588d660/staticFLASH0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "Start",
+            "image": "loading/alley",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}
