@@ -1,0 +1,253 @@
+{
+    "stage_name": "fever3",
+    "zoom": 1.0,
+    "positions": {
+        "boyfriend": [
+            1075.208333333334,
+            75.499999999999
+        ],
+        "girlfriend": [
+            477.9166666666664,
+            194.5833333333336
+        ],
+        "opponent": [
+            305.83333333333303,
+            275.9166666666672
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": "12",
+            "position": [
+                477.9166666666664,
+                194.5833333333336
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": "13",
+            "position": [
+                1075.208333333334,
+                75.499999999999
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": "14",
+            "position": [
+                305.83333333333303,
+                275.9166666666672
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "mako_buildings_2",
+            "tag": "mako_buildings_2"
+        },
+        {
+            "type": "sprite",
+            "id": "mako_buildings",
+            "tag": "mako_buildings"
+        },
+        {
+            "type": "sprite",
+            "id": "mako_ground",
+            "tag": "mako_ground"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "sky",
+            "expression": "0",
+            "call": "setObjectOrder('sky', 0)",
+            "value": 0
+        },
+        {
+            "target": "mako_buildings",
+            "expression": "2",
+            "call": "setObjectOrder('mako_buildings', 2)",
+            "value": 2
+        },
+        {
+            "target": "mako_buildings_2",
+            "expression": "1",
+            "call": "setObjectOrder('mako_buildings_2', 1)",
+            "value": 1
+        },
+        {
+            "target": "mako_ground",
+            "expression": "11",
+            "call": "setObjectOrder('mako_ground', 11)",
+            "value": 11
+        },
+        {
+            "target": "gfGroup",
+            "expression": "12",
+            "call": "setObjectOrder('gfGroup', 12)",
+            "value": 12
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "13",
+            "call": "setObjectOrder('boyfriendGroup', 13)",
+            "value": 13
+        },
+        {
+            "target": "dadGroup",
+            "expression": "14",
+            "call": "setObjectOrder('dadGroup', 14)",
+            "value": 14
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "melon/sky",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.05,
+            "scaleY": 1.05,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "mako_buildings_2",
+            "image": "melon/mako_buildings_2__gdevopt_7d4df2d388d293",
+            "x": 395.85,
+            "y": 199.5,
+            "scaleX": 1.05,
+            "scaleY": 1.05,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "1",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "mako_buildings",
+            "image": "melon/mako_buildings__gdevopt_45f1ac9e51c5b2",
+            "x": 66.15,
+            "y": 4.2,
+            "scaleX": 1.05,
+            "scaleY": 1.05,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "mako_ground",
+            "image": "melon/mako_ground__gdevopt_4b52ecbfacee83",
+            "x": 0.0,
+            "y": 67.2,
+            "scaleX": 1.05,
+            "scaleY": 1.05,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "11",
+            "antialiasing": true,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -190.0,
+            0.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            130.0,
+            -70.0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

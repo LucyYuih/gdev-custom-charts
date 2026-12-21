@@ -1,0 +1,347 @@
+{
+    "stage_name": "turbulence",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            1980,
+            400
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            750,
+            160
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                750,
+                160
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1980,
+                400
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "turbSky",
+            "tag": "turbSky"
+        },
+        {
+            "type": "sprite",
+            "id": "turbBackClouds",
+            "tag": "turbBackClouds"
+        },
+        {
+            "type": "sprite",
+            "id": "turbBaloon",
+            "tag": "turbBaloon"
+        },
+        {
+            "type": "sprite",
+            "id": "turbMiddleClouds",
+            "tag": "turbMiddleClouds"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "turbClaw",
+            "tag": "turbClaw"
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "turbHookArm",
+            "tag": "turbHookArm"
+        },
+        {
+            "type": "sprite",
+            "id": "turbLight",
+            "tag": "turbLight"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "turbClaw",
+            "expression": "getObjectOrder('dadGroup') + 1",
+            "call": "setObjectOrder('turbClaw',getObjectOrder('dadGroup') + 1)",
+            "value": 6
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "turbSky",
+            "image": "airship/turbulence/turbsky",
+            "x": -1200.0,
+            "y": -400.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "turbBackClouds",
+            "image": "airship/turbulence/backclouds__gdevopt_26c0da69bd8b4d",
+            "x": 35.0,
+            "y": 228.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.65,
+            "scrollY": 0.65,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "turbBaloon",
+            "image": "airship/turbulence/hotairballoon",
+            "x": 135.0,
+            "y": 147.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.65,
+            "scrollY": 0.65,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "turbMiddleClouds",
+            "image": "airship/turbulence/midclouds",
+            "x": -313.0,
+            "y": 253.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "turbClaw",
+            "image": "airship/turbulence/clawback",
+            "x": -597.0,
+            "y": 888.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 6,
+            "orderExpression": "getObjectOrder('dadGroup') + 1",
+            "frontExpression": "false"
+        },
+        {
+            "tag": "turbHookArm",
+            "image": "airship/turbulence/clawfront",
+            "x": 1873.0,
+            "y": 690.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 8,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "clawhands",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/airship/turbulence/clawfront/turbulence_turbHookArm_c0fbdf72/clawhands instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "turbLight",
+            "image": "airship/turbulence/TURBLIGHTING",
+            "x": -80.0,
+            "y": -875.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.5,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 9,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

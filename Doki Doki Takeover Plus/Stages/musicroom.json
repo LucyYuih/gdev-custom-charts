@@ -1,0 +1,702 @@
+{
+    "stage_name": "musicroom",
+    "zoom": 0.8,
+    "positions": {
+        "boyfriend": [
+            950,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                950,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BG1",
+            "tag": "BG1"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "BG2",
+            "tag": "BG2"
+        },
+        {
+            "type": "sprite",
+            "id": "BG3",
+            "tag": "BG3"
+        },
+        {
+            "type": "sprite",
+            "id": "BGCAT",
+            "tag": "BGCAT"
+        },
+        {
+            "type": "sprite",
+            "id": "star",
+            "tag": "star"
+        },
+        {
+            "type": "sprite",
+            "id": "star2",
+            "tag": "star2"
+        },
+        {
+            "type": "sprite",
+            "id": "stars",
+            "tag": "stars"
+        },
+        {
+            "type": "sprite",
+            "id": "stars2",
+            "tag": "stars2"
+        },
+        {
+            "type": "sprite",
+            "id": "rosa",
+            "tag": "rosa"
+        },
+        {
+            "type": "sprite",
+            "id": "shine",
+            "tag": "shine"
+        },
+        {
+            "type": "sprite",
+            "id": "CG1",
+            "tag": "CG1"
+        },
+        {
+            "type": "sprite",
+            "id": "CG2",
+            "tag": "CG2"
+        },
+        {
+            "type": "sprite",
+            "id": "CG3",
+            "tag": "CG3"
+        },
+        {
+            "type": "sprite",
+            "id": "2",
+            "tag": "2"
+        },
+        {
+            "type": "sprite",
+            "id": "1",
+            "tag": "1"
+        },
+        {
+            "type": "sprite",
+            "id": "go",
+            "tag": "go"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BG1",
+            "image": "DDLC/musicroom/Music_Room",
+            "x": 65.0,
+            "y": 85.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG2",
+            "image": "DDLC/musicroom/Music_RoomLight__gdevopt_7380a5f15975b2",
+            "x": 65.0,
+            "y": 98.5,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 1,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BG3",
+            "image": "DDLC/musicroom/Music_Room_FG__gdevopt_ed5ff0c6285841",
+            "x": 65.0,
+            "y": 640.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.2,
+            "scrollY": 1.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BGCAT",
+            "image": "DDLC/clubroom/BakaBGDoodles",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Normal Overlay",
+                    "fps": 48.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0009_0009.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0019_0019.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/DDLC/clubroom/BakaBGDoodles/musicroom_BGCAT_fd7b4749/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "star",
+            "image": "DDLC/clubroom/YuriSparkleBG__gdevopt_f6519e0c62a86f",
+            "x": 53.0,
+            "y": 50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "star2",
+            "image": "DDLC/clubroom/YuriSparkleBG__gdevopt_f6519e0c62a86f",
+            "x": 1333.0,
+            "y": 50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "stars",
+            "image": "DDLC/clubroom/YuriSparkleFG__gdevopt_5d69abdf3f006d",
+            "x": 15.0,
+            "y": 38.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 6,
+            "zOrder": 9,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "stars2",
+            "image": "DDLC/clubroom/YuriSparkleFG__gdevopt_5d69abdf3f006d",
+            "x": 1295.0,
+            "y": 38.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "rosa",
+            "image": "DDLC/clubroom/vignette",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 8,
+            "zOrder": 11,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "shine",
+            "image": "DDLC/musicroom/SayoSunshine",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 12,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "CG1",
+            "image": "DDLC/musicroom/CG/cg1",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 10,
+            "zOrder": 13,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "CG2",
+            "image": "DDLC/musicroom/CG/cg2",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 11,
+            "zOrder": 14,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "CG3",
+            "image": "DDLC/musicroom/CG/cg2",
+            "x": -550.0,
+            "y": -160.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 12,
+            "zOrder": 15,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "2",
+            "image": "hud/ready__gdevopt_7c117ce5963a55",
+            "x": 120.0,
+            "y": 85.5,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 15,
+            "zOrder": 16,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "1",
+            "image": "hud/set__gdevopt_092d7d59b54282",
+            "x": 131.5,
+            "y": 86.5,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 16,
+            "zOrder": 17,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "go",
+            "image": "hud/go__gdevopt_5364f6ecd873be",
+            "x": 170.5,
+            "y": 86.0,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 17,
+            "zOrder": 18,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

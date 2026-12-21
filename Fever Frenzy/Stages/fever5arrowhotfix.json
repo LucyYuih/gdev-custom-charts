@@ -1,0 +1,93 @@
+{
+    "stage_name": "fever5arrowhotfix",
+    "zoom": 0.55,
+    "positions": {
+        "boyfriend": [
+            1887.0,
+            544.0
+        ],
+        "girlfriend": [
+            1112.0,
+            526.0
+        ],
+        "opponent": [
+            710.0,
+            666.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 0,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                1112.0,
+                526.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                710.0,
+                666.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1887.0,
+                544.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [],
+    "camera": {
+        "boyfriend": [
+            -301.0,
+            35.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            337.0,
+            90.0
+        ],
+        "speed": 1.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

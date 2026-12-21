@@ -1,0 +1,343 @@
+{
+    "stage_name": "stageBrothers",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            935,
+            150
+        ],
+        "girlfriend": [
+            -100,
+            80
+        ],
+        "opponent": [
+            -357,
+            130
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -100,
+                80
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -357,
+                130
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                935,
+                150
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "fondoQM",
+            "tag": "fondoQM"
+        },
+        {
+            "type": "sprite",
+            "id": "chicos_asustaos",
+            "tag": "chicos_asustaos"
+        },
+        {
+            "type": "sprite",
+            "id": "char",
+            "tag": "char"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "fondoQM",
+            "image": "fondoQM",
+            "x": -1200.0,
+            "y": -800.0,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "chicos_asustaos",
+            "image": "chicos_asustaos",
+            "x": 0.0,
+            "y": 100.0,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "chicos_asustaos",
+                    "prefix": "chicos_asustaos",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0002_0002.png",
+                    "tX": -1.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0002_0002.png",
+                    "tX": -1.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0004_0004.png",
+                    "tX": -2.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0004_0004.png",
+                    "tX": -2.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/chicos_asustaos/stageBrothers_chicos_asustaos_64d8eaaa/chicos_asustaos0006_0006.png",
+                    "tX": -3.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "char",
+            "image": "char3",
+            "x": 830.0,
+            "y": -380.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "char",
+                    "prefix": "char",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0000_0000.png",
+                    "tX": -3.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0000_0000.png",
+                    "tX": -3.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0004_0004.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0004_0004.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0006_0006.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0006_0006.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0008_0008.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0008_0008.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0010_0010.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0010_0010.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0012_0012.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0012_0012.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0014_0014.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/char3/stageBrothers_char_a8bcbe08/char0014_0014.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

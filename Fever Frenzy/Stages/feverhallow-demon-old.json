@@ -1,0 +1,622 @@
+{
+    "stage_name": "feverhallow-demon-old",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1390.0,
+            206.666666666667
+        ],
+        "girlfriend": [
+            980.333333333333,
+            206.6666666666666
+        ],
+        "opponent": [
+            376.666666666667,
+            395.3333333333334
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 13,
+            "visible": true,
+            "orderExpression": "17",
+            "position": [
+                980.333333333333,
+                206.6666666666666
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 14,
+            "visible": true,
+            "orderExpression": "18",
+            "position": [
+                376.666666666667,
+                395.3333333333334
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 15,
+            "visible": true,
+            "orderExpression": "19",
+            "position": [
+                1390.0,
+                206.666666666667
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "fire",
+            "tag": "fire"
+        },
+        {
+            "type": "sprite",
+            "id": "portal",
+            "tag": "portal"
+        },
+        {
+            "type": "sprite",
+            "id": "hallow",
+            "tag": "hallow"
+        },
+        {
+            "type": "sprite",
+            "id": "platform",
+            "tag": "platform"
+        },
+        {
+            "type": "sprite",
+            "id": "book",
+            "tag": "book"
+        },
+        {
+            "type": "sprite",
+            "id": "chair",
+            "tag": "chair"
+        },
+        {
+            "type": "sprite",
+            "id": "plank1",
+            "tag": "plank1"
+        },
+        {
+            "type": "sprite",
+            "id": "plant",
+            "tag": "plant"
+        },
+        {
+            "type": "sprite",
+            "id": "lamp",
+            "tag": "lamp"
+        },
+        {
+            "type": "sprite",
+            "id": "lester",
+            "tag": "lester"
+        },
+        {
+            "type": "sprite",
+            "id": "plank",
+            "tag": "plank"
+        },
+        {
+            "type": "sprite",
+            "id": "skelly",
+            "tag": "skelly"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "portal",
+            "expression": "4",
+            "call": "setObjectOrder('portal', 4)",
+            "value": 4
+        },
+        {
+            "target": "hallow",
+            "expression": "5",
+            "call": "setObjectOrder('hallow', 5)",
+            "value": 5
+        },
+        {
+            "target": "platform",
+            "expression": "6",
+            "call": "setObjectOrder('platform', 6)",
+            "value": 6
+        },
+        {
+            "target": "book",
+            "expression": "7",
+            "call": "setObjectOrder('book', 7)",
+            "value": 7
+        },
+        {
+            "target": "chair",
+            "expression": "8",
+            "call": "setObjectOrder('chair', 8)",
+            "value": 8
+        },
+        {
+            "target": "plank1",
+            "expression": "9",
+            "call": "setObjectOrder('plank1', 9)",
+            "value": 9
+        },
+        {
+            "target": "plant",
+            "expression": "10",
+            "call": "setObjectOrder('plant', 10)",
+            "value": 10
+        },
+        {
+            "target": "lamp",
+            "expression": "11",
+            "call": "setObjectOrder('lamp', 11)",
+            "value": 11
+        },
+        {
+            "target": "lester",
+            "expression": "12",
+            "call": "setObjectOrder('lester', 12)",
+            "value": 12
+        },
+        {
+            "target": "plank",
+            "expression": "13",
+            "call": "setObjectOrder('plank', 13)",
+            "value": 13
+        },
+        {
+            "target": "skelly",
+            "expression": "14",
+            "call": "setObjectOrder('skelly', 14)",
+            "value": 14
+        },
+        {
+            "target": "fire",
+            "expression": "getObjectOrder('bg')-1",
+            "call": "setObjectOrder('fire', getObjectOrder('bg')-1)",
+            "value": 14
+        },
+        {
+            "target": "bg",
+            "expression": "16",
+            "call": "setObjectOrder('bg', 16)",
+            "value": 16
+        },
+        {
+            "target": "gfGroup",
+            "expression": "17",
+            "call": "setObjectOrder('gfGroup', 17)",
+            "value": 17
+        },
+        {
+            "target": "dadGroup",
+            "expression": "18",
+            "call": "setObjectOrder('dadGroup', 18)",
+            "value": 18
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "19",
+            "call": "setObjectOrder('boyfriendGroup', 19)",
+            "value": 19
+        },
+        {
+            "target": "fire",
+            "expression": "getObjectOrder('skelly')-11",
+            "call": "setObjectOrder('fire', getObjectOrder('skelly')-11)",
+            "value": -1
+        },
+        {
+            "target": "bg",
+            "expression": "getObjectOrder('skelly')-11",
+            "call": "setObjectOrder('bg', getObjectOrder('skelly')-11)",
+            "value": 0
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "bg",
+            "image": "paste/bg",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "getObjectOrder('skelly')-11",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fire",
+            "image": "paste/fire",
+            "x": 693.333333333333,
+            "y": 306.666666666667,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "getObjectOrder('skelly')-11",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0000_0000.png",
+                    "tX": -75.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0001_0001.png",
+                    "tX": -63.0,
+                    "tY": -181.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0002_0002.png",
+                    "tX": -56.0,
+                    "tY": -142.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0003_0003.png",
+                    "tX": -48.0,
+                    "tY": -113.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0004_0004.png",
+                    "tX": -41.0,
+                    "tY": -70.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0005_0005.png",
+                    "tX": -51.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0006_0006.png",
+                    "tX": -60.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/paste/fire/feverhallow-demon-old_fire_7e42931e/fire lol0007_0007.png",
+                    "tX": -75.0,
+                    "tY": -39.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "portal",
+            "image": "paste/portal",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "4",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "hallow",
+            "image": "paste/hallow__gdevopt_b5b22dec27ce20",
+            "x": 71.0,
+            "y": 38.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "platform",
+            "image": "paste/platform__gdevopt_7804f0b7bfcb57",
+            "x": 1620.33333333333,
+            "y": 467.6,
+            "scaleX": 0.6,
+            "scaleY": 0.6,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "6",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "book",
+            "image": "paste/book",
+            "x": 350.0,
+            "y": 146.666666666667,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "7",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "chair",
+            "image": "paste/chair",
+            "x": 1806.66666666667,
+            "y": 493.333333333333,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": "8",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plank1",
+            "image": "paste/plank1",
+            "x": 1763.33333333333,
+            "y": 1006.66666666667,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 7,
+            "orderExpression": "9",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plant",
+            "image": "paste/plant",
+            "x": 73.3333333333333,
+            "y": 656.666666666666,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 8,
+            "orderExpression": "10",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lamp",
+            "image": "paste/lamp",
+            "x": 1763.33333333333,
+            "y": 276.666666666667,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 9,
+            "orderExpression": "11",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lester",
+            "image": "paste/lester",
+            "x": 870.0,
+            "y": 993.333333333333,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 10,
+            "orderExpression": "12",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plank",
+            "image": "paste/plank",
+            "x": 223.333333333333,
+            "y": 906.666666666666,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 11,
+            "orderExpression": "13",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "skelly",
+            "image": "paste/skelly",
+            "x": 1613.33333333333,
+            "y": 910.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 12,
+            "orderExpression": "14",
+            "antialiasing": true,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -500.0,
+            -70.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            410.0,
+            0.0
+        ],
+        "speed": 2.3333333333333335
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

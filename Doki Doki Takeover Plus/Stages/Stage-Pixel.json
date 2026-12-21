@@ -1,0 +1,1341 @@
+{
+    "stage_name": "Stage-Pixel",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            92
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                92
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 11,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 12,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BG1",
+            "tag": "BG1"
+        },
+        {
+            "type": "sprite",
+            "id": "BG2",
+            "tag": "BG2"
+        },
+        {
+            "type": "sprite",
+            "id": "BG3",
+            "tag": "BG3"
+        },
+        {
+            "type": "sprite",
+            "id": "BG4",
+            "tag": "BG4"
+        },
+        {
+            "type": "sprite",
+            "id": "BG5",
+            "tag": "BG5"
+        },
+        {
+            "type": "sprite",
+            "id": "BG6",
+            "tag": "BG6"
+        },
+        {
+            "type": "sprite",
+            "id": "BG7",
+            "tag": "BG7"
+        },
+        {
+            "type": "sprite",
+            "id": "BG8",
+            "tag": "BG8"
+        },
+        {
+            "type": "sprite",
+            "id": "BG9",
+            "tag": "BG9"
+        },
+        {
+            "type": "sprite",
+            "id": "BG10",
+            "tag": "BG10"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "petalos",
+            "tag": "petalos"
+        },
+        {
+            "type": "sprite",
+            "id": "BG69",
+            "tag": "BG69"
+        },
+        {
+            "type": "sprite",
+            "id": "2",
+            "tag": "2"
+        },
+        {
+            "type": "sprite",
+            "id": "1",
+            "tag": "1"
+        },
+        {
+            "type": "sprite",
+            "id": "go",
+            "tag": "go"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BG1",
+            "image": "DDLC/Pixel-Week/weebSky",
+            "x": 585.0,
+            "y": 380.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 0.4,
+            "scrollY": 0.4,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 0,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG2",
+            "image": "DDLC/Pixel-Week/weebSchool__gdevopt_0232ab1d6b1daf",
+            "x": 625.0,
+            "y": 563.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 1,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG3",
+            "image": "DDLC/Pixel-Week/weebStreet__gdevopt_d337c0c7678508",
+            "x": 585.0,
+            "y": 1034.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 2,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG4",
+            "image": "DDLC/Pixel-Week/weebTreesBack__gdevopt_76601493e3f4ad",
+            "x": 578.5,
+            "y": 782.0,
+            "scaleX": 5.5,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 3,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG5",
+            "image": "DDLC/Pixel-Week/rosa",
+            "x": 400.0,
+            "y": 285.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "rosa idle",
+                    "fps": 5.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0000_0000.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0001_0001.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0002_0002.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0003_0003.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0004_0004.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0005_0005.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0006_0006.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0007_0007.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0007_0007.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0007_0007.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0010_0010.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0011_0011.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0012_0012.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0013_0013.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0007_0007.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0007_0007.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0016_0016.png",
+                    "tX": -100.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0017_0017.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0018_0018.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/rosa/Stage-Pixel_BG5_36d813df/rosa idle0019_0019.png",
+                    "tX": -101.0,
+                    "tY": -176.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG6",
+            "image": "DDLC/Pixel-Week/bgFreaks",
+            "x": 570.0,
+            "y": 440.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "BG fangirls dissuaded",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0000_0000.png",
+                    "tX": -10.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0000_0000.png",
+                    "tX": -10.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0000_0000.png",
+                    "tX": -10.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0003_0003.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0003_0003.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0003_0003.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0009_0009.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0009_0009.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0009_0009.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0012_0012.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0012_0012.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0012_0012.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0018_0018.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0018_0018.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0018_0018.png",
+                    "tX": -9.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0021_0021.png",
+                    "tX": -10.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0021_0021.png",
+                    "tX": -10.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/bgFreaks/Stage-Pixel_BG6_7a82c07c/BG fangirls dissuaded0021_0021.png",
+                    "tX": -10.0,
+                    "tY": -8.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG7",
+            "image": "DDLC/Pixel-Week/animatedEvilSchool",
+            "x": 480.0,
+            "y": 240.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "background 2 instance 1",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10000_0000.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10001_0001.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10002_0002.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10003_0003.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10004_0004.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10005_0005.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10006_0006.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10007_0007.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10008_0008.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10009_0009.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10010_0010.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10011_0011.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10012_0012.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10013_0013.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10014_0014.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10015_0015.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10016_0016.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10017_0017.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10018_0018.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10019_0019.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10020_0020.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10021_0021.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10022_0022.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10023_0023.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10024_0024.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10025_0025.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10026_0026.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10027_0027.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10028_0028.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10029_0029.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10030_0030.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10031_0031.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10032_0032.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10033_0033.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10034_0034.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10035_0035.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10036_0036.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10037_0037.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10038_0038.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/animatedEvilSchool/Stage-Pixel_BG7_0a2a00aa/background 2 instance 10039_0039.png",
+                    "tX": -98.0,
+                    "tY": -172.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG8",
+            "image": "DDLC/Pixel-Week/FinaleBG_1",
+            "x": -50.0,
+            "y": 100.0,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 0.4,
+            "scrollY": 0.4,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 7,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG9",
+            "image": "DDLC/Pixel-Week/FinaleBG_2",
+            "x": 85.0,
+            "y": 220.0,
+            "scaleX": 2.2,
+            "scaleY": 2.2,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 10,
+            "zOrder": 8,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG10",
+            "image": "DDLC/Pixel-Week/FinaleFG__gdevopt_d609b8c74c3e3c",
+            "x": 0.0,
+            "y": 981.7,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 11,
+            "zOrder": 9,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "petalos",
+            "image": "DDLC/Pixel-Week/petals",
+            "x": 585.0,
+            "y": 410.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 13,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "PETALS ALL",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "idle",
+                    "prefix": "rosa idle",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0000_0000.png",
+                    "tX": -105.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0000_0000.png",
+                    "tX": -105.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0002_0002.png",
+                    "tX": -107.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0002_0002.png",
+                    "tX": -107.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0004_0004.png",
+                    "tX": -107.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0005_0005.png",
+                    "tX": -107.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0006_0006.png",
+                    "tX": -104.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0006_0006.png",
+                    "tX": -104.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0008_0008.png",
+                    "tX": -104.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0009_0009.png",
+                    "tX": -104.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0010_0010.png",
+                    "tX": -97.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0011_0011.png",
+                    "tX": -97.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0012_0012.png",
+                    "tX": -97.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0013_0013.png",
+                    "tX": -85.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0013_0013.png",
+                    "tX": -85.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0015_0015.png",
+                    "tX": -85.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0016_0016.png",
+                    "tX": -69.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0017_0017.png",
+                    "tX": -69.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0017_0017.png",
+                    "tX": -69.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0019_0019.png",
+                    "tX": -69.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0020_0020.png",
+                    "tX": -65.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0021_0021.png",
+                    "tX": -65.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0021_0021.png",
+                    "tX": -65.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0023_0023.png",
+                    "tX": -65.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0024_0024.png",
+                    "tX": -62.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0025_0025.png",
+                    "tX": -20.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0026_0026.png",
+                    "tX": -20.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0027_0027.png",
+                    "tX": -20.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0028_0028.png",
+                    "tX": -20.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0029_0029.png",
+                    "tX": -16.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0030_0030.png",
+                    "tX": -16.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0031_0031.png",
+                    "tX": -16.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0032_0032.png",
+                    "tX": -16.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0033_0033.png",
+                    "tX": -10.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0034_0034.png",
+                    "tX": -10.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0034_0034.png",
+                    "tX": -10.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0036_0036.png",
+                    "tX": -10.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0037_0037.png",
+                    "tX": -3.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0038_0038.png",
+                    "tX": -3.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0038_0038.png",
+                    "tX": -3.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0040_0040.png",
+                    "tX": -3.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0041_0041.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0041_0041.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0043_0043.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0044_0044.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0045_0045.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0047_0047.png",
+                    "tX": 0.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0048_0048.png",
+                    "tX": -93.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0049_0049.png",
+                    "tX": -93.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0050_0050.png",
+                    "tX": -93.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0051_0051.png",
+                    "tX": -93.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0052_0052.png",
+                    "tX": -100.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0052_0052.png",
+                    "tX": -100.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0054_0054.png",
+                    "tX": -100.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/petals/Stage-Pixel_petalos_5d9d5890/PETALS ALL0000_0000.png",
+                    "tX": -105.0,
+                    "tY": -11.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BG69",
+            "image": "DDLC/Pixel-Week/HomeStatic",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 12,
+            "zOrder": 14,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "HomeStatic",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DDLC/Pixel-Week/HomeStatic/Stage-Pixel_BG69_a6a66901/HomeStatic0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "2",
+            "image": "hud/ready__gdevopt_7c117ce5963a55",
+            "x": 120.0,
+            "y": 85.5,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 14,
+            "zOrder": 15,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "1",
+            "image": "hud/set__gdevopt_092d7d59b54282",
+            "x": 131.5,
+            "y": 86.5,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 15,
+            "zOrder": 16,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "go",
+            "image": "hud/go__gdevopt_5364f6ecd873be",
+            "x": 170.5,
+            "y": 86.0,
+            "scaleX": 0.5,
+            "scaleY": 0.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 16,
+            "zOrder": 17,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -100,
+            -100
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

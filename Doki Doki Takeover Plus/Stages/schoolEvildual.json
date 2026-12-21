@@ -1,0 +1,152 @@
+{
+    "stage_name": "schoolEvildual",
+    "zoom": 1,
+    "positions": {
+        "boyfriend": [
+            770,
+            480
+        ],
+        "girlfriend": [
+            320,
+            460
+        ],
+        "opponent": [
+            190,
+            160
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                320,
+                460
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                190,
+                160
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                480
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BigmoniPBG",
+            "tag": "BigmoniPBG"
+        },
+        {
+            "type": "sprite",
+            "id": "bigmoniPFG",
+            "tag": "bigmoniPFG"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BigmoniPBG",
+            "image": "weeb/bg_FINAL",
+            "x": -520.0,
+            "y": -180.0,
+            "scaleX": 2.35,
+            "scaleY": 2.35,
+            "scrollX": 0.4,
+            "scrollY": 0.4,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bigmoniPFG",
+            "image": "weeb/FinaleFG__gdevopt_5d58ed7d3d74ea",
+            "x": -280.0,
+            "y": 800.22,
+            "scaleX": 2.91,
+            "scaleY": 2.91,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": true,
+    "hide_girlfriend": false
+}

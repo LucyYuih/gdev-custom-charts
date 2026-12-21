@@ -1,0 +1,340 @@
+{
+    "stage_name": "loggo",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            570,
+            1300
+        ],
+        "girlfriend": [
+            300,
+            1300
+        ],
+        "opponent": [
+            0,
+            1300
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                300,
+                1300
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                0,
+                1300
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                570,
+                1300
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "loggoSky",
+            "tag": "loggoSky"
+        },
+        {
+            "type": "sprite",
+            "id": "loggoBg",
+            "tag": "loggoBg"
+        },
+        {
+            "type": "sprite",
+            "id": "loggoFire",
+            "tag": "loggoFire"
+        },
+        {
+            "type": "sprite",
+            "id": "loggoPeople",
+            "tag": "loggoPeople"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "loggoSky",
+            "image": "loggo/space",
+            "x": -650.0,
+            "y": 600.0,
+            "scaleX": 3.0,
+            "scaleY": 3.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "loggoBg",
+            "image": "loggo/normalOne",
+            "x": -650.0,
+            "y": 600.0,
+            "scaleX": 3.0,
+            "scaleY": 3.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "loggoFire",
+            "image": "loggo/stockingFire",
+            "x": -650.0,
+            "y": 600.0,
+            "scaleX": 3.0,
+            "scaleY": 3.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "stocking fire",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0000_0000.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0000_0000.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0002_0002.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0002_0002.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0004_0004.png",
+                    "tX": -340.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0004_0004.png",
+                    "tX": -340.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0002_0002.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/stockingFire/loggo_loggoFire_1b3d81b3/stocking fire0002_0002.png",
+                    "tX": -342.0,
+                    "tY": -252.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "loggoPeople",
+            "image": "loggo/people",
+            "x": -650.0,
+            "y": 600.0,
+            "scaleX": 3.0,
+            "scaleY": 3.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "the guys",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0000_0000.png",
+                    "tX": -39.0,
+                    "tY": -255.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0000_0000.png",
+                    "tX": -39.0,
+                    "tY": -255.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0002_0002.png",
+                    "tX": -41.0,
+                    "tY": -253.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0002_0002.png",
+                    "tX": -41.0,
+                    "tY": -253.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0004_0004.png",
+                    "tX": -41.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0004_0004.png",
+                    "tX": -41.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                },
+                {
+                    "image": "stages/loggo/people/loggo_loggoPeople_4d87c722/the guys0006_0006.png",
+                    "tX": -42.0,
+                    "tY": -252.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

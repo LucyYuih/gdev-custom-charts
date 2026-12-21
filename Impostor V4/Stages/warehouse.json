@@ -1,0 +1,733 @@
+{
+    "stage_name": "warehouse",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            450,
+            -110
+        ],
+        "girlfriend": [
+            -343,
+            50
+        ],
+        "opponent": [
+            1120,
+            50
+        ]
+    },
+    "playerLayers": {
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                450,
+                -110
+            ]
+        },
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": "getObjectOrder('boyfriendGroup') + 2",
+            "position": [
+                -343,
+                50
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "getObjectOrder('boyfriendGroup') + 2",
+            "position": [
+                1120,
+                50
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "wareFloor",
+            "tag": "wareFloor"
+        },
+        {
+            "type": "sprite",
+            "id": "wareWall",
+            "tag": "wareWall"
+        },
+        {
+            "type": "sprite",
+            "id": "wareGlasses",
+            "tag": "wareGlasses"
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "wareLights",
+            "tag": "wareLights"
+        },
+        {
+            "type": "sprite",
+            "id": "wareRightBlades",
+            "tag": "wareRightBlades"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "wareLeftBlades",
+            "tag": "wareLeftBlades"
+        },
+        {
+            "type": "sprite",
+            "id": "wareMonty",
+            "tag": "wareMonty"
+        },
+        {
+            "type": "sprite",
+            "id": "wareGlow",
+            "tag": "wareGlow"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "wareLeftBlades",
+            "expression": "getObjectOrder('boyfriendGroup') + 1",
+            "call": "setObjectOrder('wareLeftBlades',getObjectOrder('boyfriendGroup') + 1)",
+            "value": 8
+        },
+        {
+            "target": "wareRightBlades",
+            "expression": "getObjectOrder('boyfriendGroup') + 1",
+            "call": "setObjectOrder('wareRightBlades',getObjectOrder('boyfriendGroup') + 1)",
+            "value": 7
+        },
+        {
+            "target": "dadGroup",
+            "expression": "getObjectOrder('boyfriendGroup') + 2",
+            "call": "setObjectOrder('dadGroup',getObjectOrder('boyfriendGroup') + 2)",
+            "value": 7
+        },
+        {
+            "target": "gfGroup",
+            "expression": "getObjectOrder('boyfriendGroup') + 2",
+            "call": "setObjectOrder('gfGroup',getObjectOrder('boyfriendGroup') + 2)",
+            "value": 6
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "wareFloor",
+            "image": "torture/tort_floor__gdevopt_06118e9fde44b4",
+            "x": -1020.0,
+            "y": 512.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wareWall",
+            "image": "torture/torture_wall__gdevopt_0bfa5c80a6d329",
+            "x": -671.0,
+            "y": -321.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wareGlasses",
+            "image": "torture/torture_glasses_preblended",
+            "x": -160.0,
+            "y": -605.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wareLights",
+            "image": "torture/windowlights__gdevopt_11734c6ef8df75",
+            "x": -70.0,
+            "y": -510.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.3,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "wareRightBlades",
+            "image": "torture/rightblades",
+            "x": 835.0,
+            "y": -670.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.4,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 5,
+            "orderExpression": "getObjectOrder('boyfriendGroup') + 1",
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "blad",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10000_0000.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10001_0001.png",
+                    "tX": -7.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10003_0003.png",
+                    "tX": -12.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10004_0004.png",
+                    "tX": -11.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10005_0005.png",
+                    "tX": -3.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/rightblades/warehouse_wareRightBlades_5f2b7989/blad instance 10007_0007.png",
+                    "tX": -12.0,
+                    "tY": -2.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wareLeftBlades",
+            "image": "torture/leftblades",
+            "x": 215.0,
+            "y": -670.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.4,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 8,
+            "orderExpression": "getObjectOrder('boyfriendGroup') + 1",
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "blad",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10000_0000.png",
+                    "tX": -2.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10001_0001.png",
+                    "tX": -2.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10004_0004.png",
+                    "tX": -6.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10005_0005.png",
+                    "tX": -6.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10006_0006.png",
+                    "tX": -4.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/torture/leftblades/warehouse_wareLeftBlades_52dd310d/blad instance 10007_0007.png",
+                    "tX": -4.0,
+                    "tY": -2.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "wareMonty",
+            "image": "torture/monty",
+            "x": 14.0,
+            "y": 440.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 6,
+            "zOrder": 9,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "mole idle instance 1",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10000_0000.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10052_0052.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10052_0052.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10052_0052.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                },
+                {
+                    "image": "stages/torture/monty/warehouse_wareMonty_71b51660/mole idle instance 10052_0052.png",
+                    "tX": -121.0,
+                    "tY": -111.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "wareGlow",
+            "image": "torture/torture_glow2",
+            "x": -410.0,
+            "y": -480.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.35,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

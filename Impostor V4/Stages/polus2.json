@@ -1,0 +1,702 @@
+{
+    "stage_name": "polus2",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1950,
+            885
+        ],
+        "girlfriend": [
+            1350,
+            860
+        ],
+        "opponent": [
+            950,
+            885
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1350,
+                860
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                950,
+                885
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1950,
+                885
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "polusSky",
+            "tag": "polusSky"
+        },
+        {
+            "type": "sprite",
+            "id": "polusClow",
+            "tag": "polusClow"
+        },
+        {
+            "type": "sprite",
+            "id": "polusBG",
+            "tag": "polusBG"
+        },
+        {
+            "type": "sprite",
+            "id": "polusSnowBack",
+            "tag": "polusSnowBack"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "polusLight",
+            "tag": "polusLight"
+        },
+        {
+            "type": "sprite",
+            "id": "polusSnowFront",
+            "tag": "polusSnowFront"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "polusSky",
+            "image": "polus/newsky__gdevopt_b69bcc8f0a6ac7",
+            "x": 112.0,
+            "y": 100.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusClow",
+            "image": "polus/newcloud__gdevopt_6455734d42a74d",
+            "x": 421.25,
+            "y": 546.25,
+            "scaleX": 0.75,
+            "scaleY": 0.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusBG",
+            "image": "polus/newstage__gdevopt_e384ec2e18377f",
+            "x": 360.0,
+            "y": 574.4000000000001,
+            "scaleX": 0.8,
+            "scaleY": 0.8,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusSnowBack",
+            "image": "polus/snowback",
+            "x": 500.0,
+            "y": 400.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.5,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "snow",
+                    "prefix": "Snow group instance 1",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10000_0000.png",
+                    "tX": -60.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10001_0001.png",
+                    "tX": -60.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10002_0002.png",
+                    "tX": -46.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10003_0003.png",
+                    "tX": -46.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10004_0004.png",
+                    "tX": -46.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10005_0005.png",
+                    "tX": -36.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10006_0006.png",
+                    "tX": -36.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10007_0007.png",
+                    "tX": -36.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10008_0008.png",
+                    "tX": -24.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10009_0009.png",
+                    "tX": -24.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10010_0010.png",
+                    "tX": -24.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10011_0011.png",
+                    "tX": -14.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10012_0012.png",
+                    "tX": -14.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10013_0013.png",
+                    "tX": -14.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10014_0014.png",
+                    "tX": -22.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10015_0015.png",
+                    "tX": -10.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10016_0016.png",
+                    "tX": -10.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10017_0017.png",
+                    "tX": -10.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10021_0021.png",
+                    "tX": -59.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10022_0022.png",
+                    "tX": -59.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10023_0023.png",
+                    "tX": -46.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10024_0024.png",
+                    "tX": -46.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10025_0025.png",
+                    "tX": -46.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10026_0026.png",
+                    "tX": -36.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10027_0027.png",
+                    "tX": -36.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10028_0028.png",
+                    "tX": -36.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10029_0029.png",
+                    "tX": -24.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10030_0030.png",
+                    "tX": -24.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10031_0031.png",
+                    "tX": -24.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10032_0032.png",
+                    "tX": -14.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10033_0033.png",
+                    "tX": -14.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10034_0034.png",
+                    "tX": -14.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10035_0035.png",
+                    "tX": -22.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10036_0036.png",
+                    "tX": -10.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10037_0037.png",
+                    "tX": -10.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10038_0038.png",
+                    "tX": -10.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10040_0040.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowback/polus2_polusSnowBack_0d99a503/Snow group instance 10041_0041.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusLight",
+            "image": "polus/newoverlay__gdevopt_c6fa0dadcfcb53",
+            "x": 0.0,
+            "y": 364.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.7,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "polusSnowFront",
+            "image": "polus/snowfront",
+            "x": 500.0,
+            "y": 400.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.5,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 8,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "snow",
+                    "prefix": "snow fall front instance 1",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10000_0000.png",
+                    "tX": -65.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10000_0000.png",
+                    "tX": -65.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10002_0002.png",
+                    "tX": -43.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10003_0003.png",
+                    "tX": -43.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10003_0003.png",
+                    "tX": -43.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10005_0005.png",
+                    "tX": -31.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10006_0006.png",
+                    "tX": -22.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10006_0006.png",
+                    "tX": -22.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10008_0008.png",
+                    "tX": -21.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10009_0009.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10009_0009.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10011_0011.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10015_0015.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10015_0015.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10017_0017.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10018_0018.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10018_0018.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10020_0020.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10021_0021.png",
+                    "tX": -65.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10021_0021.png",
+                    "tX": -65.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10023_0023.png",
+                    "tX": -43.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10024_0024.png",
+                    "tX": -43.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10024_0024.png",
+                    "tX": -43.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10026_0026.png",
+                    "tX": -31.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10027_0027.png",
+                    "tX": -22.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10027_0027.png",
+                    "tX": -22.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10029_0029.png",
+                    "tX": -21.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10030_0030.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10030_0030.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10032_0032.png",
+                    "tX": -10.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10035_0035.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10036_0036.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10036_0036.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10038_0038.png",
+                    "tX": -25.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10039_0039.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10039_0039.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snowfront/polus2_polusSnowFront_f6b8b6bb/snow fall front instance 10041_0041.png",
+                    "tX": -33.0,
+                    "tY": -53.0
+                }
+            ],
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -250,
+            -20
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            200,
+            -20
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

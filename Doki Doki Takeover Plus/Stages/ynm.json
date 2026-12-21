@@ -1,0 +1,148 @@
+{
+    "stage_name": "ynm",
+    "zoom": 1.0,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "ynm",
+            "tag": "ynm"
+        },
+        {
+            "type": "sprite",
+            "id": "pati",
+            "tag": "pati"
+        },
+        {
+            "type": "sprite",
+            "id": "pati2",
+            "tag": "pati2"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "ynm",
+            "image": "ynm",
+            "x": -500.0,
+            "y": -100.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "pati",
+            "image": "DDLC/bigmonika/pati__gdevopt_611e09dd6bbb60",
+            "x": -510.0,
+            "y": 400.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "pati2",
+            "image": "DDLC/bigmonika/pati__gdevopt_611e09dd6bbb60",
+            "x": -510.0,
+            "y": 400.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ]
+}

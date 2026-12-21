@@ -1,0 +1,2946 @@
+{
+    "stage_name": "fever-tutoria",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            1255.0,
+            510.0
+        ],
+        "girlfriend": [
+            760.0,
+            480.0
+        ],
+        "opponent": [
+            520.0,
+            530.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "7",
+            "position": [
+                760.0,
+                480.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": "8",
+            "position": [
+                520.0,
+                530.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": "9",
+            "position": [
+                1255.0,
+                510.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "skylol",
+            "tag": "skylol"
+        },
+        {
+            "type": "sprite",
+            "id": "w1city",
+            "tag": "w1city"
+        },
+        {
+            "type": "sprite",
+            "id": "stagefront",
+            "tag": "stagefront"
+        },
+        {
+            "type": "sprite",
+            "id": "stagecurtains",
+            "tag": "stagecurtains"
+        },
+        {
+            "type": "sprite",
+            "id": "adsl",
+            "tag": "adsl"
+        },
+        {
+            "type": "sprite",
+            "id": "adsr",
+            "tag": "adsr"
+        },
+        {
+            "type": "sprite",
+            "id": "eepydog",
+            "tag": "eepydog"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "skylol",
+            "expression": "0",
+            "call": "setObjectOrder('skylol', 0)",
+            "value": 0
+        },
+        {
+            "target": "w1city",
+            "expression": "1",
+            "call": "setObjectOrder('w1city', 1)",
+            "value": 1
+        },
+        {
+            "target": "stagefront",
+            "expression": "2",
+            "call": "setObjectOrder('stagefront', 2)",
+            "value": 2
+        },
+        {
+            "target": "stagecurtains",
+            "expression": "3",
+            "call": "setObjectOrder('stagecurtains', 3)",
+            "value": 3
+        },
+        {
+            "target": "adsl",
+            "expression": "4",
+            "call": "setObjectOrder('adsl', 4)",
+            "value": 4
+        },
+        {
+            "target": "adsr",
+            "expression": "5",
+            "call": "setObjectOrder('adsr', 5)",
+            "value": 5
+        },
+        {
+            "target": "eepydog",
+            "expression": "6",
+            "call": "setObjectOrder('eepydog', 6)",
+            "value": 6
+        },
+        {
+            "target": "gfGroup",
+            "expression": "7",
+            "call": "setObjectOrder('gfGroup', 7)",
+            "value": 7
+        },
+        {
+            "target": "dadGroup",
+            "expression": "8",
+            "call": "setObjectOrder('dadGroup', 8)",
+            "value": 8
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "9",
+            "call": "setObjectOrder('boyfriendGroup', 9)",
+            "value": 9
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "skylol",
+            "image": "peakek/skylol",
+            "x": 230.0,
+            "y": 500.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "w1city",
+            "image": "peakek/w1city",
+            "x": 605.0,
+            "y": 361.666666666667,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "1",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/w1city/fever-tutoria_w1city_46cb9062/city0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "stagefront",
+            "image": "peakek/stagefront",
+            "x": -12.0,
+            "y": 1073.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "stagecurtains",
+            "image": "peakek/stagecurtains__gdevopt_63c89566234443",
+            "x": 0.0,
+            "y": 105.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "adsl",
+            "image": "peakek/adsl",
+            "x": 243.333333333333,
+            "y": 531.666666666666,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "4",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0000_0000.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0051_0051.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0102_0102.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsl/fever-tutoria_adsl_705f3757/leftAds0153_0153.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "adsr",
+            "image": "peakek/adsr",
+            "x": 1586.25,
+            "y": 534.166666666666,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/adsr/fever-tutoria_adsr_1cf3df7d/rightAds0152_0152.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "eepydog",
+            "image": "peakek/eepydog",
+            "x": 660.0,
+            "y": 780.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": "6",
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0000_0000.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0000_0000.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0002_0002.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0002_0002.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0002_0002.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0002_0002.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0000_0000.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0000_0000.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0021_0021.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0021_0021.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/peakek/eepydog/fever-tutoria_eepydog_f27d2809/r dogh0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -10.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0.0,
+            50.0
+        ],
+        "girlfriend": [
+            -700.0,
+            0.0
+        ],
+        "opponent": [
+            150.0,
+            0.0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,361 @@
+{
+    "stage_name": "car",
+    "zoom": 0.93,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": "getObjectOrder('arm') - 1",
+            "position": [
+                770,
+                100
+            ]
+        },
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": "getObjectOrder('seats')",
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "eat",
+            "tag": "eat"
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "gfGroup",
+            "expression": "getObjectOrder('seats')",
+            "call": "setObjectOrder('gfGroup', getObjectOrder('seats'))",
+            "value": 0
+        },
+        {
+            "target": "wheel",
+            "expression": "getObjectOrder('arm') + 1",
+            "call": "setObjectOrder('wheel', getObjectOrder('arm') + 1)",
+            "value": 1
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('arm') - 1",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('arm') - 1)",
+            "value": -1
+        },
+        {
+            "target": "eat",
+            "expression": "getObjectOrder('boyfriendGroup') - 2",
+            "call": "setObjectOrder('eat', getObjectOrder('boyfriendGroup') - 2)",
+            "value": -2
+        },
+        {
+            "target": "bubbleIcon",
+            "expression": "getObjectOrder('bubble') + 1",
+            "call": "setObjectOrder('bubbleIcon', getObjectOrder('bubble') + 1)",
+            "value": 1
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "eat",
+            "image": "characters/fever/fever_eat",
+            "x": 645.0,
+            "y": -110.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 0,
+            "orderExpression": "getObjectOrder('boyfriendGroup') - 2",
+            "animations": [
+                {
+                    "name": "eat",
+                    "prefix": "Fever eat",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0000_0000.png",
+                    "tX": -25.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0001_0001.png",
+                    "tX": -25.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0002_0002.png",
+                    "tX": -36.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0002_0002.png",
+                    "tX": -36.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0004_0004.png",
+                    "tX": -34.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0005_0005.png",
+                    "tX": -19.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0006_0006.png",
+                    "tX": -19.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0007_0007.png",
+                    "tX": -17.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0007_0007.png",
+                    "tX": -17.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0009_0009.png",
+                    "tX": -1.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0012_0012.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0012_0012.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0014_0014.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0014_0014.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0016_0016.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0017_0017.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0018_0018.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0019_0019.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0020_0020.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0021_0021.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0022_0022.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0023_0023.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0024_0024.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0025_0025.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0026_0026.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0027_0027.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0028_0028.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0023_0023.png",
+                    "tX": -34.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0024_0024.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0025_0025.png",
+                    "tX": -30.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0026_0026.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/characters/fever/fever_eat/car_eat_e2f3c843/Fever eat0027_0027.png",
+                    "tX": -27.0,
+                    "tY": -21.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "sky",
+            "image": "roboStage/sky",
+            "x": -660.0,
+            "y": -70.0,
+            "scaleX": 0.8,
+            "scaleY": 0.8,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

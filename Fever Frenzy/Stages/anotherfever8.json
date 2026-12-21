@@ -1,0 +1,428 @@
+{
+    "stage_name": "anotherfever8",
+    "zoom": 0.62,
+    "positions": {
+        "boyfriend": [
+            2100.0,
+            550.0
+        ],
+        "girlfriend": [
+            1330.0,
+            420.0
+        ],
+        "opponent": [
+            940.0,
+            150.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "8",
+            "position": [
+                1330.0,
+                420.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": "9",
+            "position": [
+                940.0,
+                150.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": "10",
+            "position": [
+                2100.0,
+                550.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "alleyway-night",
+            "tag": "alleyway-night"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClocks",
+            "tag": "princessClocks"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClocks-old",
+            "tag": "princessClocks-old"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClock",
+            "tag": "princessClock"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClock-bf",
+            "tag": "princessClock-bf"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClock-old",
+            "tag": "princessClock-old"
+        },
+        {
+            "type": "sprite",
+            "id": "princessClock-bf-old",
+            "tag": "princessClock-bf-old"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "black",
+            "tag": "black"
+        },
+        {
+            "type": "sprite",
+            "id": "black0",
+            "tag": "black0"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "alleyway-night",
+            "expression": "1",
+            "call": "setObjectOrder('alleyway-night', 1)",
+            "value": 1
+        },
+        {
+            "target": "princessClocks",
+            "expression": "2",
+            "call": "setObjectOrder('princessClocks', 2)",
+            "value": 2
+        },
+        {
+            "target": "princessClocks-old",
+            "expression": "3",
+            "call": "setObjectOrder('princessClocks-old', 3)",
+            "value": 3
+        },
+        {
+            "target": "princessClock",
+            "expression": "4",
+            "call": "setObjectOrder('princessClock', 4)",
+            "value": 4
+        },
+        {
+            "target": "princessClock-bf",
+            "expression": "5",
+            "call": "setObjectOrder('princessClock-bf', 5)",
+            "value": 5
+        },
+        {
+            "target": "princessClock-old",
+            "expression": "6",
+            "call": "setObjectOrder('princessClock-old', 6)",
+            "value": 6
+        },
+        {
+            "target": "princessClock-bf-old",
+            "expression": "7",
+            "call": "setObjectOrder('princessClock-bf-old', 7)",
+            "value": 7
+        },
+        {
+            "target": "gfGroup",
+            "expression": "8",
+            "call": "setObjectOrder('gfGroup', 8)",
+            "value": 8
+        },
+        {
+            "target": "dadGroup",
+            "expression": "9",
+            "call": "setObjectOrder('dadGroup', 9)",
+            "value": 9
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "10",
+            "call": "setObjectOrder('boyfriendGroup', 10)",
+            "value": 10
+        },
+        {
+            "target": "black",
+            "expression": "11",
+            "call": "setObjectOrder('black', 11)",
+            "value": 11
+        },
+        {
+            "target": "black0",
+            "expression": "12",
+            "call": "setObjectOrder('black0', 12)",
+            "value": 12
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "alleyway-night",
+            "image": "tranquility/alleyway-night",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "1",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClocks",
+            "image": "tranquility/princessClocks",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 2.55,
+            "scaleY": 2.55,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClocks-old",
+            "image": "tranquility/princessClocks-old",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 2.55,
+            "scaleY": 2.55,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClock",
+            "image": "tranquility/princessClock__gdevopt_4217ee11cc48a9",
+            "x": 716.5,
+            "y": 1114.05,
+            "scaleX": 1.65,
+            "scaleY": 1.65,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "4",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClock-bf",
+            "image": "tranquility/princessClock-bf__gdevopt_c12298eeeb396e",
+            "x": 2032.5,
+            "y": 1151.25,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClock-old",
+            "image": "tranquility/princessClock-old__gdevopt_3755a512ca1e2e",
+            "x": 716.5,
+            "y": 1144.05,
+            "scaleX": 1.65,
+            "scaleY": 1.65,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "6",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessClock-bf-old",
+            "image": "tranquility/princessClock-bf-old__gdevopt_94e893e7bc6404",
+            "x": 2032.5,
+            "y": 1151.25,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": "7",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "black",
+            "image": "tranquility/black",
+            "x": 0.0,
+            "y": -2100.0,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 10,
+            "orderExpression": "11",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "black0",
+            "image": "tranquility/black0",
+            "x": 0.0,
+            "y": 1240.0,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 11,
+            "orderExpression": "12",
+            "antialiasing": true,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -400.0,
+            -200.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            100.0,
+            30.0
+        ],
+        "speed": 1.2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

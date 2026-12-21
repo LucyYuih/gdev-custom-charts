@@ -1,0 +1,163 @@
+{
+    "stage_name": "church",
+    "zoom": 0.5,
+    "positions": {
+        "boyfriend": [
+            1300,
+            600
+        ],
+        "girlfriend": [
+            460,
+            150
+        ],
+        "opponent": [
+            -300,
+            50
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                460,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -300,
+                50
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1300,
+                600
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg_taki",
+            "tag": "bg_taki"
+        },
+        {
+            "type": "sprite",
+            "id": "vignette",
+            "tag": "vignette"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "danger",
+            "expression": "getObjectOrder('frontEff')+1",
+            "call": "setObjectOrder('danger', getObjectOrder('frontEff')+1)",
+            "value": 1
+        },
+        {
+            "target": "vignette",
+            "expression": "getObjectOrder('danger')+1",
+            "call": "setObjectOrder('vignette', getObjectOrder('danger')+1)",
+            "value": 1
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "bg_taki",
+            "image": "church/bg_taki",
+            "x": -700.0,
+            "y": -340.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "vignette",
+            "image": "vignette",
+            "x": -710.0,
+            "y": -350.0,
+            "scaleX": 2.7,
+            "scaleY": 2.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 1,
+            "orderExpression": "getObjectOrder('danger')+1",
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -345,
+            -350
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            300,
+            0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,487 @@
+{
+    "stage_name": "fever8",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            2150.0,
+            395.0
+        ],
+        "girlfriend": [
+            1330.0,
+            420.0
+        ],
+        "opponent": [
+            940.0,
+            210.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": "8",
+            "position": [
+                1330.0,
+                420.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": "9",
+            "position": [
+                940.0,
+                210.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": "10",
+            "position": [
+                2150.0,
+                395.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "1",
+            "tag": "1"
+        },
+        {
+            "type": "sprite",
+            "id": "2",
+            "tag": "2"
+        },
+        {
+            "type": "sprite",
+            "id": "3",
+            "tag": "3"
+        },
+        {
+            "type": "sprite",
+            "id": "4",
+            "tag": "4"
+        },
+        {
+            "type": "sprite",
+            "id": "alleywaybroken",
+            "tag": "alleywaybroken"
+        },
+        {
+            "type": "sprite",
+            "id": "princessBG",
+            "tag": "princessBG"
+        },
+        {
+            "type": "sprite",
+            "id": "princessFloor",
+            "tag": "princessFloor"
+        },
+        {
+            "type": "sprite",
+            "id": "princessCrystals",
+            "tag": "princessCrystals"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "haha",
+            "tag": "haha"
+        },
+        {
+            "type": "sprite",
+            "id": "black",
+            "tag": "black"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "1",
+            "expression": "0",
+            "call": "setObjectOrder('1', 0)",
+            "value": 0
+        },
+        {
+            "target": "2",
+            "expression": "1",
+            "call": "setObjectOrder('2', 1)",
+            "value": 1
+        },
+        {
+            "target": "3",
+            "expression": "2",
+            "call": "setObjectOrder('3', 2)",
+            "value": 2
+        },
+        {
+            "target": "4",
+            "expression": "3",
+            "call": "setObjectOrder('4', 3)",
+            "value": 3
+        },
+        {
+            "target": "alleywaybroken",
+            "expression": "4",
+            "call": "setObjectOrder('alleywaybroken', 4)",
+            "value": 4
+        },
+        {
+            "target": "princessBG",
+            "expression": "5",
+            "call": "setObjectOrder('princessBG', 5)",
+            "value": 5
+        },
+        {
+            "target": "princessFloor",
+            "expression": "6",
+            "call": "setObjectOrder('princessFloor', 6)",
+            "value": 6
+        },
+        {
+            "target": "princessCrystals",
+            "expression": "7",
+            "call": "setObjectOrder('princessCrystals', 7)",
+            "value": 7
+        },
+        {
+            "target": "gfGroup",
+            "expression": "8",
+            "call": "setObjectOrder('gfGroup', 8)",
+            "value": 8
+        },
+        {
+            "target": "dadGroup",
+            "expression": "9",
+            "call": "setObjectOrder('dadGroup', 9)",
+            "value": 9
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "10",
+            "call": "setObjectOrder('boyfriendGroup', 10)",
+            "value": 10
+        },
+        {
+            "target": "haha",
+            "expression": "11",
+            "call": "setObjectOrder('haha', 11)",
+            "value": 11
+        },
+        {
+            "target": "black",
+            "expression": "13",
+            "call": "setObjectOrder('black', 13)",
+            "value": 13
+        },
+        {
+            "target": "1",
+            "expression": "3",
+            "call": "setObjectOrder('1', 3)",
+            "value": 3
+        },
+        {
+            "target": "2",
+            "expression": "3",
+            "call": "setObjectOrder('2', 3)",
+            "value": 3
+        },
+        {
+            "target": "3",
+            "expression": "3",
+            "call": "setObjectOrder('3', 3)",
+            "value": 3
+        },
+        {
+            "target": "4",
+            "expression": "3",
+            "call": "setObjectOrder('4', 3)",
+            "value": 3
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "1",
+            "image": "tranquility/1",
+            "x": 470.0,
+            "y": -150.0,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "2",
+            "image": "tranquility/2",
+            "x": 470.0,
+            "y": -150.0,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "3",
+            "image": "tranquility/3",
+            "x": 470.0,
+            "y": -150.0,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "4",
+            "image": "tranquility/4",
+            "x": 470.0,
+            "y": -150.0,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "alleywaybroken",
+            "image": "tranquility/alleywaybroken",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "4",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessBG",
+            "image": "tranquility/princessBG",
+            "x": 275.0,
+            "y": -445.0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessFloor",
+            "image": "tranquility/princessFloor__gdevopt_c30bbdca0b13e6",
+            "x": 275.0,
+            "y": -367.5,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": "6",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "princessCrystals",
+            "image": "tranquility/princessCrystals__gdevopt_3a3b766123ca28",
+            "x": 275.0,
+            "y": 408.75,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 7,
+            "orderExpression": "7",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "haha",
+            "image": "tranquility/haha__gdevopt_d78df3b9929eca",
+            "x": 1307.0,
+            "y": 502.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 11,
+            "orderExpression": "11",
+            "antialiasing": false,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "black",
+            "image": "black",
+            "x": 0.0,
+            "y": -200.0,
+            "scaleX": 1.4,
+            "scaleY": 1.4,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 12,
+            "orderExpression": "13",
+            "antialiasing": false,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -400.0,
+            -200.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            100.0,
+            30.0
+        ],
+        "speed": 1.2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

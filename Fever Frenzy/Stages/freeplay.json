@@ -1,0 +1,847 @@
+{
+    "stage_name": "freeplay",
+    "zoom": 1.05,
+    "positions": {
+        "boyfriend": [
+            742,
+            115
+        ],
+        "girlfriend": [
+            154,
+            291
+        ],
+        "opponent": [
+            154,
+            110
+        ]
+    },
+    "playerLayers": {
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": "10",
+            "position": [
+                154,
+                110
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 12,
+            "visible": true,
+            "orderExpression": "getObjectOrder('dadGroup')+8",
+            "position": [
+                742,
+                115
+            ]
+        },
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 14,
+            "visible": true,
+            "orderExpression": "getObjectOrder('table')+7",
+            "position": [
+                154,
+                291
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "peeps",
+            "tag": "peeps"
+        },
+        {
+            "type": "sprite",
+            "id": "chairs",
+            "tag": "chairs"
+        },
+        {
+            "type": "sprite",
+            "id": "classicm",
+            "tag": "classicm"
+        },
+        {
+            "type": "sprite",
+            "id": "frontChairs",
+            "tag": "frontChairs"
+        },
+        {
+            "type": "sprite",
+            "id": "frenzym",
+            "tag": "frenzym"
+        },
+        {
+            "type": "sprite",
+            "id": "table",
+            "tag": "table"
+        },
+        {
+            "type": "sprite",
+            "id": "classicmC",
+            "tag": "classicmC"
+        },
+        {
+            "type": "sprite",
+            "id": "frenzymC",
+            "tag": "frenzymC"
+        },
+        {
+            "type": "sprite",
+            "id": "scarlethands",
+            "tag": "scarlethands"
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "scarlet",
+            "tag": "scarlet"
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "pepper",
+            "tag": "pepper"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "frontChairs",
+            "expression": "getObjectOrder('gfGroup')-2",
+            "call": "setObjectOrder('frontChairs', getObjectOrder('gfGroup')-2)",
+            "value": 5
+        },
+        {
+            "target": "frontEff",
+            "expression": "getObjectOrder('table')+114514",
+            "call": "setObjectOrder('frontEff', getObjectOrder('table')+114514)",
+            "value": 114524
+        },
+        {
+            "target": "pepper",
+            "expression": "getObjectOrder('table')+6",
+            "call": "setObjectOrder('pepper', getObjectOrder('table')+6)",
+            "value": 16
+        },
+        {
+            "target": "gfGroup",
+            "expression": "getObjectOrder('pepper')-1",
+            "call": "setObjectOrder('gfGroup', getObjectOrder('pepper')-1)",
+            "value": 13
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "9",
+            "call": "setObjectOrder('boyfriendGroup', 9)",
+            "value": 9
+        },
+        {
+            "target": "dadGroup",
+            "expression": "getObjectOrder('pepper')-1",
+            "call": "setObjectOrder('dadGroup', getObjectOrder('pepper')-1)",
+            "value": 13
+        },
+        {
+            "target": "pepper",
+            "expression": "getObjectOrder('dadGroup')+114514",
+            "call": "setObjectOrder('pepper', getObjectOrder('dadGroup')+114514)",
+            "value": 114527
+        },
+        {
+            "target": "dadGroup",
+            "expression": "getObjectOrder('frontChairs')",
+            "call": "setObjectOrder('dadGroup', getObjectOrder('frontChairs'))",
+            "value": 4
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('table')-2",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('table')-2)",
+            "value": 5
+        },
+        {
+            "target": "gfGroup",
+            "expression": "getObjectOrder('table')-1",
+            "call": "setObjectOrder('gfGroup', getObjectOrder('table')-1)",
+            "value": 7
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('dadGroup')+8",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('dadGroup')+8)",
+            "value": 12
+        },
+        {
+            "target": "dadGroup",
+            "expression": "10",
+            "call": "setObjectOrder('dadGroup', 10)",
+            "value": 10
+        },
+        {
+            "target": "gfGroup",
+            "expression": "getObjectOrder('table')+7",
+            "call": "setObjectOrder('gfGroup', getObjectOrder('table')+7)",
+            "value": 14
+        },
+        {
+            "target": "scarlethands",
+            "expression": "getObjectOrder('table')+3",
+            "call": "setObjectOrder('scarlethands', getObjectOrder('table')+3)",
+            "value": 9
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "bg",
+            "image": "freeplay/bg",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "peeps",
+            "image": "freeplay/peeps",
+            "x": 19.0,
+            "y": 65.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "people",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/peeps/freeplay_peeps_6d4dd6c9/people0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "chairs",
+            "image": "freeplay/chairs",
+            "x": 319.0,
+            "y": 134.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "classicm",
+            "image": "freeplay/classicm",
+            "x": 609.0,
+            "y": 456.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "n",
+                    "prefix": "Classicn",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "s",
+                    "prefix": "Classics",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/freeplay/classicm/freeplay_classicm_168d2230/Classicnotselected0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/classicm/freeplay_classicm_168d2230/Classicselected0000_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "frontChairs",
+            "image": "freeplay/frontChairs__gdevopt_4a58af41d203f6",
+            "x": 0.0,
+            "y": 327.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 4,
+            "orderExpression": "getObjectOrder('gfGroup')-2",
+            "frontExpression": "false"
+        },
+        {
+            "tag": "frenzym",
+            "image": "freeplay/frenzym",
+            "x": 374.0,
+            "y": 456.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "n",
+                    "prefix": "Frenzyn",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "s",
+                    "prefix": "Frenzys",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/freeplay/frenzym/freeplay_frenzym_bdfb92c6/Frenzynotselected0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/frenzym/freeplay_frenzym_bdfb92c6/Frenzyselected0000_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "table",
+            "image": "freeplay/table",
+            "x": 257.0,
+            "y": 385.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "classicmC",
+            "image": "freeplay/classicm",
+            "x": 680.0,
+            "y": 480.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "notchoose",
+                    "prefix": "Classicnotselected",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/freeplay/classicm/freeplay_classicmC_900dab9c/Classicnotselected0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "frenzymC",
+            "image": "freeplay/frenzym",
+            "x": 430.0,
+            "y": 480.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 10,
+            "zOrder": 8,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "notchoose",
+                    "prefix": "Frenzynotselected",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "choose",
+                    "prefix": "Frenzyselected",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/freeplay/frenzym/freeplay_frenzymC_89d47f79/Frenzynotselected0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/freeplay/frenzym/freeplay_frenzymC_89d47f79/Frenzyselected0000_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "scarlethands",
+            "image": "characters/scarlet/1",
+            "x": 400.0,
+            "y": 400.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 13,
+            "zOrder": 9,
+            "orderExpression": "getObjectOrder('table')+3",
+            "animations": [
+                {
+                    "name": "comes",
+                    "prefix": "scarlethands",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "scarlet",
+            "image": "characters/scarlet/hands",
+            "x": 400.0,
+            "y": 400.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 11,
+            "zOrder": 11,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "come",
+                    "prefix": "scarlet",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0000_0000.png",
+                    "tX": -28.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0001_0001.png",
+                    "tX": -11.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0002_0002.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/scarlet/hands/freeplay_scarlet_c221c12d/scarlet hands0004_0004.png",
+                    "tX": -106.99999999999999,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "pepper",
+            "image": "characters/pepper/hands",
+            "x": 287.0,
+            "y": 148.0,
+            "scaleX": 0.67,
+            "scaleY": 0.67,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 13,
+            "orderExpression": "getObjectOrder('dadGroup')+114514",
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "pepper",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/characters/pepper/hands/freeplay_pepper_8f022437/pepper hands0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            370,
+            -130
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 2.0
+    },
+    "directory": "idk",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

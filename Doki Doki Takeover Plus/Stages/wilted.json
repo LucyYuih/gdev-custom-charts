@@ -1,0 +1,2233 @@
+{
+    "stage_name": "wilted",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            770,
+            440
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            170,
+            440
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 7,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                170,
+                440
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                440
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "back",
+            "tag": "back"
+        },
+        {
+            "type": "sprite",
+            "id": "white",
+            "tag": "white"
+        },
+        {
+            "type": "sprite",
+            "id": "BG0",
+            "tag": "BG0"
+        },
+        {
+            "type": "sprite",
+            "id": "BG02",
+            "tag": "BG02"
+        },
+        {
+            "type": "sprite",
+            "id": "BG03",
+            "tag": "BG03"
+        },
+        {
+            "type": "sprite",
+            "id": "BG1",
+            "tag": "BG1"
+        },
+        {
+            "type": "sprite",
+            "id": "BG2",
+            "tag": "BG2"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "BG3",
+            "tag": "BG3"
+        },
+        {
+            "type": "sprite",
+            "id": "BG4",
+            "tag": "BG4"
+        },
+        {
+            "type": "sprite",
+            "id": "senpaihey",
+            "tag": "senpaihey"
+        },
+        {
+            "type": "sprite",
+            "id": "Monikahey",
+            "tag": "Monikahey"
+        },
+        {
+            "type": "sprite",
+            "id": "final",
+            "tag": "final"
+        },
+        {
+            "type": "sprite",
+            "id": "whit",
+            "tag": "whit"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "back",
+            "image": "white",
+            "x": -1000.0,
+            "y": -1000.0,
+            "scaleX": 3888.0,
+            "scaleY": 3888.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "white",
+            "image": "white",
+            "x": -1000.0,
+            "y": -1000.0,
+            "scaleX": 3888.0,
+            "scaleY": 3888.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG0",
+            "image": "Doki/credits/pocBackground__gdevopt_4c800bc363ba29",
+            "x": 4700.0,
+            "y": 342.0,
+            "scaleX": 2.2,
+            "scaleY": 2.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG02",
+            "image": "Doki/credits/pocBackground__gdevopt_4c800bc363ba29",
+            "x": 4700.0,
+            "y": 342.0,
+            "scaleX": 2.2,
+            "scaleY": 2.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG03",
+            "image": "Doki/credits/pocBackground__gdevopt_4c800bc363ba29",
+            "x": 4700.0,
+            "y": 342.0,
+            "scaleX": 2.2,
+            "scaleY": 2.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG1",
+            "image": "Doki/wilt/bg__gdevopt_b8833fd8102383",
+            "x": 128.4,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 0.97,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG2",
+            "image": "Doki/wilt/bg2__gdevopt_92c64753f2b967",
+            "x": 128.4,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 0.97,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG3",
+            "image": "Doki/wilt/p1",
+            "x": 120.0,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BG4",
+            "image": "Doki/wilt/p2",
+            "x": 120.0,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 8,
+            "zOrder": 11,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "senpaihey",
+            "image": "Doki/wilt/hoii_senpai",
+            "x": 50.0,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 12,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "senpaihey",
+                    "prefix": "Hey_Senpai",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0050_0050.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0050_0050.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0052_0052.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0056_0056.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii_senpai/wilted_senpaihey_3fbb269a/Hey_Senpai0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "Monikahey",
+            "image": "Doki/wilt/hoii",
+            "x": 700.0,
+            "y": 324.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 10,
+            "zOrder": 13,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "Monikahey",
+                    "prefix": "Hey",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0000_0000.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0000_0000.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0002_0002.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0002_0002.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0004_0004.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0005_0005.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0006_0006.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0007_0007.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0008_0008.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0008_0008.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0010_0010.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0011_0011.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0011_0011.png",
+                    "tX": -277.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0013_0013.png",
+                    "tX": -268.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0014_0014.png",
+                    "tX": -30.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0015_0015.png",
+                    "tX": -14.000000000000002,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0016_0016.png",
+                    "tX": -34.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0017_0017.png",
+                    "tX": -53.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0018_0018.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0019_0019.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0026_0026.png",
+                    "tX": -52.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0027_0027.png",
+                    "tX": -50.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0028_0028.png",
+                    "tX": -4.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0029_0029.png",
+                    "tX": 0.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0030_0030.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0031_0031.png",
+                    "tX": -32.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0032_0032.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0037_0037.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0037_0037.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0033_0033.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0041_0041.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0041_0041.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0037_0037.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0037_0037.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0045_0045.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0046_0046.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0047_0047.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0048_0048.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0049_0049.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0050_0050.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0051_0051.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0052_0052.png",
+                    "tX": -275.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0053_0053.png",
+                    "tX": -275.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0054_0054.png",
+                    "tX": -275.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0055_0055.png",
+                    "tX": -275.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0000_0000.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hoii/wilted_Monikahey_71a27f57/Hey0000_0000.png",
+                    "tX": -16.0,
+                    "tY": -23.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "final",
+            "image": "Doki/wilt/hmhphph",
+            "x": 120.0,
+            "y": 370.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 11,
+            "zOrder": 14,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "final",
+                    "prefix": "Hmph",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0005_0005.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0006_0006.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0007_0007.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0010_0010.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0011_0011.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0012_0012.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0013_0013.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0014_0014.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0032_0032.png",
+                    "tX": 0.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0032_0032.png",
+                    "tX": 0.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0034_0034.png",
+                    "tX": 0.0,
+                    "tY": -7.000000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0035_0035.png",
+                    "tX": 0.0,
+                    "tY": -7.000000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0037_0037.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0038_0038.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0039_0039.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0040_0040.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0041_0041.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0042_0042.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0043_0043.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0044_0044.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0044_0044.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0063_0063.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0064_0064.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0065_0065.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0066_0066.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0067_0067.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0068_0068.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0069_0069.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0078_0078.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0079_0079.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0080_0080.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0081_0081.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0082_0082.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0083_0083.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0084_0084.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0085_0085.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0086_0086.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0087_0087.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0087_0087.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0089_0089.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0089_0089.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0091_0091.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0107_0107.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0107_0107.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0109_0109.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0110_0110.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0111_0111.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0112_0112.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0113_0113.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0114_0114.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0115_0115.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0116_0116.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0117_0117.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0118_0118.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0119_0119.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0119_0119.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0121_0121.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0121_0121.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0121_0121.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0121_0121.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                },
+                {
+                    "image": "stages/Doki/wilt/hmhphph/wilted_final_014deffd/Hmph0125_0125.png",
+                    "tX": 0.0,
+                    "tY": -61.00000000000001
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "whit",
+            "image": "white",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 3888.0,
+            "scaleY": 3888.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 12,
+            "zOrder": 15,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -100,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            -570,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "doki",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

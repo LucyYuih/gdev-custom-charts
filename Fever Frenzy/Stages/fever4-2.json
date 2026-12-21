@@ -1,0 +1,440 @@
+{
+    "stage_name": "fever4-2",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            1495.0,
+            760.0
+        ],
+        "girlfriend": [
+            1031.666666666666,
+            710.0
+        ],
+        "opponent": [
+            740.333333333333,
+            435.999999999999
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": "4",
+            "position": [
+                1031.666666666666,
+                710.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": "6",
+            "position": [
+                740.333333333333,
+                435.999999999999
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "7",
+            "position": [
+                1495.0,
+                760.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "water",
+            "tag": "water"
+        },
+        {
+            "type": "sprite",
+            "id": "city",
+            "tag": "city"
+        },
+        {
+            "type": "sprite",
+            "id": "boardwalk",
+            "tag": "boardwalk"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "gfCar",
+            "tag": "gfCar"
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "sky",
+            "expression": "0",
+            "call": "setObjectOrder('sky', 0)",
+            "value": 0
+        },
+        {
+            "target": "water",
+            "expression": "1",
+            "call": "setObjectOrder('water', 1)",
+            "value": 1
+        },
+        {
+            "target": "city",
+            "expression": "2",
+            "call": "setObjectOrder('city', 2)",
+            "value": 2
+        },
+        {
+            "target": "boardwalk",
+            "expression": "3",
+            "call": "setObjectOrder('boardwalk', 3)",
+            "value": 3
+        },
+        {
+            "target": "gfGroup",
+            "expression": "4",
+            "call": "setObjectOrder('gfGroup', 4)",
+            "value": 4
+        },
+        {
+            "target": "gfCar",
+            "expression": "5",
+            "call": "setObjectOrder('gfCar', 5)",
+            "value": 5
+        },
+        {
+            "target": "dadGroup",
+            "expression": "6",
+            "call": "setObjectOrder('dadGroup', 6)",
+            "value": 6
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "7",
+            "call": "setObjectOrder('boyfriendGroup', 7)",
+            "value": 7
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "beach/sky",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.45,
+            "scaleY": 1.45,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "water",
+            "image": "beach/water__gdevopt_6af457652b1c1c",
+            "x": 0.0,
+            "y": 1133.8999999999999,
+            "scaleX": 1.45,
+            "scaleY": 1.45,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "1",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "city",
+            "image": "beach/city__gdevopt_c833d5882b132a",
+            "x": 1890.8,
+            "y": 363.95,
+            "scaleX": 1.45,
+            "scaleY": 1.45,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "boardwalk",
+            "image": "beach/boardwalk__gdevopt_5aeb24c3ce13b4",
+            "x": 0.0,
+            "y": 980.05,
+            "scaleX": 1.45,
+            "scaleY": 1.45,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "gfCar",
+            "image": "beach/gfCar",
+            "x": 1075.0,
+            "y": 746.666666666667,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0000_0000.png",
+                    "tX": -2.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0003_0003.png",
+                    "tX": -2.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0004_0004.png",
+                    "tX": -2.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0005_0005.png",
+                    "tX": -2.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0006_0006.png",
+                    "tX": -2.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0007_0007.png",
+                    "tX": -2.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0009_0009.png",
+                    "tX": -2.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0010_0010.png",
+                    "tX": -2.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0011_0011.png",
+                    "tX": -2.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0012_0012.png",
+                    "tX": -2.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0013_0013.png",
+                    "tX": -2.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0014_0014.png",
+                    "tX": -2.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0015_0015.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0018_0018.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0019_0019.png",
+                    "tX": -2.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0020_0020.png",
+                    "tX": -2.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0021_0021.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0022_0022.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0023_0023.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0024_0024.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0025_0025.png",
+                    "tX": -2.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0026_0026.png",
+                    "tX": -2.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0027_0027.png",
+                    "tX": -2.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0028_0028.png",
+                    "tX": -2.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/beach/gfCar/fever4-2_gfCar_18f0533d/GF Dancing Beat Hair blowing0029_0029.png",
+                    "tX": -2.0,
+                    "tY": -18.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0.0,
+            -200.0
+        ],
+        "girlfriend": [
+            200.0,
+            -160.0
+        ],
+        "opponent": [
+            100.0,
+            160.0
+        ],
+        "speed": 1.5
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

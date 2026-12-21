@@ -1,0 +1,648 @@
+{
+    "stage_name": "polus",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            870,
+            -150
+        ],
+        "girlfriend": [
+            300,
+            -120
+        ],
+        "opponent": [
+            0,
+            -150
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                300,
+                -120
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                0,
+                -150
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                870,
+                -150
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "polusSky",
+            "tag": "polusSky"
+        },
+        {
+            "type": "sprite",
+            "id": "polusHillsRocks",
+            "tag": "polusHillsRocks"
+        },
+        {
+            "type": "sprite",
+            "id": "polusHills",
+            "tag": "polusHills"
+        },
+        {
+            "type": "sprite",
+            "id": "polusLab",
+            "tag": "polusLab"
+        },
+        {
+            "type": "sprite",
+            "id": "polusFloor",
+            "tag": "polusFloor"
+        },
+        {
+            "type": "sprite",
+            "id": "polusRadio",
+            "tag": "polusRadio"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "polusPeople",
+            "tag": "polusPeople"
+        },
+        {
+            "type": "sprite",
+            "id": "polusSnow",
+            "tag": "polusSnow"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "polusSky",
+            "image": "polus/polus_custom_sky",
+            "x": -1050.0,
+            "y": -850.0,
+            "scaleX": 1.85,
+            "scaleY": 1.85,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusHillsRocks",
+            "image": "polus/polusrocks__gdevopt_ef65d16dbdbc86",
+            "x": -692.0,
+            "y": -318.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusHills",
+            "image": "polus/polusHills__gdevopt_c41db05e266484",
+            "x": -1050.0,
+            "y": -143.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusLab",
+            "image": "polus/polus_custom_lab__gdevopt_ff07b9e7831d57",
+            "x": 47.0,
+            "y": -194.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.95,
+            "scrollY": 0.95,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusFloor",
+            "image": "polus/polus_custom_floor__gdevopt_ca9a8c4ecc3cb4",
+            "x": -825.0,
+            "y": 379.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusRadio",
+            "image": "polus/speakerlonely",
+            "x": 300.0,
+            "y": 185.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "speakers lonely",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/speakerlonely/polus_polusRadio_61f9b074/speakers lonely0000_0000.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/speakerlonely/polus_polusRadio_61f9b074/speakers lonely0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/speakerlonely/polus_polusRadio_61f9b074/speakers lonely0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/speakerlonely/polus_polusRadio_61f9b074/speakers lonely0003_0003.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/speakerlonely/polus_polusRadio_61f9b074/speakers lonely0004_0004.png",
+                    "tX": -2.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusPeople",
+            "image": "polus/boppers_meltdown",
+            "x": -950.0,
+            "y": 185.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.2,
+            "scrollY": 1.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 6,
+            "zOrder": 9,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "BoppersMeltdown",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0002_0002.png",
+                    "tX": -3.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0003_0003.png",
+                    "tX": -3.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0004_0004.png",
+                    "tX": -5.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0005_0005.png",
+                    "tX": -5.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0007_0007.png",
+                    "tX": -9.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0008_0008.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0009_0009.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0010_0010.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0011_0011.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0012_0012.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0013_0013.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/boppers_meltdown/polus_polusPeople_551a4093/BoppersMeltdown0010_0010.png",
+                    "tX": -8.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "polusSnow",
+            "image": "polus/snow",
+            "x": -600.0,
+            "y": -500.0,
+            "scaleX": 1.8,
+            "scaleY": 1.8,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 10,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "snow",
+                    "prefix": "cum",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0000_0000.png",
+                    "tX": -74.00000000000001,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0000_0000.png",
+                    "tX": -74.00000000000001,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0002_0002.png",
+                    "tX": -64.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0002_0002.png",
+                    "tX": -64.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0004_0004.png",
+                    "tX": -58.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0004_0004.png",
+                    "tX": -58.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0006_0006.png",
+                    "tX": -52.0,
+                    "tY": -47.00000000000001
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0007_0007.png",
+                    "tX": -52.0,
+                    "tY": -40.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0008_0008.png",
+                    "tX": -53.0,
+                    "tY": -40.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0009_0009.png",
+                    "tX": -53.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0010_0010.png",
+                    "tX": -49.0,
+                    "tY": -57.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0011_0011.png",
+                    "tX": -49.0,
+                    "tY": -61.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0012_0012.png",
+                    "tX": -27.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0013_0013.png",
+                    "tX": -27.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0014_0014.png",
+                    "tX": 0.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0016_0016.png",
+                    "tX": -50.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0017_0017.png",
+                    "tX": -50.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0018_0018.png",
+                    "tX": -72.0,
+                    "tY": -21.000000000000004
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0019_0019.png",
+                    "tX": -72.0,
+                    "tY": -21.000000000000004
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0020_0020.png",
+                    "tX": -61.0,
+                    "tY": -30.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0021_0021.png",
+                    "tX": -61.0,
+                    "tY": -30.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0022_0022.png",
+                    "tX": -54.0,
+                    "tY": -42.00000000000001
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0023_0023.png",
+                    "tX": -54.0,
+                    "tY": -42.00000000000001
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0024_0024.png",
+                    "tX": -49.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0025_0025.png",
+                    "tX": -49.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0026_0026.png",
+                    "tX": -27.0,
+                    "tY": -62.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0027_0027.png",
+                    "tX": -27.0,
+                    "tY": -62.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0028_0028.png",
+                    "tX": 0.0,
+                    "tY": -68.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0029_0029.png",
+                    "tX": 0.0,
+                    "tY": -68.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0030_0030.png",
+                    "tX": -51.0,
+                    "tY": -79.00000000000001
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0031_0031.png",
+                    "tX": -51.0,
+                    "tY": -79.00000000000001
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0032_0032.png",
+                    "tX": -43.0,
+                    "tY": -83.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0032_0032.png",
+                    "tX": -43.0,
+                    "tY": -83.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0034_0034.png",
+                    "tX": -40.0,
+                    "tY": -88.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0034_0034.png",
+                    "tX": -40.0,
+                    "tY": -88.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0036_0036.png",
+                    "tX": -40.0,
+                    "tY": -82.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0036_0036.png",
+                    "tX": -40.0,
+                    "tY": -82.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0038_0038.png",
+                    "tX": -44.0,
+                    "tY": -76.0
+                },
+                {
+                    "image": "stages/polus/snow/polus_polusSnow_840556f9/cum0038_0038.png",
+                    "tX": -44.0,
+                    "tY": -76.0
+                }
+            ],
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -160,
+            -60
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            95,
+            -70
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

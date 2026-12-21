@@ -1,0 +1,1345 @@
+{
+    "stage_name": "victory",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            1290,
+            190
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            280,
+            190
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 7,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                280,
+                190
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1290,
+                190
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "victoryPeopleBG",
+            "tag": "victoryPeopleBG"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryText",
+            "tag": "victoryText"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryCloudBack",
+            "tag": "victoryCloudBack"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryJelq",
+            "tag": "victoryJelq"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryWar",
+            "tag": "victoryWar"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryJor",
+            "tag": "victoryJor"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryCloudMiddle",
+            "tag": "victoryCloudMiddle"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "victoryLights",
+            "tag": "victoryLights"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryBeat",
+            "tag": "victoryBeat"
+        },
+        {
+            "type": "sprite",
+            "id": "victoryCloudFront",
+            "tag": "victoryCloudFront"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "victoryPeopleBG",
+            "image": "victory/vic_bgchars",
+            "x": -100.0,
+            "y": 190.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "lol thing",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0000_0000.png",
+                    "tX": -6.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0000_0000.png",
+                    "tX": -6.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0002_0002.png",
+                    "tX": -10.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0002_0002.png",
+                    "tX": -10.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0004_0004.png",
+                    "tX": -13.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0004_0004.png",
+                    "tX": -13.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0004_0004.png",
+                    "tX": -13.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0004_0004.png",
+                    "tX": -13.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_bgchars/victory_victoryPeopleBG_159f00a0/lol thing 0004_0004.png",
+                    "tX": -13.0,
+                    "tY": -3.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryText",
+            "image": "victory/victorytext",
+            "x": 410.0,
+            "y": 75.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "VICTORY",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10000_0000.png",
+                    "tX": -6.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10001_0001.png",
+                    "tX": -9.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10002_0002.png",
+                    "tX": -11.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10003_0003.png",
+                    "tX": -12.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10004_0004.png",
+                    "tX": -14.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10005_0005.png",
+                    "tX": -17.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10006_0006.png",
+                    "tX": -18.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10007_0007.png",
+                    "tX": -20.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10008_0008.png",
+                    "tX": -23.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10009_0009.png",
+                    "tX": -24.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10010_0010.png",
+                    "tX": -27.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/victory/victorytext/victory_victoryText_b1ea93f3/VICTORY instance 10011_0011.png",
+                    "tX": -28.0,
+                    "tY": -11.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryCloudBack",
+            "image": "victory/fog_back",
+            "x": 340.0,
+            "y": 650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.2,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryJelq",
+            "image": "victory/vic_jelq",
+            "x": 580.0,
+            "y": 480.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.001,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "jelqeranim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0000_0000.png",
+                    "tX": -6.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0001_0001.png",
+                    "tX": -7.0,
+                    "tY": -26.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0002_0002.png",
+                    "tX": -12.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0003_0003.png",
+                    "tX": -13.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jelq/victory_victoryJelq_147fd817/jelqeranim 0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -4.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryWar",
+            "image": "victory/vic_war",
+            "x": 850.0,
+            "y": 450.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.001,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "warchiefbganim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0000_0000.png",
+                    "tX": -5.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0001_0001.png",
+                    "tX": -6.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0002_0002.png",
+                    "tX": -11.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0003_0003.png",
+                    "tX": -12.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0004_0004.png",
+                    "tX": -14.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_war/victory_victoryWar_4be6fb73/warchiefbganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -3.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryJor",
+            "image": "victory/vic_jor",
+            "x": 1125.0,
+            "y": 420.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.001,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "jorsawseebganim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0000_0000.png",
+                    "tX": -5.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0001_0001.png",
+                    "tX": -5.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0003_0003.png",
+                    "tX": -12.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0004_0004.png",
+                    "tX": -16.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/victory/vic_jor/victory_victoryJor_8305c164/jorsawseebganim 0005_0005.png",
+                    "tX": -15.0,
+                    "tY": -2.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryCloudMiddle",
+            "image": "victory/fog_mid",
+            "x": -190.0,
+            "y": 610.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.2,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "victoryLights",
+            "image": "victory/victory_spotlights__gdevopt_fe34a888a7b704",
+            "x": 129.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.7,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "victoryBeat",
+            "image": "victory/victory_pulse",
+            "x": -320.0,
+            "y": 280.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 8,
+            "zOrder": 11,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "beat",
+                    "prefix": "animatedlight",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10000_0000.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10001_0001.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10002_0002.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10003_0003.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10004_0004.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10005_0005.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10006_0006.png",
+                    "tX": -122.0,
+                    "tY": -65.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10007_0007.png",
+                    "tX": -134.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10008_0008.png",
+                    "tX": -134.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10009_0009.png",
+                    "tX": -134.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/victory/victory_pulse/victory_victoryBeat_f33bb3ae/animatedlight instance 10010_0010.png",
+                    "tX": -134.0,
+                    "tY": -78.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "victoryCloudFront",
+            "image": "victory/fog_front__gdevopt_ccbfc8ed6a4055",
+            "x": -880.0,
+            "y": 892.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.5,
+            "scrollY": 1.5,
+            "alpha": 0.5,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 12,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

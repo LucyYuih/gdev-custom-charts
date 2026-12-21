@@ -1,0 +1,539 @@
+{
+    "stage_name": "fever6",
+    "zoom": 1.0,
+    "positions": {
+        "boyfriend": [
+            985.0,
+            180.0
+        ],
+        "girlfriend": [
+            585.0,
+            369.16666666666697
+        ],
+        "opponent": [
+            95.0,
+            0.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": "5",
+            "position": [
+                585.0,
+                369.16666666666697
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": "6",
+            "position": [
+                985.0,
+                180.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "7",
+            "position": [
+                95.0,
+                0.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "weebSky",
+            "tag": "weebSky"
+        },
+        {
+            "type": "sprite",
+            "id": "weebSchool",
+            "tag": "weebSchool"
+        },
+        {
+            "type": "sprite",
+            "id": "weebfront",
+            "tag": "weebfront"
+        },
+        {
+            "type": "sprite",
+            "id": "weebStreet",
+            "tag": "weebStreet"
+        },
+        {
+            "type": "sprite",
+            "id": "bgCrowd",
+            "tag": "bgCrowd"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "weeboverlay",
+            "tag": "weeboverlay"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "weebSky",
+            "expression": "0",
+            "call": "setObjectOrder('weebSky', 0)",
+            "value": 0
+        },
+        {
+            "target": "weebSchool",
+            "expression": "1",
+            "call": "setObjectOrder('weebSchool', 1)",
+            "value": 1
+        },
+        {
+            "target": "weebfront",
+            "expression": "2",
+            "call": "setObjectOrder('weebfront', 2)",
+            "value": 2
+        },
+        {
+            "target": "weebStreet",
+            "expression": "3",
+            "call": "setObjectOrder('weebStreet', 3)",
+            "value": 3
+        },
+        {
+            "target": "bgCrowd",
+            "expression": "4",
+            "call": "setObjectOrder('bgCrowd', 4)",
+            "value": 4
+        },
+        {
+            "target": "gfGroup",
+            "expression": "5",
+            "call": "setObjectOrder('gfGroup', 5)",
+            "value": 5
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "6",
+            "call": "setObjectOrder('boyfriendGroup', 6)",
+            "value": 6
+        },
+        {
+            "target": "dadGroup",
+            "expression": "7",
+            "call": "setObjectOrder('dadGroup', 7)",
+            "value": 7
+        },
+        {
+            "target": "weeboverlay",
+            "expression": "8",
+            "call": "setObjectOrder('weeboverlay', 8)",
+            "value": 8
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "weebSky",
+            "image": "pixel/weebSky",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "weebSchool",
+            "image": "pixel/weebSchool__gdevopt_14bd534e99f77e",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "1",
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "weebfront",
+            "image": "pixel/weebfront__gdevopt_94e291a1e7969e",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "2",
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "weebStreet",
+            "image": "pixel/weebStreet__gdevopt_c43dad8df3f93b",
+            "x": 0.0,
+            "y": 618.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "3",
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bgCrowd",
+            "image": "pixel/bgCrowd",
+            "x": -1155.0,
+            "y": -320.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "4",
+            "animations": [
+                {
+                    "name": "FTRS - Chicken Sandwich00",
+                    "prefix": "FTRS - Chicken Sandwich00",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "FTRS - Ur Girl 00",
+                    "prefix": "FTRS - Ur Girl 00",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0002_0002.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0002_0002.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0002_0002.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0002_0002.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0006_0006.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0006_0006.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0006_0006.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0009_0009.png",
+                    "tX": -141.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0009_0009.png",
+                    "tX": -141.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0006_0006.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0006_0006.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0013_0013.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0013_0013.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Chicken Sandwich0000_0000.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0002_0022.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0002_0022.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0002_0022.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0002_0022.png",
+                    "tX": -143.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0006_0026.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0006_0026.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0006_0026.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0009_0029.png",
+                    "tX": -141.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0009_0029.png",
+                    "tX": -141.0,
+                    "tY": -53.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0006_0026.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0006_0026.png",
+                    "tX": -142.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0013_0033.png",
+                    "tX": -143.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0013_0033.png",
+                    "tX": -143.0,
+                    "tY": -55.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/pixel/bgCrowd/fever6_bgCrowd_abf55deb/FTRS - Ur Girl 0000_0020.png",
+                    "tX": -143.0,
+                    "tY": -58.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "weeboverlay",
+            "image": "pixel/weeboverlay",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 6.0,
+            "scaleY": 6.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 8,
+            "orderExpression": "8",
+            "antialiasing": false,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -400.0,
+            -300.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            180.0,
+            10.0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": true,
+    "hide_girlfriend": false
+}

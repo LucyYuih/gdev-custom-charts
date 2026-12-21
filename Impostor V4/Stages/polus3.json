@@ -1,0 +1,473 @@
+{
+    "stage_name": "polus3",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1970,
+            10
+        ],
+        "girlfriend": [
+            1500,
+            130
+        ],
+        "opponent": [
+            1150,
+            10
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                1500,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1150,
+                10
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1970,
+                10
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "polusBG",
+            "tag": "polusBG"
+        },
+        {
+            "type": "sprite",
+            "id": "polusFireBuble",
+            "tag": "polusFireBuble"
+        },
+        {
+            "type": "sprite",
+            "id": "polusFloor",
+            "tag": "polusFloor"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "polusLight",
+            "tag": "polusLight"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "name",
+            "expression": "getObjectOrder('polusFloor') - 1",
+            "call": "setObjectOrder(name,getObjectOrder('polusFloor') - 1)",
+            "value": 1
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "polusBG",
+            "image": "polus/wallBP",
+            "x": -600.0,
+            "y": -800.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "fire",
+                    "prefix": "Back wall and lava",
+                    "fps": 38.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -44.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -44.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -44.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -146.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -146.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -146.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                },
+                {
+                    "image": "stages/polus/wallBP/polus3_polusBG_6cca81bf/Back wall and lava0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -72.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusFireBuble",
+            "image": "polus/bubbles",
+            "x": 800.0,
+            "y": 850.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "fire",
+                    "prefix": "Lava Bubbles",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0000_0000.png",
+                    "tX": -146.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0000_0000.png",
+                    "tX": -146.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0002_0002.png",
+                    "tX": -144.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0003_0003.png",
+                    "tX": -137.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0004_0004.png",
+                    "tX": -134.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0005_0005.png",
+                    "tX": -16.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0006_0006.png",
+                    "tX": -16.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0007_0007.png",
+                    "tX": -14.999999999999998,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0008_0008.png",
+                    "tX": -10.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0009_0009.png",
+                    "tX": -8.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0010_0010.png",
+                    "tX": -8.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0011_0011.png",
+                    "tX": -6.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0012_0012.png",
+                    "tX": -2.0,
+                    "tY": -14.999999999999998
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0013_0013.png",
+                    "tX": 0.0,
+                    "tY": -14.999999999999998
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0014_0014.png",
+                    "tX": 0.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0015_0015.png",
+                    "tX": -2.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0016_0016.png",
+                    "tX": -2.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0017_0017.png",
+                    "tX": -3.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0018_0018.png",
+                    "tX": -3.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0019_0019.png",
+                    "tX": -186.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0020_0020.png",
+                    "tX": -187.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0021_0021.png",
+                    "tX": -187.0,
+                    "tY": -34.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0022_0022.png",
+                    "tX": -1072.0,
+                    "tY": -76.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0022_0022.png",
+                    "tX": -1072.0,
+                    "tY": -76.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0024_0024.png",
+                    "tX": -1075.0,
+                    "tY": -75.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0025_0025.png",
+                    "tX": -1075.0,
+                    "tY": -77.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0026_0026.png",
+                    "tX": -1076.0,
+                    "tY": -79.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0026_0026.png",
+                    "tX": -1076.0,
+                    "tY": -79.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0028_0028.png",
+                    "tX": -1215.0,
+                    "tY": -86.0
+                },
+                {
+                    "image": "stages/polus/bubbles/polus3_polusFireBuble_df6126cb/Lava Bubbles0029_0029.png",
+                    "tX": -1215.0,
+                    "tY": -86.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusFloor",
+            "image": "polus/platform",
+            "x": 1050.0,
+            "y": 650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "polusLight",
+            "image": "polus/LAVA OVERLAY IN GAME__gdevopt_406bcf2081c133",
+            "x": 550.0,
+            "y": -167.6,
+            "scaleX": 2707.5,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.9,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -100,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

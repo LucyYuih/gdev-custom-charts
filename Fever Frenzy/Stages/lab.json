@@ -1,0 +1,512 @@
+{
+    "stage_name": "lab",
+    "zoom": 0.4,
+    "positions": {
+        "boyfriend": [
+            2165,
+            725
+        ],
+        "girlfriend": [
+            1510,
+            660
+        ],
+        "opponent": [
+            1160,
+            810
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1510,
+                660
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1160,
+                810
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                2165,
+                725
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "creatura",
+            "tag": "creatura"
+        },
+        {
+            "type": "sprite",
+            "id": "candles3",
+            "tag": "candles3"
+        },
+        {
+            "type": "sprite",
+            "id": "candles1",
+            "tag": "candles1"
+        },
+        {
+            "type": "sprite",
+            "id": "candles2",
+            "tag": "candles2"
+        },
+        {
+            "type": "sprite",
+            "id": "monitors",
+            "tag": "monitors"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "bg",
+            "image": "minus/bg",
+            "x": -245.0,
+            "y": -180.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "creatura",
+            "image": "minus/creatura",
+            "x": 535.0,
+            "y": 450.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "craetura instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10006_0006.png",
+                    "tX": 0.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": -47.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10008_0008.png",
+                    "tX": 0.0,
+                    "tY": -47.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10012_0012.png",
+                    "tX": 0.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10012_0012.png",
+                    "tX": 0.0,
+                    "tY": -49.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10014_0014.png",
+                    "tX": 0.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10014_0014.png",
+                    "tX": 0.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/creatura/lab_creatura_2a144e9c/craetura instance 10016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "candles3",
+            "image": "minus/candles3",
+            "x": 830.0,
+            "y": 775.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "candles3 instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles3/lab_candles3_fb33d1a6/candles3 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "candles1",
+            "image": "minus/candles1",
+            "x": 2450.0,
+            "y": 120.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "candles1 instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles1/lab_candles1_56809dac/candles1 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "candles2",
+            "image": "minus/candles2",
+            "x": 2100.0,
+            "y": 870.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "candles2 instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/minus/candles2/lab_candles2_332f8925/candles2 instance 10004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "monitors",
+            "image": "minus/monitors",
+            "x": -50.0,
+            "y": 685.0,
+            "scaleX": 1.55,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "screen thing instance ",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/minus/monitors/lab_monitors_86e4c91e/screen thing instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/minus/monitors/lab_monitors_86e4c91e/screen thing instance 10000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/minus/monitors/lab_monitors_86e4c91e/screen thing instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/minus/monitors/lab_monitors_86e4c91e/screen thing instance 10002_0002.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -600,
+            30
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            0,
+            -280
+        ],
+        "speed": 1.8
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

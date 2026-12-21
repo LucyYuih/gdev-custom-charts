@@ -1,0 +1,777 @@
+{
+    "stage_name": "finalem",
+    "zoom": 0.55,
+    "positions": {
+        "boyfriend": [
+            1250,
+            540
+        ],
+        "girlfriend": [
+            530,
+            530
+        ],
+        "opponent": [
+            0,
+            530
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 6,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                530,
+                530
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                0,
+                530
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1250,
+                540
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bgg",
+            "tag": "bgg"
+        },
+        {
+            "type": "sprite",
+            "id": "dead",
+            "tag": "dead"
+        },
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "lamp",
+            "tag": "lamp"
+        },
+        {
+            "type": "sprite",
+            "id": "finaleBorders",
+            "tag": "finaleBorders"
+        },
+        {
+            "type": "sprite",
+            "id": "defeatBG",
+            "tag": "defeatBG"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "splat",
+            "tag": "splat"
+        },
+        {
+            "type": "sprite",
+            "id": "fore",
+            "tag": "fore"
+        },
+        {
+            "type": "sprite",
+            "id": "dark",
+            "tag": "dark"
+        },
+        {
+            "type": "sprite",
+            "id": "light",
+            "tag": "light"
+        },
+        {
+            "type": "sprite",
+            "id": "defeatLight",
+            "tag": "defeatLight"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "bgg",
+            "image": "finale/bgg",
+            "x": -600.0,
+            "y": -400.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "dead",
+            "image": "finale/dead",
+            "x": 800.0,
+            "y": -270.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg",
+            "image": "finale/bg__gdevopt_d4c714edb1ad52",
+            "x": -710.8,
+            "y": -478.3,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lamp",
+            "image": "finale/lamp",
+            "x": 1190.0,
+            "y": -280.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "finaleBorders",
+            "image": "skeld/bars__gdevopt_0193e4514611c2",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1280.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "defeatBG",
+            "image": "defeat/defeat",
+            "x": -450.0,
+            "y": -150.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bg",
+                    "prefix": "defeat",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/defeat/defeat/finalem_defeatBG_dc1bd791/defeat0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "splat",
+            "image": "finale/splat",
+            "x": 370.0,
+            "y": 1200.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 9,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "fore",
+            "image": "finale/fore",
+            "x": -750.0,
+            "y": 160.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.1,
+            "scrollY": 1.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "dark",
+            "image": "finale/dark__gdevopt_babc320bba90b3",
+            "x": -712.3,
+            "y": -343.4,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.05,
+            "scrollY": 1.05,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "multiply",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 6,
+            "zOrder": 11,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "light",
+            "image": "finale/light",
+            "x": -230.0,
+            "y": -100.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.05,
+            "scrollY": 1.05,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 12,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "light",
+                    "prefix": "light",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0000_0000.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0001_0001.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0002_0002.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0003_0003.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0004_0004.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0005_0005.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0006_0006.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0007_0007.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0008_0008.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0015_0015.png",
+                    "tX": -174.0,
+                    "tY": -92.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/finale/light/finalem_light_9b554dab/light0009_0009.png",
+                    "tX": -156.0,
+                    "tY": -71.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "defeatLight",
+            "image": "defeat/iluminao omaga__gdevopt_68fe8d53beec6d",
+            "x": -506.0,
+            "y": 96.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 10,
+            "zOrder": 13,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

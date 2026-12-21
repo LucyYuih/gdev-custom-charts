@@ -1,0 +1,242 @@
+{
+    "stage_name": "defeat",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            1000,
+            100
+        ],
+        "girlfriend": [
+            400,
+            100
+        ],
+        "opponent": [
+            210,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                100
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                210,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1000,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "defeatBG",
+            "tag": "defeatBG"
+        },
+        {
+            "type": "sprite",
+            "id": "defeatMountain",
+            "tag": "defeatMountain"
+        },
+        {
+            "type": "sprite",
+            "id": "defeatBody",
+            "tag": "defeatBody"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "defeatBodyFront",
+            "tag": "defeatBodyFront"
+        },
+        {
+            "type": "sprite",
+            "id": "defeatLight",
+            "tag": "defeatLight"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "defeatBG",
+            "image": "defeatfnf",
+            "x": -600.0,
+            "y": -300.0,
+            "scaleX": 2.3,
+            "scaleY": 2.3,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bg",
+                    "prefix": "defeat",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "defeatMountain",
+            "image": "defeat/lol thing",
+            "x": -500.0,
+            "y": 150.0,
+            "scaleX": 1.3,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "defeatBody",
+            "image": "defeat/deadBG",
+            "x": -620.0,
+            "y": 400.0,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "defeatBodyFront",
+            "image": "defeat/deadFG__gdevopt_c10455374af970",
+            "x": -666.0,
+            "y": 713.2,
+            "scaleX": 0.4,
+            "scaleY": 0.4,
+            "scrollX": 1.2,
+            "scrollY": 1.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "defeatLight",
+            "image": "defeat/iluminao omaga__gdevopt_68fe8d53beec6d",
+            "x": -430.0,
+            "y": -120.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -280,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            100,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

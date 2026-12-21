@@ -1,0 +1,5 @@
+function onUpdate(elapsed)
+if curStep == 264 or curStep == 280 or curStep == 296 or curStep == 312 or curStep == 776 or curStep == 792 or curStep == 808 or curStep == 824 or curStep == 840 or curStep == 856 or curStep == 872 or curStep == 640 or curStep == 166 or curStep == 896 or curStep == 2176 or curStep == 1288 or curStep == 1304 or curStep == 1320 or curStep == 1336 or curStep == 1352 or curStep == 1368 or curStep == 1384 or curStep == 1672 or curStep == 1688 or curStep == 1704 or curStep == 1720 or curStep == 1736 or curStep == 1752 or curStep == 1784 or curStep == 1800 or curStep == 1816 or curStep == 1832 or curStep == 1848 or curStep == 1864 or curStep == 1880 or curStep == 1896 or curStep == 1928 or curStep == 1944 or curStep == 1960 or curStep == 1976 or curStep == 1992 or curStep == 2008 or curStep == 2024 or curStep == 2040 or curStep == 2056 or curStep == 2072 or curStep == 2088 or curStep == 2104 or curStep == 2120 or curStep == 2136 or curStep == 2152 or curStep == 2168 then
+			doTweenZoom('camTween', 'camHUD', 1.1, 0.001, 'BounceOut')
+end
+end

@@ -1,0 +1,492 @@
+{
+    "stage_name": "grey",
+    "zoom": 0.8,
+    "positions": {
+        "boyfriend": [
+            1900,
+            300
+        ],
+        "girlfriend": [
+            1300,
+            350
+        ],
+        "opponent": [
+            930,
+            300
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1300,
+                350
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                930,
+                300
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1900,
+                300
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "greyBG",
+            "tag": "greyBG"
+        },
+        {
+            "type": "sprite",
+            "id": "greyGlowy",
+            "tag": "greyGlowy"
+        },
+        {
+            "type": "sprite",
+            "id": "blackGray",
+            "tag": "blackGray"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "greyBody",
+            "tag": "greyBody"
+        },
+        {
+            "type": "sprite",
+            "id": "greyLight",
+            "tag": "greyLight"
+        },
+        {
+            "type": "sprite",
+            "id": "greyLight2",
+            "tag": "greyLight2"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "greyBG",
+            "image": "airship/graybg",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "greyGlowy",
+            "image": "airship/grayglowy",
+            "x": 1930.0,
+            "y": 400.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "glowy",
+                    "prefix": "jar??",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0000_0000.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0000_0000.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0002_0002.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0003_0003.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0004_0004.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0004_0004.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0006_0006.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0006_0006.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0008_0008.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0009_0009.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0010_0010.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0010_0010.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0012_0012.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0012_0012.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0014_0014.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0015_0015.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0016_0016.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0016_0016.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0018_0018.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0018_0018.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0020_0020.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0021_0021.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0022_0022.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0022_0022.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0024_0024.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0024_0024.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0026_0026.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/airship/grayglowy/grey_greyGlowy_8d74fbc3/jar0027_0027.png",
+                    "tX": -34.0,
+                    "tY": -18.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "blackGray",
+            "image": "airship/grayblack",
+            "x": 240.0,
+            "y": 350.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "whoisthismf",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0002_0002.png",
+                    "tX": -1.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0003_0003.png",
+                    "tX": -1.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0004_0004.png",
+                    "tX": -1.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0004_0004.png",
+                    "tX": -1.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0006_0006.png",
+                    "tX": -9.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0008_0008.png",
+                    "tX": -10.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0009_0009.png",
+                    "tX": -10.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0010_0010.png",
+                    "tX": -11.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0011_0011.png",
+                    "tX": -11.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0011_0011.png",
+                    "tX": -11.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/airship/grayblack/grey_blackGray_1ab17095/whoisthismf0011_0011.png",
+                    "tX": -11.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "greyBody",
+            "image": "airship/grayfg__gdevopt_6142afe7e472c9",
+            "x": 1154.0,
+            "y": 988.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.1,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "greyLight",
+            "image": "airship/graymultiply",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "multiply",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "greyLight2",
+            "image": "airship/grayoverlay",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.2,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "multiply",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

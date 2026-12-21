@@ -1,0 +1,2365 @@
+{
+    "stage_name": "fever7-2-old",
+    "zoom": 0.42,
+    "positions": {
+        "boyfriend": [
+            2270.0,
+            1000.0
+        ],
+        "girlfriend": [
+            1710.0,
+            965.0
+        ],
+        "opponent": [
+            1415.0,
+            890.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 16,
+            "visible": true,
+            "orderExpression": "17",
+            "position": [
+                1710.0,
+                965.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 17,
+            "visible": true,
+            "orderExpression": "getObjectOrder('gfGroup')+1",
+            "position": [
+                2270.0,
+                1000.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 24,
+            "visible": true,
+            "orderExpression": "23",
+            "position": [
+                1415.0,
+                890.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "ads",
+            "tag": "ads"
+        },
+        {
+            "type": "sprite",
+            "id": "Shino_ad",
+            "tag": "Shino_ad"
+        },
+        {
+            "type": "sprite",
+            "id": "peakek",
+            "tag": "peakek"
+        },
+        {
+            "type": "sprite",
+            "id": "back_bg",
+            "tag": "back_bg"
+        },
+        {
+            "type": "sprite",
+            "id": "debris_bg",
+            "tag": "debris_bg"
+        },
+        {
+            "type": "sprite",
+            "id": "RaeCody_ad",
+            "tag": "RaeCody_ad"
+        },
+        {
+            "type": "sprite",
+            "id": "foodtruck",
+            "tag": "foodtruck"
+        },
+        {
+            "type": "sprite",
+            "id": "car_1",
+            "tag": "car_1"
+        },
+        {
+            "type": "sprite",
+            "id": "car_2",
+            "tag": "car_2"
+        },
+        {
+            "type": "sprite",
+            "id": "car_3",
+            "tag": "car_3"
+        },
+        {
+            "type": "sprite",
+            "id": "lightgreen",
+            "tag": "lightgreen"
+        },
+        {
+            "type": "sprite",
+            "id": "back",
+            "tag": "back"
+        },
+        {
+            "type": "sprite",
+            "id": "taki_ad",
+            "tag": "taki_ad"
+        },
+        {
+            "type": "sprite",
+            "id": "lightred",
+            "tag": "lightred"
+        },
+        {
+            "type": "sprite",
+            "id": "milk_ad",
+            "tag": "milk_ad"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "front_stuff",
+            "tag": "front_stuff"
+        },
+        {
+            "type": "sprite",
+            "id": "top_glow",
+            "tag": "top_glow"
+        },
+        {
+            "type": "sprite",
+            "id": "hallow_ad",
+            "tag": "hallow_ad"
+        },
+        {
+            "type": "sprite",
+            "id": "roll_ad",
+            "tag": "roll_ad"
+        },
+        {
+            "type": "sprite",
+            "id": "front",
+            "tag": "front"
+        },
+        {
+            "type": "sprite",
+            "id": "building_lights",
+            "tag": "building_lights"
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "glow",
+            "tag": "glow"
+        },
+        {
+            "type": "sprite",
+            "id": "split1",
+            "tag": "split1"
+        },
+        {
+            "type": "sprite",
+            "id": "half-car",
+            "tag": "half-car"
+        },
+        {
+            "type": "sprite",
+            "id": "perspectiveF",
+            "tag": "perspectiveF"
+        },
+        {
+            "type": "sprite",
+            "id": "perspectiveR",
+            "tag": "perspectiveR"
+        },
+        {
+            "type": "sprite",
+            "id": "perspectiveRCar",
+            "tag": "perspectiveRCar"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "sky",
+            "expression": "0",
+            "call": "setObjectOrder('sky', 0)",
+            "value": 0
+        },
+        {
+            "target": "ads",
+            "expression": "2",
+            "call": "setObjectOrder('ads', 2)",
+            "value": 2
+        },
+        {
+            "target": "Shino_ad",
+            "expression": "3",
+            "call": "setObjectOrder('Shino_ad', 3)",
+            "value": 3
+        },
+        {
+            "target": "peakek",
+            "expression": "4",
+            "call": "setObjectOrder('peakek', 4)",
+            "value": 4
+        },
+        {
+            "target": "back_bg",
+            "expression": "5",
+            "call": "setObjectOrder('back_bg', 5)",
+            "value": 5
+        },
+        {
+            "target": "debris_bg",
+            "expression": "6",
+            "call": "setObjectOrder('debris_bg', 6)",
+            "value": 6
+        },
+        {
+            "target": "RaeCody_ad",
+            "expression": "7",
+            "call": "setObjectOrder('RaeCody_ad', 7)",
+            "value": 7
+        },
+        {
+            "target": "foodtruck",
+            "expression": "8",
+            "call": "setObjectOrder('foodtruck', 8)",
+            "value": 8
+        },
+        {
+            "target": "car_1",
+            "expression": "9",
+            "call": "setObjectOrder('car_1', 9)",
+            "value": 9
+        },
+        {
+            "target": "car_2",
+            "expression": "10",
+            "call": "setObjectOrder('car_2', 10)",
+            "value": 10
+        },
+        {
+            "target": "car_3",
+            "expression": "11",
+            "call": "setObjectOrder('car_3', 11)",
+            "value": 11
+        },
+        {
+            "target": "lightgreen",
+            "expression": "12",
+            "call": "setObjectOrder('lightgreen', 12)",
+            "value": 12
+        },
+        {
+            "target": "back",
+            "expression": "13",
+            "call": "setObjectOrder('back', 13)",
+            "value": 13
+        },
+        {
+            "target": "taki_ad",
+            "expression": "14",
+            "call": "setObjectOrder('taki_ad', 14)",
+            "value": 14
+        },
+        {
+            "target": "lightred",
+            "expression": "15",
+            "call": "setObjectOrder('lightred', 15)",
+            "value": 15
+        },
+        {
+            "target": "milk_ad",
+            "expression": "16",
+            "call": "setObjectOrder('milk_ad', 16)",
+            "value": 16
+        },
+        {
+            "target": "gfGroup",
+            "expression": "17",
+            "call": "setObjectOrder('gfGroup', 17)",
+            "value": 17
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "18",
+            "call": "setObjectOrder('boyfriendGroup', 18)",
+            "value": 18
+        },
+        {
+            "target": "front_stuff",
+            "expression": "19",
+            "call": "setObjectOrder('front_stuff', 19)",
+            "value": 19
+        },
+        {
+            "target": "top_glow",
+            "expression": "20",
+            "call": "setObjectOrder('top_glow', 20)",
+            "value": 20
+        },
+        {
+            "target": "hallow_ad",
+            "expression": "21",
+            "call": "setObjectOrder('hallow_ad', 21)",
+            "value": 21
+        },
+        {
+            "target": "roll_ad",
+            "expression": "22",
+            "call": "setObjectOrder('roll_ad', 22)",
+            "value": 22
+        },
+        {
+            "target": "front",
+            "expression": "24",
+            "call": "setObjectOrder('front', 24)",
+            "value": 24
+        },
+        {
+            "target": "building_lights",
+            "expression": "25",
+            "call": "setObjectOrder('building_lights', 25)",
+            "value": 25
+        },
+        {
+            "target": "dadGroup",
+            "expression": "23",
+            "call": "setObjectOrder('dadGroup', 23)",
+            "value": 23
+        },
+        {
+            "target": "glow",
+            "expression": "26",
+            "call": "setObjectOrder('glow', 26)",
+            "value": 26
+        },
+        {
+            "target": "blackLayer",
+            "expression": "27",
+            "call": "setObjectOrder('blackLayer', 27)",
+            "value": 27
+        },
+        {
+            "target": "split1",
+            "expression": "28",
+            "call": "setObjectOrder('split1', 28)",
+            "value": 28
+        },
+        {
+            "target": "half-car",
+            "expression": "29",
+            "call": "setObjectOrder('half-car', 29)",
+            "value": 29
+        },
+        {
+            "target": "blackLayer1",
+            "expression": "30",
+            "call": "setObjectOrder('blackLayer1', 30)",
+            "value": 30
+        },
+        {
+            "target": "perspectiveF",
+            "expression": "31",
+            "call": "setObjectOrder('perspectiveF', 31)",
+            "value": 31
+        },
+        {
+            "target": "perspectiveR",
+            "expression": "32",
+            "call": "setObjectOrder('perspectiveR', 32)",
+            "value": 32
+        },
+        {
+            "target": "perspectiveRCar",
+            "expression": "getObjectOrder('perspectiveR')+4",
+            "call": "setObjectOrder('perspectiveRCar', getObjectOrder('perspectiveR')+4)",
+            "value": 34
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('perspectiveF')+114515",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('perspectiveF')+114515)",
+            "value": 114543
+        },
+        {
+            "target": "dadGroup",
+            "expression": "23",
+            "call": "setObjectOrder('dadGroup', 23)",
+            "value": 23
+        },
+        {
+            "target": "dadGroup",
+            "expression": "34",
+            "call": "setObjectOrder('dadGroup', 34)",
+            "value": 34
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "18",
+            "call": "setObjectOrder('boyfriendGroup', 18)",
+            "value": 18
+        },
+        {
+            "target": "dadGroup",
+            "expression": "getObjectOrder('half-car')-1",
+            "call": "setObjectOrder('dadGroup', getObjectOrder('half-car')-1)",
+            "value": 25
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('half-car')-1",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('half-car')-1)",
+            "value": 26
+        },
+        {
+            "target": "dadGroup",
+            "expression": "23",
+            "call": "setObjectOrder('dadGroup', 23)",
+            "value": 23
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "18",
+            "call": "setObjectOrder('boyfriendGroup', 18)",
+            "value": 18
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "getObjectOrder('gfGroup')+1",
+            "call": "setObjectOrder('boyfriendGroup', getObjectOrder('gfGroup')+1)",
+            "value": 17
+        },
+        {
+            "target": "front_stuff",
+            "expression": "getObjectOrder('boyfriendGroup')+1",
+            "call": "setObjectOrder('front_stuff', getObjectOrder('boyfriendGroup')+1)",
+            "value": 18
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "c354r/sky__gdevopt_0859221515a7e0",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "ads",
+            "image": "c354r/ads__gdevopt_9ecb7c99b0b0dc",
+            "x": 60.0,
+            "y": 120.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Shino_ad",
+            "image": "c354r/Shino_ad",
+            "x": 2530.0,
+            "y": 415.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/Shino_ad/fever7-2-old_Shino_ad_57ce75c2/shino0023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "peakek",
+            "image": "c354r/peakek",
+            "x": 1975.0,
+            "y": 175.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "4",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0024_0024.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0026_0026.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0027_0027.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0029_0029.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0030_0030.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0031_0031.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0032_0032.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0034_0034.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0035_0035.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0037_0037.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0038_0038.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/peakek/fever7-2-old_peakek_58350206/building0040_0040.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "back_bg",
+            "image": "c354r/back_bg",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "debris_bg",
+            "image": "c354r/debris_bg__gdevopt_1f36f6cf4660e4",
+            "x": 656.0,
+            "y": 1024.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 5,
+            "orderExpression": "6",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "RaeCody_ad",
+            "image": "c354r/RaeCody_ad",
+            "x": 2535.0,
+            "y": 90.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": "7",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/RaeCody_ad/fever7-2-old_RaeCody_ad_86e25613/soulsplit0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "foodtruck",
+            "image": "c354r/foodtruck",
+            "x": 3075.0,
+            "y": 995.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 7,
+            "orderExpression": "8",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0000_0000.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0000_0000.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0002_0002.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0002_0002.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0004_0004.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0004_0004.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/foodtruck/fever7-2-old_foodtruck_1855446b/food truck0006_0006.png",
+                    "tX": -19.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "car_1",
+            "image": "c354r/car_1__gdevopt_9dcc0ba8624eae",
+            "x": -565.0,
+            "y": 1285.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 8,
+            "orderExpression": "9",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "car_2",
+            "image": "c354r/car_2__gdevopt_341e1442fb181f",
+            "x": -627.0,
+            "y": 1270.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 9,
+            "orderExpression": "10",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "car_3",
+            "image": "c354r/car_3__gdevopt_7a5564cacddd15",
+            "x": -576.0,
+            "y": 1175.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 10,
+            "orderExpression": "11",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lightgreen",
+            "image": "c354r/lightgreen__gdevopt_3b105827b7d792",
+            "x": 2701.0,
+            "y": 230.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 11,
+            "orderExpression": "12",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "back",
+            "image": "c354r/back",
+            "x": 795.0,
+            "y": 1070.0,
+            "scaleX": 2.6,
+            "scaleY": 2.6,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 12,
+            "orderExpression": "13",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0004_0004.png",
+                    "tX": -1.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0004_0004.png",
+                    "tX": -1.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/back/fever7-2-old_back_f358e17c/bg charactr0006_0006.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "taki_ad",
+            "image": "c354r/taki_ad",
+            "x": 3515.0,
+            "y": 90.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 13,
+            "orderExpression": "14",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/taki_ad/fever7-2-old_taki_ad_d6eea845/tacky tacky tacky sweet like laff0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lightred",
+            "image": "c354r/lightred",
+            "x": 2765.0,
+            "y": 230.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 14,
+            "orderExpression": "15",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "milk_ad",
+            "image": "c354r/milk_ad",
+            "x": 575.0,
+            "y": 105.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 15,
+            "orderExpression": "16",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/milk_ad/fever7-2-old_milk_ad_0b235b09/straw ad0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "front_stuff",
+            "image": "c354r/front_stuff__gdevopt_085c263acbb3a0",
+            "x": 420.0,
+            "y": 283.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 18,
+            "orderExpression": "getObjectOrder('boyfriendGroup')+1",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "top_glow",
+            "image": "c354r/top_glow__gdevopt_c46223de046356",
+            "x": 100.0,
+            "y": 5.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 19,
+            "orderExpression": "20",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "hallow_ad",
+            "image": "c354r/hallow_ad",
+            "x": -75.0,
+            "y": 110.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 20,
+            "orderExpression": "21",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/hallow_ad/fever7-2-old_hallow_ad_9c43d2df/hallow ad0023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "roll_ad",
+            "image": "c354r/roll_ad",
+            "x": 1070.0,
+            "y": 110.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 21,
+            "orderExpression": "22",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/roll_ad/fever7-2-old_roll_ad_f6bf1f38/roll ad0023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "front",
+            "image": "c354r/front",
+            "x": 395.0,
+            "y": 1485.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 22,
+            "orderExpression": "24",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0000_0000.png",
+                    "tX": -18.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0000_0000.png",
+                    "tX": -18.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0002_0002.png",
+                    "tX": -18.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0002_0002.png",
+                    "tX": -18.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/c354r/front/fever7-2-old_front_6d78d597/bg charcters front0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "building_lights",
+            "image": "c354r/building_lights__gdevopt_5ccf32fb090ff4",
+            "x": 1616.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 23,
+            "orderExpression": "25",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "glow",
+            "image": "c354r/glow__gdevopt_5ebab53b571444",
+            "x": -20.0,
+            "y": -25.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 25,
+            "orderExpression": "26",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "split1",
+            "image": "c354r/split1",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 2.7,
+            "scaleY": 2.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 26,
+            "orderExpression": "28",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "half-car",
+            "image": "c354r/half-car",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 2.7,
+            "scaleY": 2.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 27,
+            "orderExpression": "29",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "perspectiveF",
+            "image": "c354r/perspectiveF",
+            "x": 295.0,
+            "y": 70.0,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 28,
+            "orderExpression": "31",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "perspectiveR",
+            "image": "c354r/perspectiveR",
+            "x": 295.0,
+            "y": 70.0,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 29,
+            "orderExpression": "32",
+            "antialiasing": true,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "perspectiveRCar",
+            "image": "c354r/perspectiveRCar__gdevopt_0ca55e5346b343",
+            "x": 310.0,
+            "y": 832.5,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": null,
+            "zOrder": 30,
+            "orderExpression": "getObjectOrder('perspectiveR')+4",
+            "antialiasing": true,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -200.0,
+            0.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            0.0,
+            0.0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,318 @@
+{
+    "stage_name": "airshipRoom",
+    "zoom": 0.65,
+    "positions": {
+        "boyfriend": [
+            700,
+            90
+        ],
+        "girlfriend": [
+            135,
+            90
+        ],
+        "opponent": [
+            -220,
+            90
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                135,
+                90
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -220,
+                90
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                700,
+                90
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "airshipSky",
+            "tag": "airshipSky"
+        },
+        {
+            "type": "sprite",
+            "id": "airShipWindow",
+            "tag": "airShipWindow"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipBCloud",
+            "tag": "airshipBCloud"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipCloud2",
+            "tag": "airshipCloud2"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipCloud3",
+            "tag": "airshipCloud3"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipCloud",
+            "tag": "airshipCloud"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipBGround",
+            "tag": "airshipBGround"
+        },
+        {
+            "type": "sprite",
+            "id": "airshipGround",
+            "tag": "airshipGround"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "airshipSky",
+            "image": "airship/newAirship/fartingSky__gdevopt_05937384fa9e58",
+            "x": -800.0,
+            "y": -200.0,
+            "scaleX": 2059.5,
+            "scaleY": 31.857142857142858,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airShipWindow",
+            "image": "airship/newAirship/window",
+            "x": -1100.0,
+            "y": -900.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipBCloud",
+            "image": "airship/newAirship/backSkyyellow",
+            "x": -1190.0,
+            "y": 220.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 0.8,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipCloud2",
+            "image": "airship/newAirship/cloudYellow2",
+            "x": -900.0,
+            "y": 200.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipCloud3",
+            "image": "airship/newAirship/cloudYellow3",
+            "x": 1300.0,
+            "y": 220.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipCloud",
+            "image": "airship/newAirship/cloudYellow1",
+            "x": -1600.0,
+            "y": 200.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.85,
+            "scrollY": 0.85,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipBGround",
+            "image": "airship/newAirship/backDlowFloor__gdevopt_b30413cb296c02",
+            "x": -605.0,
+            "y": 313.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "airshipGround",
+            "image": "airship/newAirship/DlowFloor",
+            "x": -2480.0,
+            "y": 330.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            -20
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            -100
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,592 @@
+{
+    "stage_name": "fever2",
+    "zoom": 0.58,
+    "positions": {
+        "boyfriend": [
+            1400.5,
+            375.0
+        ],
+        "girlfriend": [
+            875.4166666666661,
+            287.16666666666697
+        ],
+        "opponent": [
+            717.5,
+            417.5
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": "4",
+            "position": [
+                875.4166666666661,
+                287.16666666666697
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": "6",
+            "position": [
+                1400.5,
+                375.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": "6",
+            "position": [
+                717.5,
+                417.5
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "city",
+            "tag": "city"
+        },
+        {
+            "type": "sprite",
+            "id": "spooky",
+            "tag": "spooky"
+        },
+        {
+            "type": "sprite",
+            "id": "spooky-dark",
+            "tag": "spooky-dark"
+        },
+        {
+            "type": "sprite",
+            "id": "GF_assetsd",
+            "tag": "GF_assetsd"
+        },
+        {
+            "type": "sprite",
+            "id": "GF_assets",
+            "tag": "GF_assets"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "city",
+            "expression": "0",
+            "call": "setObjectOrder('city', 0)",
+            "value": 0
+        },
+        {
+            "target": "spooky",
+            "expression": "1",
+            "call": "setObjectOrder('spooky', 1)",
+            "value": 1
+        },
+        {
+            "target": "spooky-dark",
+            "expression": "2",
+            "call": "setObjectOrder('spooky-dark', 2)",
+            "value": 2
+        },
+        {
+            "target": "gfGroup",
+            "expression": "4",
+            "call": "setObjectOrder('gfGroup', 4)",
+            "value": 4
+        },
+        {
+            "target": "GF_assetsd",
+            "expression": "3",
+            "call": "setObjectOrder('GF_assetsd', 3)",
+            "value": 3
+        },
+        {
+            "target": "GF_assets",
+            "expression": "5",
+            "call": "setObjectOrder('GF_assets', 5)",
+            "value": 5
+        },
+        {
+            "target": "dadGroup",
+            "expression": "6",
+            "call": "setObjectOrder('dadGroup', 6)",
+            "value": 6
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "6",
+            "call": "setObjectOrder('boyfriendGroup', 6)",
+            "value": 6
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "city",
+            "image": "spooky/city",
+            "x": 0.0,
+            "y": 40.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.05,
+            "scrollY": 1.05,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 0,
+            "orderExpression": "0",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "spooky",
+            "image": "spooky/spooky",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 1,
+            "orderExpression": "1",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "spooky-dark",
+            "image": "spooky/spooky-dark",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 2,
+            "orderExpression": "2",
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "GF_assetsd",
+            "image": "GF_assetsd",
+            "x": 895.4166666666661,
+            "y": 315.16666666666697,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 3,
+            "orderExpression": "3",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0005_0005.png",
+                    "tX": 0.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0006_0006.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0018_0018.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0019_0019.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assetsd/fever2_GF_assetsd_11eaab66/GF Dancing Beat0028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "GF_assets",
+            "image": "GF_assets",
+            "x": 895.4166666666661,
+            "y": 315.16666666666697,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 4,
+            "orderExpression": "5",
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0005_0005.png",
+                    "tX": 0.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0006_0006.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0018_0018.png",
+                    "tX": 0.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0019_0019.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0025_0025.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/GF_assets/fever2_GF_assets_33843fc7/GF Dancing Beat0028_0028.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -200.0,
+            -80.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            155.0,
+            100.0
+        ],
+        "speed": 2.0
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

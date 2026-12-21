@@ -1,0 +1,596 @@
+{
+    "stage_name": "void",
+    "zoom": 0.64,
+    "positions": {
+        "boyfriend": [
+            780,
+            730
+        ],
+        "girlfriend": [
+            360,
+            570
+        ],
+        "opponent": [
+            -70,
+            820
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                360,
+                570
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -70,
+                820
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                780,
+                730
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "white",
+            "tag": "white"
+        },
+        {
+            "type": "sprite",
+            "id": "void",
+            "tag": "void"
+        },
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "fg",
+            "tag": "fg"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "white",
+            "image": "white__gdevopt_f264b7ce78ff48",
+            "x": -1100.0,
+            "y": 0.0,
+            "scaleX": 3240.0,
+            "scaleY": 2100.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "void",
+            "image": "agoti/images/The_Void",
+            "x": -730.0,
+            "y": 400.0,
+            "scaleX": 2.5,
+            "scaleY": 2.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "void",
+                    "prefix": "VoidShift",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0001_0001.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0005_0005.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0006_0006.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0007_0007.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0008_0008.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0010_0010.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0011_0011.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0012_0012.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0013_0013.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0014_0014.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0018_0018.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0019_0019.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0020_0020.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0021_0021.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0022_0022.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0023_0023.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0024_0024.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0025_0025.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0026_0026.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0027_0027.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0028_0028.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0029_0029.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0030_0030.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0031_0031.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0032_0032.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0033_0033.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0034_0034.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0035_0035.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0036_0036.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0037_0037.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0038_0038.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0039_0039.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0040_0040.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0041_0041.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0042_0042.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0043_0043.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0044_0044.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0045_0045.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0046_0046.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0047_0047.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0048_0048.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0003_0003.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0050_0050.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0005_0005.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0006_0006.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0007_0007.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0054_0054.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0009_0009.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0010_0010.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0057_0057.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0012_0012.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0013_0013.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0060_0060.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0015_0015.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0016_0016.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0017_0017.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0064_0064.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0019_0019.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0020_0020.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0067_0067.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0022_0022.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0023_0023.png",
+                    "tX": 0.0,
+                    "tY": -58.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0024_0024.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0071_0071.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0026_0026.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0027_0027.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0074_0074.png",
+                    "tX": 0.0,
+                    "tY": -60.0
+                },
+                {
+                    "image": "stages/agoti/images/The_Void/void_void_6dd7abc1/VoidShift0029_0029.png",
+                    "tX": 0.0,
+                    "tY": -59.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg",
+            "image": "agoti/images/Void_Back__gdevopt_bae99be68a497f",
+            "x": -27.930000000000007,
+            "y": 647.84,
+            "scaleX": 0.47,
+            "scaleY": 0.47,
+            "scrollX": 0.9,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fg",
+            "image": "agoti/images/Void_Front__gdevopt_2f52810f209505",
+            "x": -1100.0,
+            "y": 1271.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            70,
+            20
+        ],
+        "girlfriend": [
+            1120,
+            600
+        ],
+        "opponent": [
+            0,
+            20
+        ],
+        "speed": 4
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

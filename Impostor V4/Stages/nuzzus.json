@@ -1,0 +1,1303 @@
+{
+    "stage_name": "nuzzus",
+    "zoom": 1,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            -250,
+            0
+        ],
+        "opponent": [
+            -195,
+            -100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -250,
+                0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -195,
+                -100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "nuzzuzBG",
+            "tag": "nuzzuzBG"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "nuzzuzBG",
+            "image": "skeld/nuzzus",
+            "x": -513.0,
+            "y": -500.0,
+            "scaleX": 5.0,
+            "scaleY": 5.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "bg",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0024_0024.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0024_0024.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0024_0024.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0027_0027.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0027_0027.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0027_0027.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0030_0030.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0030_0030.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0030_0030.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0033_0033.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0036_0036.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0039_0039.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0042_0042.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0042_0042.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0042_0042.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0045_0045.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0045_0045.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0045_0045.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0048_0048.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0051_0051.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0054_0054.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0057_0057.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0057_0057.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0057_0057.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0060_0060.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0060_0060.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0060_0060.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0063_0063.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0063_0063.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0063_0063.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0066_0066.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0066_0066.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0066_0066.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0069_0069.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0069_0069.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0069_0069.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0072_0072.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0072_0072.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0072_0072.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0075_0075.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0075_0075.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0075_0075.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0078_0078.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0078_0078.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0078_0078.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0081_0081.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0081_0081.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0081_0081.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0084_0084.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0084_0084.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0084_0084.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0087_0087.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0087_0087.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0087_0087.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0090_0090.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0090_0090.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0090_0090.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0093_0093.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0093_0093.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0093_0093.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0096_0096.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0096_0096.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0096_0096.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0099_0099.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0099_0099.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0099_0099.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0105_0105.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0105_0105.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0105_0105.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0108_0108.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0108_0108.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0108_0108.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0111_0111.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0111_0111.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0111_0111.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0114_0114.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0114_0114.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0114_0114.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0117_0117.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0117_0117.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0117_0117.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0120_0120.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0120_0120.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0120_0120.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0123_0123.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0123_0123.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0123_0123.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0126_0126.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0126_0126.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0126_0126.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0129_0129.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0129_0129.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0129_0129.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0132_0132.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0132_0132.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0132_0132.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0135_0135.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0135_0135.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0135_0135.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0138_0138.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0138_0138.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0138_0138.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0141_0141.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0141_0141.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0141_0141.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0144_0144.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0144_0144.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0144_0144.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0147_0147.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0147_0147.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0147_0147.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0150_0150.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0150_0150.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0150_0150.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0153_0153.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0153_0153.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0153_0153.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0156_0156.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0156_0156.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0156_0156.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0159_0159.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0159_0159.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0159_0159.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0162_0162.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0162_0162.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0162_0162.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0165_0165.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0165_0165.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0165_0165.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0168_0168.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0168_0168.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0168_0168.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0171_0171.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0171_0171.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0171_0171.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0174_0174.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0174_0174.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0174_0174.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0177_0177.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0177_0177.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0177_0177.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0180_0180.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0180_0180.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0180_0180.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0183_0183.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0183_0183.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0183_0183.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0186_0186.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0186_0186.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0186_0186.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0189_0189.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0189_0189.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0189_0189.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0192_0192.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0192_0192.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0192_0192.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0195_0195.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0195_0195.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0195_0195.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0198_0198.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0198_0198.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0198_0198.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0201_0201.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0201_0201.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0201_0201.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0204_0204.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0204_0204.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0204_0204.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0207_0207.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0207_0207.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0207_0207.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0210_0210.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0210_0210.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0210_0210.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0213_0213.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0213_0213.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0213_0213.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0216_0216.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0216_0216.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0216_0216.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0219_0219.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0219_0219.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0219_0219.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0222_0222.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0222_0222.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0222_0222.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0225_0225.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0225_0225.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0225_0225.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0228_0228.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0228_0228.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0228_0228.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0231_0231.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0231_0231.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/skeld/nuzzus/nuzzus_nuzzuzBG_3942a5bf/bg0231_0231.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

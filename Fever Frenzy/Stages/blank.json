@@ -1,0 +1,112 @@
+{
+    "stage_name": "blank",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            2150.0,
+            395.0
+        ],
+        "girlfriend": [
+            1330.0,
+            420.0
+        ],
+        "opponent": [
+            940.0,
+            210.0
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 0,
+            "visible": true,
+            "orderExpression": "8",
+            "position": [
+                1330.0,
+                420.0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": "9",
+            "position": [
+                940.0,
+                210.0
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": "10",
+            "position": [
+                2150.0,
+                395.0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "gfGroup",
+            "expression": "8",
+            "call": "setObjectOrder('gfGroup', 8)",
+            "value": 8
+        },
+        {
+            "target": "dadGroup",
+            "expression": "9",
+            "call": "setObjectOrder('dadGroup', 9)",
+            "value": 9
+        },
+        {
+            "target": "boyfriendGroup",
+            "expression": "10",
+            "call": "setObjectOrder('boyfriendGroup', 10)",
+            "value": 10
+        }
+    ],
+    "sprites": [],
+    "camera": {
+        "boyfriend": [
+            -400.0,
+            -200.0
+        ],
+        "girlfriend": [
+            0.0,
+            0.0
+        ],
+        "opponent": [
+            100.0,
+            30.0
+        ],
+        "speed": 1.2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

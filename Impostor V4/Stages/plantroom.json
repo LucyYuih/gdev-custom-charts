@@ -1,0 +1,3839 @@
+{
+    "stage_name": "plantroom",
+    "zoom": 0.5,
+    "positions": {
+        "boyfriend": [
+            600,
+            40
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            -400,
+            40
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 13,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                0,
+                0
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 14,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -400,
+                40
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 15,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                600,
+                40
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "plantSky",
+            "tag": "plantSky"
+        },
+        {
+            "type": "sprite",
+            "id": "plantCloudBack",
+            "tag": "plantCloudBack"
+        },
+        {
+            "type": "sprite",
+            "id": "plantCloudFront",
+            "tag": "plantCloudFront"
+        },
+        {
+            "type": "sprite",
+            "id": "plantCloudBig",
+            "tag": "plantCloudBig"
+        },
+        {
+            "type": "sprite",
+            "id": "plantGlass",
+            "tag": "plantGlass"
+        },
+        {
+            "type": "sprite",
+            "id": "plantGrey",
+            "tag": "plantGrey"
+        },
+        {
+            "type": "sprite",
+            "id": "greyImpostor",
+            "tag": "greyImpostor"
+        },
+        {
+            "type": "sprite",
+            "id": "plantVent",
+            "tag": "plantVent"
+        },
+        {
+            "type": "sprite",
+            "id": "plantReactor",
+            "tag": "plantReactor"
+        },
+        {
+            "type": "sprite",
+            "id": "plantLongusTomato",
+            "tag": "plantLongusTomato"
+        },
+        {
+            "type": "sprite",
+            "id": "plantPlant",
+            "tag": "plantPlant"
+        },
+        {
+            "type": "sprite",
+            "id": "plantLongusLeave",
+            "tag": "plantLongusLeave"
+        },
+        {
+            "type": "sprite",
+            "id": "plantTomatoDie",
+            "tag": "plantTomatoDie"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "plantRHM",
+            "tag": "plantRHM"
+        },
+        {
+            "type": "sprite",
+            "id": "plantBlue",
+            "tag": "plantBlue"
+        },
+        {
+            "type": "sprite",
+            "id": "plantPotFront",
+            "tag": "plantPotFront"
+        },
+        {
+            "type": "sprite",
+            "id": "plantVines",
+            "tag": "plantVines"
+        },
+        {
+            "type": "sprite",
+            "id": "plantLightBreak",
+            "tag": "plantLightBreak"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "plantSky",
+            "image": "mira/bg sky__gdevopt_38387f65ae8c03",
+            "x": -1475.0,
+            "y": -773.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantCloudBack",
+            "image": "mira/cloud fathest",
+            "x": -1300.0,
+            "y": -100.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantCloudFront",
+            "image": "mira/cloud front",
+            "x": -1200.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantCloudBig",
+            "image": "mira/bigcloud__gdevopt_98ec0013544ec9",
+            "x": 1354.0,
+            "y": -10.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantGlass",
+            "image": "mira/glasses",
+            "x": -1200.0,
+            "y": -750.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantGrey",
+            "image": "mira/crew",
+            "x": -260.0,
+            "y": -75.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "grey",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0000_0028.png",
+                    "tX": 0.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0000_0028.png",
+                    "tX": 0.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0002_0030.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0002_0030.png",
+                    "tX": -3.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0004_0032.png",
+                    "tX": -8.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0004_0032.png",
+                    "tX": -8.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0006_0034.png",
+                    "tX": -6.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0006_0034.png",
+                    "tX": -6.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0008_0036.png",
+                    "tX": -5.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0008_0036.png",
+                    "tX": -5.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0010_0038.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0010_0038.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0012_0040.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantGrey_5c306c22/grey0012_0040.png",
+                    "tX": -4.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "greyImpostor",
+            "image": "mira/grey_pretender",
+            "x": -520.0,
+            "y": -60.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "lol",
+                    "prefix": "gray anim",
+                    "fps": 24.0,
+                    "loop": false
+                },
+                {
+                    "name": "idle",
+                    "prefix": "gray anim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0000_0000.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0042_0042.png",
+                    "tX": -262.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0042_0042.png",
+                    "tX": -262.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0044_0044.png",
+                    "tX": -269.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0044_0044.png",
+                    "tX": -269.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0046_0046.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0046_0046.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0048_0048.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0048_0048.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0050_0050.png",
+                    "tX": -271.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0062_0062.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0062_0062.png",
+                    "tX": -271.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0064_0064.png",
+                    "tX": -268.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0064_0064.png",
+                    "tX": -268.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0066_0066.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0066_0066.png",
+                    "tX": -261.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0068_0068.png",
+                    "tX": -262.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0068_0068.png",
+                    "tX": -262.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0070_0070.png",
+                    "tX": -262.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0070_0070.png",
+                    "tX": -262.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0072_0072.png",
+                    "tX": -36.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0072_0072.png",
+                    "tX": -36.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0074_0074.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0074_0074.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0076_0076.png",
+                    "tX": -44.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0076_0076.png",
+                    "tX": -44.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0078_0078.png",
+                    "tX": -74.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0078_0078.png",
+                    "tX": -74.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0080_0080.png",
+                    "tX": -98.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0080_0080.png",
+                    "tX": -98.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0082_0082.png",
+                    "tX": -16.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0082_0082.png",
+                    "tX": -16.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0084_0084.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0084_0084.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0086_0086.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0086_0086.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/grey_pretender/plantroom_greyImpostor_3cbe5aca/gray anim0088_0088.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantVent",
+            "image": "mira/black_pretender",
+            "x": -100.0,
+            "y": -200.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "vent",
+                    "prefix": "black",
+                    "fps": 0.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0000_0000.png",
+                    "tX": -302.0,
+                    "tY": -473.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0000_0000.png",
+                    "tX": -302.0,
+                    "tY": -473.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0002_0002.png",
+                    "tX": -306.0,
+                    "tY": -343.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0002_0002.png",
+                    "tX": -306.0,
+                    "tY": -343.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0004_0004.png",
+                    "tX": -296.0,
+                    "tY": -424.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0004_0004.png",
+                    "tX": -296.0,
+                    "tY": -424.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0006_0006.png",
+                    "tX": -297.0,
+                    "tY": -414.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0015_0015.png",
+                    "tX": -307.0,
+                    "tY": -460.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0015_0015.png",
+                    "tX": -307.0,
+                    "tY": -460.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0017_0017.png",
+                    "tX": -298.0,
+                    "tY": -354.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0017_0017.png",
+                    "tX": -298.0,
+                    "tY": -354.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0019_0019.png",
+                    "tX": -296.0,
+                    "tY": -404.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0019_0019.png",
+                    "tX": -296.0,
+                    "tY": -404.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0021_0021.png",
+                    "tX": -295.0,
+                    "tY": -394.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0034_0034.png",
+                    "tX": -290.0,
+                    "tY": -196.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0034_0034.png",
+                    "tX": -290.0,
+                    "tY": -196.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0036_0036.png",
+                    "tX": -278.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0036_0036.png",
+                    "tX": -278.0,
+                    "tY": -56.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0038_0038.png",
+                    "tX": -244.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0038_0038.png",
+                    "tX": -244.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0040_0040.png",
+                    "tX": -253.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0041_0041.png",
+                    "tX": -256.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0042_0042.png",
+                    "tX": -256.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0043_0043.png",
+                    "tX": -254.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0044_0044.png",
+                    "tX": -255.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0045_0045.png",
+                    "tX": -235.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0045_0045.png",
+                    "tX": -235.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0047_0047.png",
+                    "tX": -237.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0047_0047.png",
+                    "tX": -237.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0049_0049.png",
+                    "tX": -184.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0049_0049.png",
+                    "tX": -184.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0051_0051.png",
+                    "tX": -151.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0051_0051.png",
+                    "tX": -151.0,
+                    "tY": -33.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0053_0053.png",
+                    "tX": -136.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0053_0053.png",
+                    "tX": -136.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0055_0055.png",
+                    "tX": -109.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0056_0056.png",
+                    "tX": -109.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0057_0057.png",
+                    "tX": -115.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0057_0057.png",
+                    "tX": -115.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0059_0059.png",
+                    "tX": -53.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0059_0059.png",
+                    "tX": -53.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0061_0061.png",
+                    "tX": -63.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0061_0061.png",
+                    "tX": -63.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0063_0063.png",
+                    "tX": -109.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0064_0064.png",
+                    "tX": -109.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0065_0065.png",
+                    "tX": -109.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0066_0066.png",
+                    "tX": -100.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0067_0067.png",
+                    "tX": -100.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0068_0068.png",
+                    "tX": -35.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0069_0069.png",
+                    "tX": -35.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0070_0070.png",
+                    "tX": -33.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0071_0071.png",
+                    "tX": -45.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0071_0071.png",
+                    "tX": -45.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0073_0073.png",
+                    "tX": -186.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0074_0074.png",
+                    "tX": -186.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0075_0075.png",
+                    "tX": -128.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0076_0076.png",
+                    "tX": -128.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0077_0077.png",
+                    "tX": -88.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0078_0078.png",
+                    "tX": -88.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0079_0079.png",
+                    "tX": -53.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0080_0080.png",
+                    "tX": -53.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0081_0081.png",
+                    "tX": -59.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0082_0082.png",
+                    "tX": -185.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0083_0083.png",
+                    "tX": -185.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/mira/black_pretender/plantroom_plantVent_df379f52/black0082_0082.png",
+                    "tX": -185.0,
+                    "tY": -22.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantReactor",
+            "image": "mira/what is this",
+            "x": 0.0,
+            "y": -650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantLongusTomato",
+            "image": "mira/crew",
+            "x": 740.0,
+            "y": -50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 10,
+            "zOrder": 9,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "tomatomongus",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0000_0042.png",
+                    "tX": -2.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0000_0042.png",
+                    "tX": -2.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0002_0044.png",
+                    "tX": 0.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0002_0044.png",
+                    "tX": 0.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0004_0046.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0004_0046.png",
+                    "tX": -2.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0006_0048.png",
+                    "tX": -6.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0006_0048.png",
+                    "tX": -6.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0008_0050.png",
+                    "tX": -9.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0008_0050.png",
+                    "tX": -9.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0010_0052.png",
+                    "tX": -10.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0010_0052.png",
+                    "tX": -10.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0012_0054.png",
+                    "tX": -10.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantLongusTomato_6120a974/tomatomongus0012_0054.png",
+                    "tX": -10.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantPlant",
+            "image": "mira/lmao__gdevopt_2a94c737537f2d",
+            "x": -760.0,
+            "y": 115.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 11,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantLongusLeave",
+            "image": "mira/longus_leave",
+            "x": 270.0,
+            "y": -30.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 12,
+            "zOrder": 11,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bye",
+                    "prefix": "longus anim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0000_0000.png",
+                    "tX": -480.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0040_0040.png",
+                    "tX": -474.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0040_0040.png",
+                    "tX": -474.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0042_0042.png",
+                    "tX": -470.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0042_0042.png",
+                    "tX": -470.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0042_0042.png",
+                    "tX": -470.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0045_0045.png",
+                    "tX": -444.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0045_0045.png",
+                    "tX": -444.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0047_0047.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0047_0047.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0049_0049.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0049_0049.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0049_0049.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0049_0049.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0049_0049.png",
+                    "tX": -446.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0054_0054.png",
+                    "tX": -428.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0054_0054.png",
+                    "tX": -428.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0054_0054.png",
+                    "tX": -428.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0057_0057.png",
+                    "tX": -480.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0057_0057.png",
+                    "tX": -480.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0059_0059.png",
+                    "tX": -472.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0059_0059.png",
+                    "tX": -472.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0061_0061.png",
+                    "tX": -470.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0070_0070.png",
+                    "tX": -484.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0070_0070.png",
+                    "tX": -484.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0072_0072.png",
+                    "tX": -479.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0072_0072.png",
+                    "tX": -479.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0074_0074.png",
+                    "tX": -479.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0075_0075.png",
+                    "tX": -479.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0076_0076.png",
+                    "tX": -485.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0077_0077.png",
+                    "tX": -485.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0078_0078.png",
+                    "tX": -486.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0087_0087.png",
+                    "tX": -464.0,
+                    "tY": -94.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0087_0087.png",
+                    "tX": -464.0,
+                    "tY": -94.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0089_0089.png",
+                    "tX": -223.0,
+                    "tY": -270.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0090_0090.png",
+                    "tX": -118.0,
+                    "tY": -248.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0091_0091.png",
+                    "tX": -74.0,
+                    "tY": -267.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/longus_leave/plantroom_plantLongusLeave_484d9f63/longus anim0092_0092.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantTomatoDie",
+            "image": "mira/tomato_pretender",
+            "x": 770.0,
+            "y": 135.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 13,
+            "zOrder": 12,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "bye",
+                    "prefix": "tomatongus anim",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0000_0000.png",
+                    "tX": -152.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0042_0042.png",
+                    "tX": -149.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0042_0042.png",
+                    "tX": -149.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0042_0042.png",
+                    "tX": -149.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0045_0045.png",
+                    "tX": -152.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0045_0045.png",
+                    "tX": -152.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0047_0047.png",
+                    "tX": -150.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0047_0047.png",
+                    "tX": -150.0,
+                    "tY": -46.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0049_0049.png",
+                    "tX": -148.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0049_0049.png",
+                    "tX": -148.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0051_0051.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0057_0057.png",
+                    "tX": -143.0,
+                    "tY": -67.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0057_0057.png",
+                    "tX": -143.0,
+                    "tY": -67.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0059_0059.png",
+                    "tX": -161.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0059_0059.png",
+                    "tX": -161.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0061_0061.png",
+                    "tX": -161.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0062_0062.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0062_0062.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0064_0064.png",
+                    "tX": -152.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0064_0064.png",
+                    "tX": -152.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0067_0067.png",
+                    "tX": -155.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0066_0066.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0091_0091.png",
+                    "tX": -143.0,
+                    "tY": -67.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0091_0091.png",
+                    "tX": -143.0,
+                    "tY": -67.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0093_0093.png",
+                    "tX": -161.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0094_0094.png",
+                    "tX": -161.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0095_0095.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0095_0095.png",
+                    "tX": -150.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0097_0097.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0097_0097.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0097_0097.png",
+                    "tX": -153.0,
+                    "tY": -50.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0100_0100.png",
+                    "tX": -133.0,
+                    "tY": -39.0
+                },
+                {
+                    "image": "stages/mira/tomato_pretender/plantroom_plantTomatoDie_069fa6e7/tomatongus anim0101_0101.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "plantRHM",
+            "image": "mira/crew",
+            "x": 1000.0,
+            "y": 125.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.2,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 14,
+            "zOrder": 16,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "RHM",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0000_0000.png",
+                    "tX": -16.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0000_0000.png",
+                    "tX": -16.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0002_0002.png",
+                    "tX": -11.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0002_0002.png",
+                    "tX": -11.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0004_0004.png",
+                    "tX": -15.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0006_0006.png",
+                    "tX": -18.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0006_0006.png",
+                    "tX": -18.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0008_0008.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0008_0008.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0010_0010.png",
+                    "tX": -18.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0010_0010.png",
+                    "tX": -18.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0012_0012.png",
+                    "tX": -18.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantRHM_123289ae/RHM0012_0012.png",
+                    "tX": -18.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "plantBlue",
+            "image": "mira/crew",
+            "x": -1300.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.2,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 15,
+            "zOrder": 17,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "blue",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0000_0014.png",
+                    "tX": 0.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0000_0014.png",
+                    "tX": 0.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0002_0016.png",
+                    "tX": 0.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0002_0016.png",
+                    "tX": 0.0,
+                    "tY": -35.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0004_0018.png",
+                    "tX": -1.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0004_0018.png",
+                    "tX": -1.0,
+                    "tY": -27.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/crew/plantroom_plantBlue_9952ed06/blue0008_0022.png",
+                    "tX": -5.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "plantPotFront",
+            "image": "mira/front pot",
+            "x": -1550.0,
+            "y": 650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.2,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 16,
+            "zOrder": 18,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "plantVines",
+            "image": "mira/vines",
+            "x": -1200.0,
+            "y": -1200.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.4,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 17,
+            "zOrder": 19,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "green",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/vines/plantroom_plantVines_9cc69082/green0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "plantLightBreak",
+            "image": "mira/pretender_dark",
+            "x": -800.0,
+            "y": -500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 18,
+            "zOrder": 20,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "light",
+                    "prefix": "amongdark",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0081_0081.png",
+                    "tX": -218.0,
+                    "tY": -78.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0102_0102.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0103_0103.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0104_0104.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0105_0105.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/mira/pretender_dark/plantroom_plantLightBreak_a992b74f/amongdark0106_0106.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -350,
+            -300
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            200,
+            -300
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,1887 @@
+{
+    "stage_name": "dokiclubroom-mc",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 16,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 17,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 20,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BG1",
+            "tag": "BG1"
+        },
+        {
+            "type": "sprite",
+            "id": "BG2",
+            "tag": "BG2"
+        },
+        {
+            "type": "sprite",
+            "id": "BG3",
+            "tag": "BG3"
+        },
+        {
+            "type": "sprite",
+            "id": "natsuki-1",
+            "tag": "natsuki-1"
+        },
+        {
+            "type": "sprite",
+            "id": "yuri-1",
+            "tag": "yuri-1"
+        },
+        {
+            "type": "sprite",
+            "id": "sayori-2",
+            "tag": "sayori-2"
+        },
+        {
+            "type": "sprite",
+            "id": "yuri-2",
+            "tag": "yuri-2"
+        },
+        {
+            "type": "sprite",
+            "id": "monika-5",
+            "tag": "monika-5"
+        },
+        {
+            "type": "sprite",
+            "id": "natsuki-3",
+            "tag": "natsuki-3"
+        },
+        {
+            "type": "sprite",
+            "id": "sayori-3",
+            "tag": "sayori-3"
+        },
+        {
+            "type": "sprite",
+            "id": "yuri-5",
+            "tag": "yuri-5"
+        },
+        {
+            "type": "sprite",
+            "id": "natsuki-4",
+            "tag": "natsuki-4"
+        },
+        {
+            "type": "sprite",
+            "id": "sayori-4",
+            "tag": "sayori-4"
+        },
+        {
+            "type": "sprite",
+            "id": "yuri-4",
+            "tag": "yuri-4"
+        },
+        {
+            "type": "sprite",
+            "id": "star",
+            "tag": "star"
+        },
+        {
+            "type": "sprite",
+            "id": "star2",
+            "tag": "star2"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "b",
+            "tag": "b"
+        },
+        {
+            "type": "sprite",
+            "id": "black60",
+            "tag": "black60"
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "BG4",
+            "tag": "BG4"
+        },
+        {
+            "type": "sprite",
+            "id": "BG69",
+            "tag": "BG69"
+        },
+        {
+            "type": "sprite",
+            "id": "BGCAT",
+            "tag": "BGCAT"
+        },
+        {
+            "type": "sprite",
+            "id": "stars",
+            "tag": "stars"
+        },
+        {
+            "type": "sprite",
+            "id": "stars2",
+            "tag": "stars2"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "black60",
+            "expression": "getObjectOrder('gfGroup')+1",
+            "call": "setObjectOrder('black60',getObjectOrder('gfGroup')+1)",
+            "value": 19
+        },
+        {
+            "target": "b",
+            "expression": "getObjectOrder('gfGroup')+1",
+            "call": "setObjectOrder('b',getObjectOrder('gfGroup')+1)",
+            "value": 18
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "BG1",
+            "image": "Doki/clubroom/DDLCfarbg",
+            "x": -187.0,
+            "y": -245.0,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG2",
+            "image": "Doki/clubroom/DDLCbg",
+            "x": -187.0,
+            "y": -245.0,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG3",
+            "image": "Doki/clubroom/clublights",
+            "x": -187.0,
+            "y": -245.0,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "natsuki-1",
+            "image": "Doki/bgdoki/natsuki",
+            "x": 1025.0,
+            "y": 170.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Natsu BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-1_58a21800/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "yuri-1",
+            "image": "Doki/bgdoki/yuri",
+            "x": -130.0,
+            "y": 45.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Yuri BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-1_c39f9941/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "sayori-2",
+            "image": "Doki/bgdoki/sayori",
+            "x": 1000.0,
+            "y": 135.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Sayori BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-2_ee6011d5/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "yuri-2",
+            "image": "Doki/bgdoki/yuri",
+            "x": 75.0,
+            "y": 45.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Yuri BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-2_dde7ec02/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "monika-5",
+            "image": "Doki/bgdoki/monika",
+            "x": 1150.0,
+            "y": 28.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Moni BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0000_0000.png",
+                    "tX": -21.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0000_0000.png",
+                    "tX": -21.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0002_0002.png",
+                    "tX": -19.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0002_0002.png",
+                    "tX": -19.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0006_0006.png",
+                    "tX": -18.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0006_0006.png",
+                    "tX": -18.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0008_0008.png",
+                    "tX": -19.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0008_0008.png",
+                    "tX": -19.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0008_0008.png",
+                    "tX": -19.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/monika/dokiclubroom-mc_monika-5_73b7ffc7/Moni BG0008_0008.png",
+                    "tX": -19.0,
+                    "tY": -8.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "natsuki-3",
+            "image": "Doki/bgdoki/natsuki",
+            "x": 1025.0,
+            "y": 170.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 9,
+            "zOrder": 8,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Natsu BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-3_91681aeb/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "sayori-3",
+            "image": "Doki/bgdoki/sayori",
+            "x": -100.0,
+            "y": 135.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 10,
+            "zOrder": 9,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Sayori BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-3_1a7b1c46/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "yuri-5",
+            "image": "Doki/bgdoki/yuri",
+            "x": 250.0,
+            "y": 35.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 11,
+            "zOrder": 10,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Yuri BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-5_676e5377/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "natsuki-4",
+            "image": "Doki/bgdoki/natsuki",
+            "x": 1025.0,
+            "y": 170.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 12,
+            "zOrder": 11,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Natsu BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0000_0000.png",
+                    "tX": -20.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0002_0002.png",
+                    "tX": -13.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0004_0004.png",
+                    "tX": -9.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0006_0006.png",
+                    "tX": -8.0,
+                    "tY": -2.9999999999999996
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/natsuki/dokiclubroom-mc_natsuki-4_b096e89f/Natsu BG0008_0008.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "sayori-4",
+            "image": "Doki/bgdoki/sayori",
+            "x": 90.0,
+            "y": 135.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 13,
+            "zOrder": 12,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Sayori BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0002_0002.png",
+                    "tX": -11.999999999999998,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0004_0004.png",
+                    "tX": -18.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0006_0006.png",
+                    "tX": -20.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/sayori/dokiclubroom-mc_sayori-4_34e65117/Sayori BG0008_0008.png",
+                    "tX": -20.0,
+                    "tY": -1.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "yuri-4",
+            "image": "Doki/bgdoki/yuri",
+            "x": -130.0,
+            "y": 45.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 14,
+            "zOrder": 13,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Yuri BG",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -15.000000000000002
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -5.999999999999999
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/bgdoki/yuri/dokiclubroom-mc_yuri-4_ee7a47fc/Yuri BG0008_0008.png",
+                    "tX": -1.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "star",
+            "image": "Doki/clubroom/YuriSparkleBG__gdevopt_852d6d2049052a",
+            "x": 53.0,
+            "y": 50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 19,
+            "zOrder": 14,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "star2",
+            "image": "Doki/clubroom/YuriSparkleBG__gdevopt_852d6d2049052a",
+            "x": 1333.0,
+            "y": 50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 20,
+            "zOrder": 15,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "b",
+            "image": "Doki/vignette",
+            "x": -150.0,
+            "y": 100.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 23,
+            "zOrder": 18,
+            "orderExpression": "getObjectOrder('gfGroup')+1",
+            "frontExpression": "false"
+        },
+        {
+            "tag": "black60",
+            "image": "backVignette",
+            "x": -740.0,
+            "y": 0.0,
+            "scaleX": 5888.0,
+            "scaleY": 5888.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 19,
+            "orderExpression": "getObjectOrder('gfGroup')+1",
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BG4",
+            "image": "Doki/clubroom/DesksFront__gdevopt_9708b2c3f5b300",
+            "x": -185.0,
+            "y": 859.4000000000001,
+            "scaleX": 1.6,
+            "scaleY": 1.6,
+            "scrollX": 1.3,
+            "scrollY": 1.3,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 15,
+            "zOrder": 21,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BG69",
+            "image": "Doki/clubroom/staticshock",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.35,
+            "visible": false,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 16,
+            "zOrder": 22,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "hueh",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/staticshock/dokiclubroom-mc_BG69_3459e45c/hueh0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "BGCAT",
+            "image": "Doki/clubroom/BakaBGDoodles",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 17,
+            "zOrder": 23,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Normal Overlay",
+                    "fps": 48.0,
+                    "loop": true
+                },
+                {
+                    "name": "idle-alt",
+                    "prefix": "Rock Overlay",
+                    "fps": 48.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0000_0000.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0009_0009.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0010_0010.png",
+                    "tX": -17.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0015_0015.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0019_0019.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Normal Overlay0020_0020.png",
+                    "tX": -9.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0000_0030.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0009_0039.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0010_0040.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0010_0040.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0010_0040.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0010_0040.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0010_0040.png",
+                    "tX": -16.0,
+                    "tY": -13.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0015_0045.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0015_0045.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0015_0045.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0015_0045.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0019_0049.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                },
+                {
+                    "image": "stages/Doki/clubroom/BakaBGDoodles/dokiclubroom-mc_BGCAT_6f5bcaf3/Rock Overlay0020_0050.png",
+                    "tX": -16.0,
+                    "tY": -25.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "stars",
+            "image": "Doki/clubroom/YuriSparkleFG__gdevopt_6752d71753f82f",
+            "x": 16.0,
+            "y": 38.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 21,
+            "zOrder": 24,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "stars2",
+            "image": "Doki/clubroom/YuriSparkleFG__gdevopt_6752d71753f82f",
+            "x": 1296.0,
+            "y": 38.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "camHud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 22,
+            "zOrder": 25,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}
