@@ -1,0 +1,215 @@
+{
+    "stage_name": "darkStaticStage",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "street",
+            "tag": "street"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "st",
+            "tag": "st"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "street",
+            "image": "streetdark",
+            "x": -600.0,
+            "y": -300.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "st",
+            "image": "staticEffect",
+            "x": -100.0,
+            "y": -80.0,
+            "scaleX": 0.735,
+            "scaleY": 0.735,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 1,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "first",
+                    "prefix": "Símbolo 1",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10000_0000.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10000_0000.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10002_0002.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10002_0002.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10004_0004.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10005_0005.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10005_0005.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10002_0002.png",
+                    "tX": -2.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10002_0002.png",
+                    "tX": -2.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10009_0009.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                },
+                {
+                    "image": "stages/staticEffect/darkStaticStage_st_dbc6675a/Smbolo 10010_0010.png",
+                    "tX": -2.0,
+                    "tY": -4.0
+                }
+            ],
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

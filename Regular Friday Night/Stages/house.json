@@ -1,0 +1,150 @@
+{
+    "stage_name": "house",
+    "zoom": 0.88,
+    "positions": {
+        "boyfriend": [
+            1420,
+            350
+        ],
+        "girlfriend": [
+            750,
+            300
+        ],
+        "opponent": [
+            450,
+            350
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                750,
+                300
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                450,
+                350
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1420,
+                350
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "regularbg",
+            "tag": "regularbg"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "table",
+            "tag": "table"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "regularbg",
+            "image": "house/regular bg",
+            "x": -30.0,
+            "y": -70.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "table",
+            "image": "house/regular table",
+            "x": 430.0,
+            "y": 810.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.1,
+            "scrollY": 1.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 1,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,228 @@
+{
+    "stage_name": "mukba",
+    "zoom": 1,
+    "positions": {
+        "boyfriend": [
+            1300,
+            -80
+        ],
+        "girlfriend": [
+            460,
+            130
+        ],
+        "opponent": [
+            640,
+            -140
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                460,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                640,
+                -140
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1300,
+                -80
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "whit",
+            "tag": "whit"
+        },
+        {
+            "type": "sprite",
+            "id": "amongle",
+            "tag": "amongle"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "wittable",
+            "tag": "wittable"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "whit",
+            "image": "bgmuk",
+            "x": 200.0,
+            "y": -300.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "amongle",
+            "image": "greenmongle_speen",
+            "x": 1100.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": false,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "mongle",
+                    "prefix": "greenamongle_spin",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0001_0001.png",
+                    "tX": -12.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0002_0002.png",
+                    "tX": -16.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0003_0003.png",
+                    "tX": -10.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0004_0004.png",
+                    "tX": -5.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0005_0005.png",
+                    "tX": -15.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0006_0006.png",
+                    "tX": -9.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/greenmongle_speen/mukba_amongle_0b270e5a/greenamongle_spin0007_0007.png",
+                    "tX": -2.0,
+                    "tY": -3.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wittable",
+            "image": "tablemuk",
+            "x": 200.0,
+            "y": 400.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 0.3,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            100
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            100
+        ],
+        "speed": 1.5
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

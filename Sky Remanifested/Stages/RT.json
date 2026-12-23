@@ -1,0 +1,427 @@
+{
+    "stage_name": "RT",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            770,
+            10
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            -180,
+            30
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": "'back'",
+            "position": [
+                -180,
+                30
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                10
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "Giant",
+            "tag": "Giant"
+        },
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "audience",
+            "tag": "audience"
+        },
+        {
+            "type": "sprite",
+            "id": "pillar",
+            "tag": "pillar"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "Minion",
+            "tag": "Minion"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "dadGroup",
+            "expression": "'back'",
+            "call": "setObjectOrder('dadGroup','back')",
+            "value": null
+        },
+        {
+            "target": "Giant",
+            "expression": "'3'",
+            "call": "setObjectOrder('Giant','3')",
+            "value": null
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "Giant",
+            "image": "Giant",
+            "x": 600.0,
+            "y": -200.0,
+            "scaleX": 1.15,
+            "scaleY": 1.15,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": "'3'",
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "TwitterGiant",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Giant/RT_Giant_01d23765/TwitterGiant0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg",
+            "image": "MikoGradient",
+            "x": -600.0,
+            "y": -400.0,
+            "scaleX": 1.15,
+            "scaleY": 1.15,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "audience",
+            "image": "TargetAudience",
+            "x": 700.0,
+            "y": 540.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "pillar",
+            "image": "Pillar",
+            "x": 100.0,
+            "y": 650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Minion",
+            "image": "Minions",
+            "x": 350.0,
+            "y": 500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "TwitterMinion",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0002_0002.png",
+                    "tX": 0.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Minions/RT_Minion_d50b4943/TwitterMinion0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            -90
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            10
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

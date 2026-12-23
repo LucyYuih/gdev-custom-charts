@@ -1,0 +1,206 @@
+{
+    "stage_name": "Wiik100",
+    "zoom": 0.35,
+    "positions": {
+        "boyfriend": [
+            2223,
+            680
+        ],
+        "girlfriend": [
+            1555,
+            670
+        ],
+        "opponent": [
+            690,
+            483
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1555,
+                670
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                690,
+                483
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                2223,
+                680
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BGSky",
+            "tag": "BGSky"
+        },
+        {
+            "type": "sprite",
+            "id": "BGCity",
+            "tag": "BGCity"
+        },
+        {
+            "type": "sprite",
+            "id": "Rooftop",
+            "tag": "Rooftop"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "Front",
+            "tag": "Front"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BGSky",
+            "image": "Wiik100/BGSky",
+            "x": -750.0,
+            "y": -555.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "BGCity",
+            "image": "Wiik100/BGCity",
+            "x": -750.0,
+            "y": -548.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Rooftop",
+            "image": "Wiik100/Rooftop__gdevopt_5c18e206bff12d",
+            "x": -350.0,
+            "y": 153.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Front",
+            "image": "Wiik100/Front",
+            "x": -1190.0,
+            "y": -665.0,
+            "scaleX": 0.82,
+            "scaleY": 0.82,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "HARDLIGHT",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

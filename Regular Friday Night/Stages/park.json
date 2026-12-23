@@ -1,0 +1,93 @@
+{
+    "stage_name": "park",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            1570,
+            520
+        ],
+        "girlfriend": [
+            1120,
+            545
+        ],
+        "opponent": [
+            900,
+            480
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 0,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1120,
+                545
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                900,
+                480
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1570,
+                520
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1.05
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

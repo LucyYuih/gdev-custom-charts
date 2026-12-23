@@ -1,0 +1,242 @@
+{
+    "stage_name": "baker",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            880,
+            10
+        ],
+        "girlfriend": [
+            600,
+            -530
+        ],
+        "opponent": [
+            400,
+            -50
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                600,
+                -530
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                -50
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                880,
+                10
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "fg",
+            "tag": "fg"
+        },
+        {
+            "type": "sprite",
+            "id": "black",
+            "tag": "black"
+        },
+        {
+            "type": "sprite",
+            "id": "vig",
+            "tag": "vig"
+        },
+        {
+            "type": "sprite",
+            "id": "red",
+            "tag": "red"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "animatedicon",
+            "expression": "getObjectOrder(\"iconP2\")",
+            "call": "setObjectOrder('animatedicon', getObjectOrder(\"iconP2\"))",
+            "value": 0
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "bg",
+            "image": "bg/baker/back",
+            "x": -150.0,
+            "y": -300.0,
+            "scaleX": 0.75,
+            "scaleY": 0.75,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fg",
+            "image": "bg/baker/front__gdevopt_0fe38ecd5c7777",
+            "x": 212.25,
+            "y": 549.75,
+            "scaleX": 0.75,
+            "scaleY": 0.75,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "black",
+            "image": "Black__gdevopt_e439affca422a8",
+            "x": -200.0,
+            "y": -100.0,
+            "scaleX": 1792.0,
+            "scaleY": 1007.9999999999999,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "vig",
+            "image": "vignette",
+            "x": -200.0,
+            "y": -100.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 6,
+            "orderExpression": null,
+            "color": "000000",
+            "frontExpression": "true"
+        },
+        {
+            "tag": "red",
+            "image": "RedFlash__gdevopt_6070f471e8e6a5",
+            "x": -100.0,
+            "y": -100.0,
+            "scaleX": 4228.0,
+            "scaleY": 2296.0,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 6,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -300,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            10
+        ],
+        "speed": 1.3
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,122 @@
+{
+    "stage_name": "fakerstage",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            70,
+            100
+        ],
+        "girlfriend": [
+            770,
+            100
+        ],
+        "opponent": [
+            770,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 0,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                70,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "black",
+            "tag": "black"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "black",
+            "image": "Black__gdevopt_e439affca422a8",
+            "x": -200.0,
+            "y": -100.0,
+            "scaleX": 1792.0,
+            "scaleY": 1007.9999999999999,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 0,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

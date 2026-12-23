@@ -1,0 +1,410 @@
+{
+    "stage_name": "beaker",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            120
+        ],
+        "girlfriend": [
+            300,
+            150
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                300,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                120
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "space",
+            "tag": "space"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "lights",
+            "tag": "lights"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "space",
+            "image": "space",
+            "x": -480.0,
+            "y": -200.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.1,
+            "scrollY": 0.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "space",
+                    "prefix": "space",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/space/beaker_space_df168b27/space0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "lights",
+            "image": "lights",
+            "x": -650.0,
+            "y": -200.0,
+            "scaleX": 1.2,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            1,
+            1
+        ],
+        "girlfriend": [
+            1,
+            1
+        ],
+        "opponent": [
+            1,
+            1
+        ],
+        "speed": 1.05
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

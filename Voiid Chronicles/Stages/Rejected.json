@@ -1,0 +1,364 @@
+{
+    "stage_name": "Rejected",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            2216,
+            1406
+        ],
+        "girlfriend": [
+            1425,
+            1291
+        ],
+        "opponent": [
+            717,
+            1345
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1425,
+                1291
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                717,
+                1345
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                2216,
+                1406
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "BG",
+            "tag": "BG"
+        },
+        {
+            "type": "sprite",
+            "id": "Vortex",
+            "tag": "Vortex"
+        },
+        {
+            "type": "sprite",
+            "id": "Island",
+            "tag": "Island"
+        },
+        {
+            "type": "sprite",
+            "id": "Main",
+            "tag": "Main"
+        },
+        {
+            "type": "sprite",
+            "id": "ruido",
+            "tag": "ruido"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "Rejected/BG",
+            "x": -1050.0,
+            "y": -1107.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.2,
+            "scrollY": 0.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Vortex",
+            "image": "Rejected/Vortex",
+            "x": -599.0,
+            "y": -1303.0,
+            "scaleX": 3.0,
+            "scaleY": 3.0,
+            "scrollX": 0.4,
+            "scrollY": 0.4,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "vortex",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0001_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0003_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0005_0005.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0007_0007.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0009_0009.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0011_0011.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0012_0012.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0013_0013.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0014_0014.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0015_0015.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0016_0016.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0017_0017.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0018_0018.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0019_0019.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0020_0020.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0021_0021.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0022_0022.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Rejected/Vortex/Rejected_Vortex_2d22b985/vortex0023_0023.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Island",
+            "image": "Rejected/Island__gdevopt_0e836ded01636e",
+            "x": -472.0,
+            "y": 515.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.75,
+            "scrollY": 0.75,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Main",
+            "image": "Rejected/Main__gdevopt_1efb573d260abf",
+            "x": 119.0,
+            "y": 540.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "ruido",
+            "image": "Rejected/ruido",
+            "x": -800.0,
+            "y": -516.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

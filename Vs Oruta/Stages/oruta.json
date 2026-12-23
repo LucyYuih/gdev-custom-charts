@@ -1,0 +1,346 @@
+{
+    "stage_name": "oruta",
+    "zoom": 0.81,
+    "positions": {
+        "boyfriend": [
+            900,
+            100
+        ],
+        "girlfriend": [
+            360,
+            100
+        ],
+        "opponent": [
+            200,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                360,
+                100
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                200,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 11,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                900,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "as1",
+            "tag": "as1"
+        },
+        {
+            "type": "sprite",
+            "id": "as2",
+            "tag": "as2"
+        },
+        {
+            "type": "sprite",
+            "id": "as2_1",
+            "tag": "as2_1"
+        },
+        {
+            "type": "sprite",
+            "id": "as23",
+            "tag": "as23"
+        },
+        {
+            "type": "sprite",
+            "id": "as3",
+            "tag": "as3"
+        },
+        {
+            "type": "sprite",
+            "id": "as3_1",
+            "tag": "as3_1"
+        },
+        {
+            "type": "sprite",
+            "id": "as3_2",
+            "tag": "as3_2"
+        },
+        {
+            "type": "sprite",
+            "id": "as4",
+            "tag": "as4"
+        },
+        {
+            "type": "sprite",
+            "id": "dark",
+            "tag": "dark"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "as1",
+            "image": "Stages1/stage7",
+            "x": -200.0,
+            "y": -120.0,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as2",
+            "image": "Stages1/stage6_0__gdevopt_b3c5f1cbdd20ef",
+            "x": -61.48999999999998,
+            "y": -120.0,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as2_1",
+            "image": "Stages1/stage6_1__gdevopt_4e9120b8b42779",
+            "x": -123.05,
+            "y": -120.0,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as23",
+            "image": "Stages1/stage5__gdevopt_181bf1e3eeb109",
+            "x": 797.11,
+            "y": 165.93,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as3",
+            "image": "Stages1/stage1",
+            "x": -200.0,
+            "y": -120.0,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as3_1",
+            "image": "Stages1/stage3__gdevopt_9953982db9f0b2",
+            "x": 187.18,
+            "y": -82.74,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as3_2",
+            "image": "Stages1/stage4__gdevopt_84771f88fd2016",
+            "x": 1304.17,
+            "y": -11.459999999999994,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "as4",
+            "image": "Stages1/stage2__gdevopt_f8afb312df7c3a",
+            "x": 332.1700000000001,
+            "y": -120.0,
+            "scaleX": 0.81,
+            "scaleY": 0.81,
+            "scrollX": 1.025,
+            "scrollY": 1.0125,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "dark",
+            "image": "Stages1/dark",
+            "x": -200.0,
+            "y": -120.0,
+            "scaleX": 1.175,
+            "scaleY": 1.175,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "other",
+            "blendMode": "MULTIPLY",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "oruta",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

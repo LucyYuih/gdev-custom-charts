@@ -1,0 +1,419 @@
+{
+    "stage_name": "pibbenson",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            120
+        ],
+        "girlfriend": [
+            300,
+            150
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                300,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                120
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "build",
+            "tag": "build"
+        },
+        {
+            "type": "sprite",
+            "id": "trees",
+            "tag": "trees"
+        },
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "brid",
+            "tag": "brid"
+        },
+        {
+            "type": "sprite",
+            "id": "glitch",
+            "tag": "glitch"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "fg",
+            "tag": "fg"
+        },
+        {
+            "type": "sprite",
+            "id": "overlay",
+            "tag": "overlay"
+        },
+        {
+            "type": "sprite",
+            "id": "overlay2",
+            "tag": "overlay2"
+        },
+        {
+            "type": "sprite",
+            "id": "hm",
+            "tag": "hm"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "pibben/sky",
+            "x": -900.0,
+            "y": -650.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.1,
+            "scrollY": 0.1,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "build",
+            "image": "pibben/build__gdevopt_7d4389aad82c8f",
+            "x": -500.0,
+            "y": -136.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.3,
+            "scrollY": 0.3,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "trees",
+            "image": "pibben/trees",
+            "x": -250.0,
+            "y": -80.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.6,
+            "scrollY": 0.6,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg",
+            "image": "pibben/bg__gdevopt_a3d9bd144ccdb3",
+            "x": -1000.0,
+            "y": -55.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "brid",
+            "image": "pibben/brid__gdevopt_1b4f9ad8300d15",
+            "x": -1200.0,
+            "y": 470.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.95,
+            "scrollY": 0.95,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "glitch",
+            "image": "pibben/glitch",
+            "x": -1000.0,
+            "y": 356.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "glitch",
+                    "prefix": "glitch",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0000_0000.png",
+                    "tX": -54.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0000_0000.png",
+                    "tX": -54.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0004_0004.png",
+                    "tX": -30.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0004_0004.png",
+                    "tX": -30.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/pibben/glitch/pibbenson_glitch_26f3a320/glitch0006_0006.png",
+                    "tX": -32.0,
+                    "tY": -9.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fg",
+            "image": "pibben/fg__gdevopt_e5a8bec33da069",
+            "x": -1400.0,
+            "y": 766.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.2,
+            "scrollY": 1.2,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 7,
+            "zOrder": 9,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "overlay",
+            "image": "pibben/overlay__gdevopt_6f4b6bb5531d7c",
+            "x": -833.0,
+            "y": -647.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 0.7,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 10,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "overlay2",
+            "image": "pibben/overlay2__gdevopt_db1e8eeacc05d1",
+            "x": -827.0,
+            "y": -641.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 10,
+            "zOrder": 11,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "hm",
+            "image": "pibben/hm",
+            "x": -1400.0,
+            "y": -300.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "subtract",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 11,
+            "zOrder": 12,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            1,
+            1
+        ],
+        "girlfriend": [
+            1,
+            1
+        ],
+        "opponent": [
+            1,
+            1
+        ],
+        "speed": 1.05
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

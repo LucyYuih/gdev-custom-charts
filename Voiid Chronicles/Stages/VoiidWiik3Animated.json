@@ -1,0 +1,471 @@
+{
+    "stage_name": "VoiidWiik3Animated",
+    "zoom": 0.53,
+    "positions": {
+        "boyfriend": [
+            1655,
+            507
+        ],
+        "girlfriend": [
+            1306,
+            390
+        ],
+        "opponent": [
+            1255,
+            507
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1306,
+                390
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1255,
+                507
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1655,
+                507
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "Voiid3",
+            "tag": "Voiid3"
+        },
+        {
+            "type": "sprite",
+            "id": "Voiid2Animated",
+            "tag": "Voiid2Animated"
+        },
+        {
+            "type": "sprite",
+            "id": "Voiid1",
+            "tag": "Voiid1"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "Voiid3",
+            "image": "VoiidWiik3Animated/Voiid3",
+            "x": -231.0,
+            "y": -226.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.7,
+            "scrollY": 0.7,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Voiid2Animated",
+            "image": "VoiidWiik3Animated/Voiid2Animated",
+            "x": -375.0,
+            "y": -300.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "anim",
+                    "prefix": "WallAnimated",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": true,
+            "frames": [
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -85.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -84.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -84.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -83.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -81.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -79.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -77.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -74.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -67.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -63.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -58.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -53.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -48.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -42.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -36.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -31.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -26.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -21.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -17.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -13.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -10.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -7.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -1.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -0.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -0.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -3.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -5.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -14.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -18.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -28.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -33.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -39.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -45.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -51.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -56.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -61.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -66.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -70.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -73.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -76.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -79.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -81.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -82.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -84.0
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -84.5
+                },
+                {
+                    "image": "stages/VoiidWiik3Animated/Voiid2Animated/VoiidWiik3Animated_Voiid2Animated_16dde190/WallAnimated0000_0000.png",
+                    "tX": 0.0,
+                    "tY": -85.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Voiid1",
+            "image": "VoiidWiik3Animated/Voiid1",
+            "x": -274.0,
+            "y": -186.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "antialiasing": true,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

@@ -1,0 +1,1413 @@
+{
+    "stage_name": "eddhouse-noevents",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1060,
+            120
+        ],
+        "girlfriend": [
+            460,
+            130
+        ],
+        "opponent": [
+            245,
+            120
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                460,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                245,
+                120
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1060,
+                120
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "sky",
+            "tag": "sky"
+        },
+        {
+            "type": "sprite",
+            "id": "cloud",
+            "tag": "cloud"
+        },
+        {
+            "type": "sprite",
+            "id": "city",
+            "tag": "city"
+        },
+        {
+            "type": "sprite",
+            "id": "houses",
+            "tag": "houses"
+        },
+        {
+            "type": "sprite",
+            "id": "doorOpen",
+            "tag": "doorOpen"
+        },
+        {
+            "type": "sprite",
+            "id": "fence",
+            "tag": "fence"
+        },
+        {
+            "type": "sprite",
+            "id": "matt",
+            "tag": "matt"
+        },
+        {
+            "type": "sprite",
+            "id": "tom",
+            "tag": "tom"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "car",
+            "tag": "car"
+        },
+        {
+            "type": "sprite",
+            "id": "john",
+            "tag": "john"
+        },
+        {
+            "type": "sprite",
+            "id": "mark",
+            "tag": "mark"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "sky",
+            "image": "SkyBox__gdevopt_697081f59bbc2c",
+            "x": -1508.0,
+            "y": -800.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.1,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "cloud",
+            "image": "Clouds__gdevopt_0618abcc3285d8",
+            "x": -2397.0,
+            "y": -379.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.1,
+            "scrollY": 0.3,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "city",
+            "image": "SecondParalax__gdevopt_cf04aa163bf8ce",
+            "x": -1290.0,
+            "y": 100.0,
+            "scaleX": 0.8,
+            "scaleY": 0.8,
+            "scrollX": 0.65,
+            "scrollY": 0.65,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "houses",
+            "image": "HousesAndFloor__gdevopt_8a30924cadddf6",
+            "x": -1790.0,
+            "y": -260.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "doorOpen",
+            "image": "DoorOpen",
+            "x": 600.0,
+            "y": 300.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 4,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "open",
+                    "prefix": "Door Opening",
+                    "fps": 12.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0000_0000.png",
+                    "tX": -12.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0000_0000.png",
+                    "tX": -12.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0002_0002.png",
+                    "tX": -2.0,
+                    "tY": -13.000000000000002
+                },
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0002_0002.png",
+                    "tX": -2.0,
+                    "tY": -13.000000000000002
+                },
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/DoorOpen/eddhouse-noevents_doorOpen_9cca698e/Door Opening0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fence",
+            "image": "Fence__gdevopt_393bad615d5280",
+            "x": -1117.0,
+            "y": 405.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "matt",
+            "image": "Matt",
+            "x": -120.0,
+            "y": 245.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 6,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "walk",
+                    "prefix": "MattWalking",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "idle",
+                    "prefix": "MattSnappingFinger",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "reaction",
+                    "prefix": "MattReaction",
+                    "fps": 24.0,
+                    "loop": false
+                },
+                {
+                    "name": "idol",
+                    "prefix": "MattPISSED",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0000_0029.png",
+                    "tX": -9.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0000_0029.png",
+                    "tX": -9.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0002_0031.png",
+                    "tX": -10.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0002_0031.png",
+                    "tX": -10.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0004_0033.png",
+                    "tX": -9.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0004_0033.png",
+                    "tX": -9.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattPISSED0006_0035.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0000_0043.png",
+                    "tX": -9.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0000_0043.png",
+                    "tX": -9.0,
+                    "tY": -15.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0002_0045.png",
+                    "tX": -9.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0002_0045.png",
+                    "tX": -9.0,
+                    "tY": -10.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0004_0047.png",
+                    "tX": -9.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0004_0047.png",
+                    "tX": -9.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0004_0047.png",
+                    "tX": -9.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0004_0047.png",
+                    "tX": -9.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattReactionTord0004_0047.png",
+                    "tX": -9.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0000_0058.png",
+                    "tX": -9.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0000_0058.png",
+                    "tX": -9.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0002_0060.png",
+                    "tX": -9.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0002_0060.png",
+                    "tX": -9.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0004_0062.png",
+                    "tX": -9.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0004_0062.png",
+                    "tX": -9.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattSnappingFinger0006_0064.png",
+                    "tX": -9.0,
+                    "tY": -11.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0000_0072.png",
+                    "tX": -20.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0000_0072.png",
+                    "tX": -20.0,
+                    "tY": -17.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0002_0074.png",
+                    "tX": -20.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0002_0074.png",
+                    "tX": -20.0,
+                    "tY": -29.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0004_0076.png",
+                    "tX": -20.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0004_0076.png",
+                    "tX": -20.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0006_0078.png",
+                    "tX": -20.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0006_0078.png",
+                    "tX": -20.0,
+                    "tY": -32.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0008_0080.png",
+                    "tX": -20.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0008_0080.png",
+                    "tX": -20.0,
+                    "tY": -22.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0010_0082.png",
+                    "tX": -20.0,
+                    "tY": -30.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0010_0082.png",
+                    "tX": -20.0,
+                    "tY": -30.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0012_0084.png",
+                    "tX": -20.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0012_0084.png",
+                    "tX": -20.0,
+                    "tY": -41.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0014_0086.png",
+                    "tX": -20.0,
+                    "tY": -24.0
+                },
+                {
+                    "image": "stages/Matt/eddhouse-noevents_matt_20aa5016/MattWalking0014_0086.png",
+                    "tX": -20.0,
+                    "tY": -24.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "tom",
+            "image": "Tom",
+            "x": 610.0,
+            "y": 245.0,
+            "scaleX": 1.5,
+            "scaleY": 1.5,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 7,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "walk",
+                    "prefix": "TomWalkingBy",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "trans",
+                    "prefix": "TomTransition",
+                    "fps": 24.0,
+                    "loop": false
+                },
+                {
+                    "name": "idle",
+                    "prefix": "TomIdle",
+                    "fps": 24.0,
+                    "loop": true
+                },
+                {
+                    "name": "lookin",
+                    "prefix": "TomLooking",
+                    "fps": 24.0,
+                    "loop": false
+                },
+                {
+                    "name": "idol",
+                    "prefix": "TomIdol",
+                    "fps": 24.0,
+                    "loop": false
+                },
+                {
+                    "name": "reaction",
+                    "prefix": "TomReaction",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0000_0000.png",
+                    "tX": -15.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0000_0000.png",
+                    "tX": -15.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0002_0002.png",
+                    "tX": -16.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0002_0002.png",
+                    "tX": -16.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0006_0006.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0006_0006.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0008_0008.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0008_0008.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0006_0006.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0006_0006.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0008_0008.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdle0008_0008.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0000_0014.png",
+                    "tX": -16.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0000_0014.png",
+                    "tX": -16.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0002_0016.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0002_0016.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0004_0018.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0004_0018.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0006_0020.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomIdol0007_0021.png",
+                    "tX": -2.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0000_0031.png",
+                    "tX": -15.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0000_0031.png",
+                    "tX": -15.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0002_0033.png",
+                    "tX": -16.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0002_0033.png",
+                    "tX": -16.0,
+                    "tY": -19.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0004_0035.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0004_0035.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0006_0037.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0006_0037.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0008_0039.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0008_0039.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0006_0037.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0006_0037.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0008_0039.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0008_0039.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0014_0045.png",
+                    "tX": -15.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0014_0045.png",
+                    "tX": -15.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0016_0047.png",
+                    "tX": -16.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0016_0047.png",
+                    "tX": -16.0,
+                    "tY": -18.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0018_0049.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0018_0049.png",
+                    "tX": 0.0,
+                    "tY": -2.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0022_0053.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0022_0053.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0022_0053.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0022_0053.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0020_0051.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomLooking0022_0053.png",
+                    "tX": -5.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0000_0062.png",
+                    "tX": -5.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0000_0062.png",
+                    "tX": -5.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0002_0064.png",
+                    "tX": -25.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0002_0064.png",
+                    "tX": -25.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0004_0066.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0005_0067.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0005_0067.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0004_0066.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0004_0066.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0005_0067.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0005_0067.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0004_0066.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomReaction0004_0066.png",
+                    "tX": -14.0,
+                    "tY": -12.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomTransition0000_0075.png",
+                    "tX": 0.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomTransition0000_0075.png",
+                    "tX": 0.0,
+                    "tY": -14.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomTransition0002_0077.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomTransition0002_0077.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomTransition0004_0079.png",
+                    "tX": -5.0,
+                    "tY": -6.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0000_0080.png",
+                    "tX": -7.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0000_0080.png",
+                    "tX": -7.0,
+                    "tY": -1.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0002_0082.png",
+                    "tX": -5.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0002_0082.png",
+                    "tX": -5.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0004_0084.png",
+                    "tX": -4.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0004_0084.png",
+                    "tX": -4.0,
+                    "tY": -21.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0006_0086.png",
+                    "tX": -5.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0006_0086.png",
+                    "tX": -5.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0008_0088.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0008_0088.png",
+                    "tX": 0.0,
+                    "tY": -3.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0010_0090.png",
+                    "tX": 0.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0010_0090.png",
+                    "tX": 0.0,
+                    "tY": -5.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0012_0092.png",
+                    "tX": 0.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0012_0092.png",
+                    "tX": 0.0,
+                    "tY": -20.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0014_0094.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                },
+                {
+                    "image": "stages/Tom/eddhouse-noevents_tom_180bf06b/TomWalkingBy0014_0094.png",
+                    "tX": 0.0,
+                    "tY": -8.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "car",
+            "image": "Car__gdevopt_7e61be28360758",
+            "x": -1782.0,
+            "y": -592.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.15,
+            "scrollY": 1.15,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 11,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "john",
+            "image": "John",
+            "x": -915.0,
+            "y": 205.0,
+            "scaleX": 0.9,
+            "scaleY": 0.9,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 12,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "JohnIdle",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0010_0010.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/John/eddhouse-noevents_john_16fc523f/JohnIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ]
+        },
+        {
+            "tag": "mark",
+            "image": "Mark",
+            "x": -760.0,
+            "y": 245.0,
+            "scaleX": 0.8,
+            "scaleY": 0.8,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 13,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "MarkIdle",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0000_0000.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0000_0000.png",
+                    "tX": -2.0,
+                    "tY": -7.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0004_0004.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0006_0006.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/Mark/eddhouse-noevents_mark_4dc7c5be/MarkIdle0008_0008.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ]
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

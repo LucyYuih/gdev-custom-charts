@@ -1,0 +1,405 @@
+{
+    "stage_name": "lexi",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            1170,
+            210
+        ],
+        "girlfriend": [
+            460,
+            130
+        ],
+        "opponent": [
+            100,
+            220
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                460,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                220
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 11,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1170,
+                210
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bg",
+            "tag": "bg"
+        },
+        {
+            "type": "sprite",
+            "id": "bg4",
+            "tag": "bg4"
+        },
+        {
+            "type": "sprite",
+            "id": "bg3",
+            "tag": "bg3"
+        },
+        {
+            "type": "sprite",
+            "id": "bg2",
+            "tag": "bg2"
+        },
+        {
+            "type": "sprite",
+            "id": "bg5",
+            "tag": "bg5"
+        },
+        {
+            "type": "sprite",
+            "id": "bg6",
+            "tag": "bg6"
+        },
+        {
+            "type": "sprite",
+            "id": "bg7",
+            "tag": "bg7"
+        },
+        {
+            "type": "sprite",
+            "id": "bg8",
+            "tag": "bg8"
+        },
+        {
+            "type": "sprite",
+            "id": "bg9",
+            "tag": "bg9"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "black",
+            "tag": "black"
+        }
+    ],
+    "objectOrder": [
+        {
+            "target": "black",
+            "expression": "back",
+            "call": "setObjectOrder('black', back)",
+            "value": null
+        },
+        {
+            "target": "gfsa",
+            "expression": "getObjectOrder('bg9') - 1",
+            "call": "setObjectOrder('gfsa', getObjectOrder('bg9') - 1)",
+            "value": 7
+        },
+        {
+            "target": "silo",
+            "expression": "getObjectOrder('bg9') + 1",
+            "call": "setObjectOrder('silo', getObjectOrder('bg9') + 1)",
+            "value": 9
+        },
+        {
+            "target": "gfsa",
+            "expression": "getObjectOrder('bg7') - 1",
+            "call": "setObjectOrder('gfsa', getObjectOrder('bg7') - 1)",
+            "value": 5
+        },
+        {
+            "target": "silo",
+            "expression": "getObjectOrder('bg7') + 1",
+            "call": "setObjectOrder('silo', getObjectOrder('bg7') + 1)",
+            "value": 7
+        }
+    ],
+    "sprites": [
+        {
+            "tag": "bg",
+            "image": "LexiSky",
+            "x": -800.0,
+            "y": -800.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg4",
+            "image": "LexiSky3",
+            "x": -800.0,
+            "y": -800.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg3",
+            "image": "LexiSky2",
+            "x": -800.0,
+            "y": -800.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg2",
+            "image": "LexiBuildings__gdevopt_ea2c7d555c94e2",
+            "x": -800.0,
+            "y": 37.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg5",
+            "image": "LexiBuildings2__gdevopt_acfcedab8fa103",
+            "x": -800.0,
+            "y": 37.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg6",
+            "image": "LexiBuildings3__gdevopt_c40e0afb5bd813",
+            "x": -800.0,
+            "y": 37.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg7",
+            "image": "LexiFloor",
+            "x": -800.0,
+            "y": 820.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg8",
+            "image": "LexiFloor2",
+            "x": -800.0,
+            "y": 820.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bg9",
+            "image": "LexiFloor3",
+            "x": -800.0,
+            "y": 820.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 8,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "black",
+            "image": "Black__gdevopt_e439affca422a8",
+            "x": -200.0,
+            "y": -100.0,
+            "scaleX": 1792.0,
+            "scaleY": 1007.9999999999999,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 9,
+            "zOrder": 12,
+            "orderExpression": "back",
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

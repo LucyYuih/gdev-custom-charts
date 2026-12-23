@@ -1,0 +1,181 @@
+{
+    "stage_name": "alley",
+    "zoom": 1.3,
+    "positions": {
+        "boyfriend": [
+            277,
+            87
+        ],
+        "girlfriend": [
+            1280,
+            -200
+        ],
+        "opponent": [
+            1,
+            49
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 1,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1280,
+                -200
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1,
+                49
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                277,
+                87
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "ally",
+            "tag": "ally"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "smoke1",
+            "tag": "smoke1"
+        },
+        {
+            "type": "sprite",
+            "id": "smoke2",
+            "tag": "smoke2"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "ally",
+            "image": "ally",
+            "x": -623.0,
+            "y": -383.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 0,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "smoke1",
+            "image": "libido_smoke__gdevopt_67212f301112fd",
+            "x": -139.0,
+            "y": 77.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 4,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "smoke2",
+            "image": "libido_smoke__gdevopt_67212f301112fd",
+            "x": 274.2,
+            "y": 77.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 0.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": true,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 5,
+            "orderExpression": null,
+            "antialiasing": false,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

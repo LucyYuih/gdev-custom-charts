@@ -1,0 +1,237 @@
+{
+    "stage_name": "battle-o-wits",
+    "zoom": 1,
+    "positions": {
+        "boyfriend": [
+            100,
+            115
+        ],
+        "girlfriend": [
+            460,
+            130
+        ],
+        "opponent": [
+            740,
+            90
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                460,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                740,
+                90
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                115
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "witbg",
+            "tag": "witbg"
+        },
+        {
+            "type": "sprite",
+            "id": "wittable",
+            "tag": "wittable"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "witlight",
+            "tag": "witlight"
+        },
+        {
+            "type": "sprite",
+            "id": "fuck",
+            "tag": "fuck"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "witbg",
+            "image": "bg/arse/witbg",
+            "x": -50.0,
+            "y": -50.0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "wittable",
+            "image": "bg/arse/wit-table",
+            "x": -50.0,
+            "y": 530.0,
+            "scaleX": 1.25,
+            "scaleY": 1.25,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "witlight",
+            "image": "bg/arse/witlight",
+            "x": 300.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 2,
+            "zOrder": 5,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "idle",
+                    "prefix": "Lightning",
+                    "fps": 12.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/bg/arse/witlight/battle-o-wits_witlight_f0f72b69/Lightning0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/bg/arse/witlight/battle-o-wits_witlight_f0f72b69/Lightning0000_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/bg/arse/witlight/battle-o-wits_witlight_f0f72b69/Lightning0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/bg/arse/witlight/battle-o-wits_witlight_f0f72b69/Lightning0002_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "true"
+        },
+        {
+            "tag": "fuck",
+            "image": "vignette",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 3,
+            "zOrder": 6,
+            "orderExpression": null,
+            "color": "000000",
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 100
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": true
+}

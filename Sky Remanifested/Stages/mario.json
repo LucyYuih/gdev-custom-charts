@@ -1,0 +1,283 @@
+{
+    "stage_name": "mario",
+    "zoom": 0.77,
+    "positions": {
+        "boyfriend": [
+            800,
+            146
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            8,
+            55
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 3,
+            "visible": false,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                8,
+                55
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                800,
+                146
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "atmosphere",
+            "tag": "atmosphere"
+        },
+        {
+            "type": "sprite",
+            "id": "bordv",
+            "tag": "bordv"
+        },
+        {
+            "type": "sprite",
+            "id": "flags",
+            "tag": "flags"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": false
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "blocks",
+            "tag": "blocks"
+        },
+        {
+            "type": "sprite",
+            "id": "cloud",
+            "tag": "cloud"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "atmosphere",
+            "image": "bg/sky__gdevopt_d5e4b1af98f64c",
+            "x": -500.0,
+            "y": -500.0,
+            "scaleX": 2560.0,
+            "scaleY": 1440.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bordv",
+            "image": "bg/aspect",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "angle": 180.0,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "flags",
+            "image": "pixelUI/flags",
+            "x": 600.0,
+            "y": 720.0,
+            "scaleX": 7.0,
+            "scaleY": 7.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "hud",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 2,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "die",
+                    "prefix": "die",
+                    "fps": 1.0,
+                    "loop": true
+                },
+                {
+                    "name": "flagminus",
+                    "prefix": "flagminus",
+                    "fps": 1.0,
+                    "loop": true
+                },
+                {
+                    "name": "flagplus",
+                    "prefix": "flagplus",
+                    "fps": 1.0,
+                    "loop": true
+                },
+                {
+                    "name": "flagcheck",
+                    "prefix": "flagcheck",
+                    "fps": 1.0,
+                    "loop": true
+                }
+            ],
+            "antialiasing": false,
+            "frames": [
+                {
+                    "image": "stages/pixelUI/flags/mario_flags_ce6be4c3/flagminus_0000.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/pixelUI/flags/mario_flags_ce6be4c3/flagplus_0001.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/pixelUI/flags/mario_flags_ce6be4c3/flagcheck_0002.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                },
+                {
+                    "image": "stages/pixelUI/flags/mario_flags_ce6be4c3/die_0003.png",
+                    "tX": 0.0,
+                    "tY": 0.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "blocks",
+            "image": "bg/blocks",
+            "x": 0.0,
+            "y": -207.0,
+            "scaleX": 10.0,
+            "scaleY": 10.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 6,
+            "orderExpression": null
+        },
+        {
+            "tag": "cloud",
+            "image": "bg/cloud",
+            "x": 0.0,
+            "y": 97.0,
+            "scaleX": 10.0,
+            "scaleY": 10.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": null,
+            "zOrder": 7,
+            "orderExpression": null,
+            "antialiasing": false
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "sky",
+    "isPixelStage": true,
+    "hide_girlfriend": true
+}

@@ -1,0 +1,230 @@
+{
+    "stage_name": "white",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            100,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 2,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                400,
+                130
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 3,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                100,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                100
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "elefante",
+            "tag": "elefante"
+        },
+        {
+            "type": "sprite",
+            "id": "otros",
+            "tag": "otros"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "elefante",
+            "image": "elefante",
+            "x": 100.0,
+            "y": 100.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 0,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "beat",
+                    "prefix": "Elefante",
+                    "fps": 24.0,
+                    "loop": false
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0000_0000.png",
+                    "tX": -9.0,
+                    "tY": -225.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0001_0001.png",
+                    "tX": -35.0,
+                    "tY": -203.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0002_0002.png",
+                    "tX": -55.0,
+                    "tY": -180.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0003_0003.png",
+                    "tX": -83.0,
+                    "tY": -158.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0004_0004.png",
+                    "tX": -113.0,
+                    "tY": -137.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0005_0005.png",
+                    "tX": -140.0,
+                    "tY": -115.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0006_0006.png",
+                    "tX": -166.0,
+                    "tY": -93.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0007_0007.png",
+                    "tX": -194.0,
+                    "tY": -71.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                },
+                {
+                    "image": "stages/elefante/white_elefante_9258ee69/Elefante0008_0008.png",
+                    "tX": -221.0,
+                    "tY": -52.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "otros",
+            "image": "Personajesdefondo__gdevopt_138aadef9292de",
+            "x": -230.8,
+            "y": 139.89999999999998,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

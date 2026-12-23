@@ -1,0 +1,302 @@
+{
+    "stage_name": "angrypark",
+    "zoom": 0.8,
+    "positions": {
+        "boyfriend": [
+            770,
+            0
+        ],
+        "girlfriend": [
+            1200,
+            200
+        ],
+        "opponent": [
+            540,
+            100
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 4,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1200,
+                200
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                540,
+                100
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                770,
+                0
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "buildbg",
+            "tag": "buildbg"
+        },
+        {
+            "type": "sprite",
+            "id": "build",
+            "tag": "build"
+        },
+        {
+            "type": "sprite",
+            "id": "ground",
+            "tag": "ground"
+        },
+        {
+            "type": "sprite",
+            "id": "fireball",
+            "tag": "fireball"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        },
+        {
+            "type": "sprite",
+            "id": "overlay",
+            "tag": "overlay"
+        },
+        {
+            "type": "sprite",
+            "id": "ballglow",
+            "tag": "ballglow"
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "buildbg",
+            "image": "parkangry/ragecitybgg",
+            "x": -230.0,
+            "y": -130.0,
+            "scaleX": 1.3,
+            "scaleY": 1.3,
+            "scrollX": 0.25,
+            "scrollY": 0.25,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "build",
+            "image": "parkangry/ragecity__gdevopt_eaac1f4deab375",
+            "x": -200.0,
+            "y": 185.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.32,
+            "scrollY": 0.32,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "ground",
+            "image": "parkangry/rageforeground__gdevopt_19707796c1f476",
+            "x": -40.0,
+            "y": 431.20000000000005,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "fireball",
+            "image": "parkangry/fireball",
+            "x": 240.0,
+            "y": -50.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": true,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "animations": [
+                {
+                    "name": "fireball",
+                    "prefix": "fireball",
+                    "fps": 24.0,
+                    "loop": true
+                }
+            ],
+            "frames": [
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0000_0000.png",
+                    "tX": -26.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0000_0000.png",
+                    "tX": -26.0,
+                    "tY": -23.0
+                },
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0002_0002.png",
+                    "tX": -3.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0002_0002.png",
+                    "tX": -3.0,
+                    "tY": -16.0
+                },
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0004_0004.png",
+                    "tX": -5.0,
+                    "tY": -9.0
+                },
+                {
+                    "image": "stages/parkangry/fireball/angrypark_fireball_f2ebb890/fireball0004_0004.png",
+                    "tX": -5.0,
+                    "tY": -9.0
+                }
+            ],
+            "frontExpression": "false"
+        },
+        {
+            "tag": "overlay",
+            "image": "parkangry/overlay__gdevopt_d28ddacc68eba2",
+            "x": -231.0,
+            "y": 449.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 4,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "true"
+        },
+        {
+            "tag": "ballglow",
+            "image": "parkangry/ballglow__gdevopt_a5925c840ccb89",
+            "x": -112.0,
+            "y": -292.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "add",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": true,
+            "layer": "foreground",
+            "addIndex": 5,
+            "zOrder": 8,
+            "orderExpression": null,
+            "frontExpression": "true"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

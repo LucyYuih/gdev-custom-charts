@@ -1,0 +1,234 @@
+{
+    "stage_name": "chapter 6 Stage",
+    "zoom": 0.56,
+    "positions": {
+        "boyfriend": [
+            1250,
+            200
+        ],
+        "girlfriend": [
+            450,
+            150
+        ],
+        "opponent": [
+            -100,
+            200
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 5,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                450,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 6,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                -100,
+                200
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 7,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1250,
+                200
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "bshell/BGBG",
+            "tag": "bshell/BGBG"
+        },
+        {
+            "type": "sprite",
+            "id": "bshell/LavaLimits",
+            "tag": "bshell/LavaLimits"
+        },
+        {
+            "type": "sprite",
+            "id": "bshell/BGSpikes",
+            "tag": "bshell/BGSpikes"
+        },
+        {
+            "type": "sprite",
+            "id": "bshell/Spikes",
+            "tag": "bshell/Spikes"
+        },
+        {
+            "type": "sprite",
+            "id": "bshell/Ground",
+            "tag": "bshell/Ground"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "bshell/BGBG",
+            "image": "bshell/BGBG",
+            "x": -1940.0,
+            "y": -1112.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.5,
+            "scrollY": 0.5,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bshell/LavaLimits",
+            "image": "bshell/LavaLimits",
+            "x": -1770.0,
+            "y": 168.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.55,
+            "scrollY": 0.55,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bshell/BGSpikes",
+            "image": "bshell/BGSpikes",
+            "x": 112.0,
+            "y": -36.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.6,
+            "scrollY": 0.6,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bshell/Spikes",
+            "image": "bshell/Spikes",
+            "x": -1186.0,
+            "y": -234.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.8,
+            "scrollY": 0.8,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "bshell/Ground",
+            "image": "bshell/Ground__gdevopt_25ba1de46a5d52",
+            "x": -1320.0,
+            "y": 616.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            0,
+            0
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            0,
+            0
+        ],
+        "speed": 1
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}

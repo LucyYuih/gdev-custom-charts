@@ -1,0 +1,318 @@
+{
+    "stage_name": "VoiidBoxingRingFar",
+    "zoom": 0.5,
+    "positions": {
+        "boyfriend": [
+            2193,
+            265
+        ],
+        "girlfriend": [
+            1500,
+            150
+        ],
+        "opponent": [
+            937,
+            252
+        ]
+    },
+    "playerLayers": {
+        "girlfriend": {
+            "group": "gfGroup",
+            "zOrder": 8,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                1500,
+                150
+            ]
+        },
+        "opponent": {
+            "group": "dadGroup",
+            "zOrder": 9,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                937,
+                252
+            ]
+        },
+        "boyfriend": {
+            "group": "boyfriendGroup",
+            "zOrder": 10,
+            "visible": true,
+            "orderExpression": null,
+            "position": [
+                2193,
+                265
+            ]
+        }
+    },
+    "drawOrder": [
+        {
+            "type": "sprite",
+            "id": "Sky",
+            "tag": "Sky"
+        },
+        {
+            "type": "sprite",
+            "id": "Sea",
+            "tag": "Sea"
+        },
+        {
+            "type": "sprite",
+            "id": "Mountain 3",
+            "tag": "Mountain 3"
+        },
+        {
+            "type": "sprite",
+            "id": "Mountain 2",
+            "tag": "Mountain 2"
+        },
+        {
+            "type": "sprite",
+            "id": "Mountain 1",
+            "tag": "Mountain 1"
+        },
+        {
+            "type": "sprite",
+            "id": "Trees",
+            "tag": "Trees"
+        },
+        {
+            "type": "sprite",
+            "id": "Ring",
+            "tag": "Ring"
+        },
+        {
+            "type": "sprite",
+            "id": "ruido",
+            "tag": "ruido"
+        },
+        {
+            "type": "player",
+            "id": "girlfriend",
+            "player": "girlfriend",
+            "group": "gfGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "opponent",
+            "player": "opponent",
+            "group": "dadGroup",
+            "visible": true
+        },
+        {
+            "type": "player",
+            "id": "boyfriend",
+            "player": "boyfriend",
+            "group": "boyfriendGroup",
+            "visible": true
+        }
+    ],
+    "objectOrder": [],
+    "sprites": [
+        {
+            "tag": "Sky",
+            "image": "VoiidBoxingRingFar/Sky__gdevopt_e9c0e969bc3549",
+            "x": -460.0,
+            "y": -200.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.2,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 0,
+            "zOrder": 0,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Sea",
+            "image": "VoiidBoxingRingFar/Sea__gdevopt_5f498a4e7dce3f",
+            "x": -290.0,
+            "y": 208.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.5,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 1,
+            "zOrder": 1,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Mountain 3",
+            "image": "VoiidBoxingRingFar/Mountain 3__gdevopt_959e671f379ce8",
+            "x": -260.0,
+            "y": -200.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.35,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 2,
+            "zOrder": 2,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Mountain 2",
+            "image": "VoiidBoxingRingFar/Mountain 2__gdevopt_9558b640e219bd",
+            "x": 742.0,
+            "y": 122.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.45,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 3,
+            "zOrder": 3,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Mountain 1",
+            "image": "VoiidBoxingRingFar/Mountain 1__gdevopt_ebb509cdc1b042",
+            "x": 1054.0,
+            "y": 211.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.5,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 4,
+            "zOrder": 4,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Trees",
+            "image": "VoiidBoxingRingFar/Trees__gdevopt_504ae2b156e055",
+            "x": -245.0,
+            "y": 142.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 0.65,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 5,
+            "zOrder": 5,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "Ring",
+            "image": "VoiidBoxingRingFar/ring__gdevopt_480214e8f8f807",
+            "x": -195.0,
+            "y": 208.0,
+            "scaleX": 2.0,
+            "scaleY": 2.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 6,
+            "zOrder": 6,
+            "orderExpression": null,
+            "frontExpression": "false"
+        },
+        {
+            "tag": "ruido",
+            "image": "VoiidBoxingRingFar/ruido",
+            "x": -650.0,
+            "y": -360.0,
+            "scaleX": 4.0,
+            "scaleY": 4.0,
+            "scrollX": 0.0,
+            "scrollY": 0.0,
+            "alpha": 1.0,
+            "visible": true,
+            "camera": "game",
+            "blendMode": "normal",
+            "flipX": false,
+            "flipY": false,
+            "animated": false,
+            "front": false,
+            "layer": "background",
+            "addIndex": 7,
+            "zOrder": 7,
+            "orderExpression": null,
+            "frontExpression": "false"
+        }
+    ],
+    "camera": {
+        "boyfriend": [
+            -240,
+            -50
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            160,
+            -50
+        ],
+        "speed": 2
+    },
+    "directory": "",
+    "isPixelStage": false,
+    "hide_girlfriend": false
+}
