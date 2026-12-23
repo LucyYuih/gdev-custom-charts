@@ -984,7 +984,8 @@ local NS = nil
 local PUT, putN = {}, 0
 local PUTF = {[0] = 'x', [1] = 'y', [2] = 'angle', [3] = 'alpha', [4] = 'scale.x', [5] = 'scale.y', [6] = 'visible',
     [7] = 'offset.x', [8] = 'offset.y', [11] = 'ID', [12] = 'copyX', [13] = 'copyY', [14] = 'copyAngle',
-    [15] = 'copyAlpha', [16] = 'flipY'}
+    [15] = 'copyAlpha', [16] = 'flipY', [19] = 'gdevVirtualWidth', [20] = 'gdevVirtualHeight',
+    [21] = 'gdevReferenceWidth', [22] = 'gdevReferenceHeight', [23] = 'gdevProjectedWidth', [24] = 'gdevProjectedHeight'}
 local PUTG = {[0] = 'notes', 'strumLineNotes'}
 local FLAG = {wasGoodHit = 1, canBeHit = 4}
 
@@ -1082,12 +1083,13 @@ function B.initStrums()
     local down = FlxG.save.data.downscroll
     B.home = {}
     for k = 0, 7 do
+        qset(1, k, 21, headW); qset(1, k, 22, headH)
         B.home[k] = {x = getPropertyFromGroup('strumLineNotes', k, 'x'), y = getPropertyFromGroup('strumLineNotes', k, 'y'),
                      alpha = getPropertyFromGroup('strumLineNotes', k, 'alpha')}
         local lane, player = k % 4, (k >= 4) and 1 or 0
         B.strums[k] = {ID = lane, player = player, x = 50 + 112 * lane + 640 * player, y = PlayMoving.sy,
                        alpha = 1, scale = newPt(headS, headS)}
-        B.strums[k].sent = {alpha = 1, sx = headS, sy = headS}
+        B.strums[k].sent = {alpha = 1}
         setPropertyFromGroup('strumLineNotes', k, 'sustainReduce', false)
     end
     B.strumLine.y = PlayMoving.sy
@@ -1101,8 +1103,8 @@ local function applyStrum(k)
     if sent.y ~= s.y then qset(1, k, 1, s.y); sent.y = s.y end
     if sent.alpha ~= s.alpha then qset(1, k, 3, s.alpha); sent.alpha = s.alpha end
     if sent.sx ~= s.scale.x or sent.sy ~= s.scale.y then
-        qset(1, k, 4, s.scale.x)
-        qset(1, k, 5, s.scale.y)
+        qset(1, k, 4, s.scale.x / headS)
+        qset(1, k, 5, s.scale.y / headS)
         sent.sx, sent.sy = s.scale.x, s.scale.y
     end
 end
@@ -1125,6 +1127,11 @@ local function strumsExist()
     return (getProperty('strumLineNotes.length') or 0) >= 8
 end
 
+local function sendGeometry(i, p, w, h)
+    if p.gdevW ~= w then qset(0, i, 19, w); p.gdevW = w end
+    if p.gdevH ~= h then qset(0, i, 20, h); p.gdevH = h end
+end
+
 local function frameNote(i, id, p, clips)
     if not p.checked then
         p.checked = true
@@ -1138,6 +1145,7 @@ local function frameNote(i, id, p, clips)
     p.visible, p.active = not hidden, not hidden
     M.pos(p, B.strumLine)
     shape(p)
+    if p.rendermode ~= 2 then sendGeometry(i, p, p.width, p.height) end
     if p.rendermode == 2 then
         local cx, cy, len, wid, ang = nil, nil, nil, nil, nil
         if p.alpha > 0 and p.visible and p.active then cx, cy, len, wid, ang = pathGeom(p) end
@@ -1145,10 +1153,11 @@ local function frameNote(i, id, p, clips)
         if cx ~= nil and not (finite(cx) and finite(cy) and finite(len) and finite(wid) and finite(ang)) then cx = nil end
         if cx ~= nil then
             local fw, fh = p.frameWidth, p.frameHeight
+            sendGeometry(i, p, fw, fh)
             qset(0, i, 7, 0)
             qset(0, i, 8, 0)
-            qset(0, i, 4, wid / fw)
-            qset(0, i, 5, len / fh)
+            qset(0, i, 23, wid)
+            qset(0, i, 24, len)
             qset(0, i, 2, ang)
             qset(0, i, 0, cx - fw / 2)
             qset(0, i, 1, cy - fh / 2)
@@ -1168,8 +1177,8 @@ local function frameNote(i, id, p, clips)
         if B.lastClip[id] ~= nil then clips[#clips + 1] = {i, -1}; B.lastClip[id] = nil end
     else
         if (p.scaleSent == nil or p.scaleSent[1] ~= p.scale.x or p.scaleSent[2] ~= p.scale.y) and finite(p.scale.x) and finite(p.scale.y) then
-            qset(0, i, 4, p.scale.x)
-            qset(0, i, 5, p.scale.y)
+            qset(0, i, 4, p.scale.x / headS)
+            qset(0, i, 5, ((not p.isSustainNote or string.sub(p.animation.curAnim.name, -3) == 'end') and p.scale.y / headS or p.scale.y))
             p.scaleSent = {p.scale.x, p.scale.y}
             p.hitboxDirty = p.hitboxDirty or p.isSustainNote
         end
@@ -1259,14 +1268,14 @@ local function release()
             set('notes', i, 'copyX', true); set('notes', i, 'copyY', true); set('notes', i, 'copyAlpha', true)
             set('notes', i, 'visible', true)
             set('notes', i, 'angle', 0)
-            set('notes', i, 'scale.x', headS)
+            set('notes', i, 'scale.x', 1)
             if p.isSustainNote then
                 local isEnd = string.sub(p.animation.curAnim.name, -3) == 'end'
-                set('notes', i, 'scale.y', isEnd and headS or headS * Conductor.stepCrochet / 100 * 1.05 * speed)
+                set('notes', i, 'scale.y', isEnd and 1 or headS * Conductor.stepCrochet / 100 * 1.05 * speed)
                 set('notes', i, 'flipY', downscroll == true)
                 pcall(updateHitboxFromGroup, 'notes', i)
             else
-                set('notes', i, 'scale.y', headS)
+                set('notes', i, 'scale.y', 1)
                 set('notes', i, 'copyAngle', true)
             end
             flat[#flat + 1] = i; flat[#flat + 1] = 0; flat[#flat + 1] = 0; flat[#flat + 1] = -1; flat[#flat + 1] = -1
@@ -1281,7 +1290,7 @@ local function release()
                 if type(h.x) == 'number' then set('strumLineNotes', k, 'x', h.x) end
                 if type(h.y) == 'number' then set('strumLineNotes', k, 'y', h.y) end
                 set('strumLineNotes', k, 'alpha', 1)
-                set('strumLineNotes', k, 'scale.x', headS); set('strumLineNotes', k, 'scale.y', headS)
+                set('strumLineNotes', k, 'scale.x', 1); set('strumLineNotes', k, 'scale.y', 1)
             end
             set('strumLineNotes', k, 'sustainReduce', true)
         end
